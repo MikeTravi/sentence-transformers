@@ -1,0 +1,119 @@
+substitutions:
+  _REGION: us-central1
+  _CLUSTER: firetail-cluster
+  _REPO: firetail
+
+steps:
+  # ── Tests (run in parallel) ──────────────────────────────────────────────────
+
+  - name: python:3.12-slim
+    id: test-nova
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        cd projects/nova
+        pip install -q -r requirements.txt
+        python -m pytest test_recommender.py -v
+
+  - name: python:3.12-slim
+    id: test-flavor-scoring
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        cd projects/flavor_scoring
+        pip install -q -r requirements.txt
+        python -m pytest test_flavor_scorer.py -v
+
+  # ── Build images (each waits for its own test) ───────────────────────────────
+
+  - name: gcr.io/cloud-builders/docker
+    id: build-nova
+    args:
+      - build
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:$SHORT_SHA
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:latest
+      - projects/nova
+    waitFor: [test-nova]
+
+  - name: gcr.io/cloud-builders/docker
+    id: build-flavor-scoring
+    args:
+      - build
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:$SHORT_SHA
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:latest
+      - projects/flavor_scoring
+    waitFor: [test-flavor-scoring]
+
+  # ── Push images ───────────────────────────────────────────────────────────────
+
+  - name: gcr.io/cloud-builders/docker
+    id: push-nova
+    args: [push, --all-tags, ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova]
+    waitFor: [build-nova]
+
+  - name: gcr.io/cloud-builders/docker
+    id: push-flavor-scoring
+    args: [push, --all-tags, ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring]
+    waitFor: [build-flavor-scoring]
+
+  # ── Deploy to GKE ─────────────────────────────────────────────────────────────
+
+  - name: gcr.io/cloud-builders/kubectl
+    id: deploy-namespace
+    args: [apply, -f, k8s/namespace.yaml]
+    env:
+      - CLOUDSDK_COMPUTE_REGION=${_REGION}
+      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
+    waitFor: [push-nova, push-flavor-scoring]
+
+  - name: gcr.io/cloud-builders/kubectl
+    id: deploy-serviceaccount
+    args: [apply, -f, k8s/serviceaccount.yaml]
+    env:
+      - CLOUDSDK_COMPUTE_REGION=${_REGION}
+      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
+    waitFor: [deploy-namespace]
+
+  - name: gcr.io/cloud-builders/kubectl
+    id: deploy-nova
+    args:
+      - set
+      - image
+      - deployment/nova
+      - nova=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:$SHORT_SHA
+      - -n
+      - firetail
+    env:
+      - CLOUDSDK_COMPUTE_REGION=${_REGION}
+      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
+    waitFor: [deploy-serviceaccount]
+
+  - name: gcr.io/cloud-builders/kubectl
+    id: deploy-flavor-scoring
+    args:
+      - set
+      - image
+      - deployment/flavor-scoring
+      - flavor-scoring=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:$SHORT_SHA
+      - -n
+      - firetail
+    env:
+      - CLOUDSDK_COMPUTE_REGION=${_REGION}
+      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
+    waitFor: [deploy-serviceaccount]
+
+images:
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:$SHORT_SHA
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:latest
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:$SHORT_SHA
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:latest
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+  machineType: E2_HIGHCPU_8

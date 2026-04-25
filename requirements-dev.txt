@@ -1,0 +1,5 @@
+pre-commit>=3.7.0
+ruff>=0.4.4
+black>=24.4.0
+mypy>=1.10.0
+pytest>=8.2.0

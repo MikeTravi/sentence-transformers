@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nova
+  namespace: firetail
+  labels:
+    app: nova
+    team: ml
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nova
+  template:
+    metadata:
+      labels:
+        app: nova
+        team: ml
+    spec:
+      serviceAccountName: firetail-sa
+      containers:
+        - name: nova
+          image: us-central1-docker.pkg.dev/YOUR_GCP_PROJECT/firetail/nova:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          env:
+            - name: ENV
+              value: production
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "256Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
