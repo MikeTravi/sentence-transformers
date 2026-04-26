@@ -1,0 +1,12 @@
+python_library(
+    name = "lib",
+    srcs = ["app.py"],
+    visibility = ["PUBLIC"],
+)
+
+python_test(
+    name = "tests",
+    srcs = ["test_recommender.py"],
+    deps = [":lib"],
+    visibility = ["PUBLIC"],
+)
