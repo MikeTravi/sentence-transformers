@@ -1,0 +1,5 @@
+ID,source_type,event_id,whiskey_id,datetime,color,rating,nose,palate,finish_length,finish ,notes
+fabe7cb4-8fde-4185-9769-61af94d0a918,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,deacf549-a763-4983-9027-cbd761875841,08/15/2001,#d40005,5,"Apple, Cinnamon, Vanilla, Raspberry",Basil,7,"Mint, Sage ",n/a
+e3f80f1c-6793-4fc8-a288-c603fb15e5ff,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,745a567f-bb90-4216-885c-cbdacfd63d2d,08/16/2001,#9f6f07,4,"Oak, Cigar Box","Oranges, Roasted",10,"Wood, Thyme",n/a
+8988e7b7-4933-4f59-8669-72e89907c399,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,53b25094-562a-4cc8-a1d0-5454cd072343,08/17/2001,#d40005,5,Cooked maize,"Coffee, Peanut, Hazelnut, Milky, Cream, Chocolate",5,Smoke,n/a
+4e8c5747-2c59-48a0-a8ab-d3c3a06c2875,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,6ff85c26-58bc-4df4-bf12-092349a4176b,08/18/2001,#9f6f07,3,"Jalapeno, Zest","Spicy, Lime, Grapefruit",12,"Sage, Yeast, Moss, Olive ",n/a

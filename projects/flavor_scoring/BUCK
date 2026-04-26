@@ -1,0 +1,15 @@
+python_library(
+    name = "lib",
+    srcs = [
+        "flavor_scorer.py",
+        "app.py",
+    ],
+    visibility = ["PUBLIC"],
+)
+
+python_test(
+    name = "tests",
+    srcs = ["test_flavor_scorer.py"],
+    deps = [":lib"],
+    visibility = ["PUBLIC"],
+)
