@@ -1,4 +1,10 @@
 alias(
+    name = "common",
+    actual = "//packages/common:lib",
+    visibility = ["PUBLIC"],
+)
+
+alias(
     name = "nova",
     actual = "//projects/nova:lib",
     visibility = ["PUBLIC"],

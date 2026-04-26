@@ -1,6 +1,7 @@
 python_library(
     name = "lib",
     srcs = ["app.py"],
+    deps = ["//packages/common:lib"],
     visibility = ["PUBLIC"],
 )
 

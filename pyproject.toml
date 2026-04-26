@@ -1,4 +1,5 @@
 [tool.pytest.ini_options]
+testpaths = ["projects", "packages"]
 python_files = ["test_*.py"]
 python_classes = ["Test*"]
 python_functions = ["test_*"]

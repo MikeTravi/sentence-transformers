@@ -1,26 +1,50 @@
 version: "3.9"
 
-services:
-  nova:
-    build:
-      context: ./projects/nova
-      dockerfile: Dockerfile
-    image: firetail/nova:latest
-    container_name: nova
-    ports:
-      - "8000:8000"
-    environment:
-      - ENV=development
-    restart: unless-stopped
+networks:
+  firetail:
+    driver: bridge
 
+services:
   flavor_scoring:
     build:
-      context: ./projects/flavor_scoring
-      dockerfile: Dockerfile
+      context: .
+      dockerfile: projects/flavor_scoring/Dockerfile
     image: firetail/flavor_scoring:latest
     container_name: flavor_scoring
     ports:
       - "8001:8001"
     environment:
       - ENV=development
+    networks:
+      - firetail
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8001/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+
+  nova:
+    build:
+      context: .
+      dockerfile: projects/nova/Dockerfile
+    image: firetail/nova:latest
+    container_name: nova
+    ports:
+      - "8000:8000"
+    environment:
+      - ENV=development
+      - FLAVOR_SCORING_URL=http://flavor_scoring:8001
+    networks:
+      - firetail
+    depends_on:
+      flavor_scoring:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8000/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
     restart: unless-stopped

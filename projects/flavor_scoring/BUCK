@@ -4,6 +4,7 @@ python_library(
         "flavor_scorer.py",
         "app.py",
     ],
+    deps = ["//packages/common:lib"],
     visibility = ["PUBLIC"],
 )
 

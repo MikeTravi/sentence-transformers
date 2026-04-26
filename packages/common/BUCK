@@ -1,0 +1,5 @@
+python_library(
+    name = "lib",
+    srcs = glob(["firetail_common/*.py"]),
+    visibility = ["PUBLIC"],
+)
