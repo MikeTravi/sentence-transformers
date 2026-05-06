@@ -1,5 +1,1110 @@
 ID,source_type,event_id,whiskey_id,datetime,color,rating,nose,palate,finish_length,finish ,notes
-fabe7cb4-8fde-4185-9769-61af94d0a918,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,deacf549-a763-4983-9027-cbd761875841,08/15/2001,#d40005,5,"Apple, Cinnamon, Vanilla, Raspberry",Basil,7,"Mint, Sage ",n/a
-e3f80f1c-6793-4fc8-a288-c603fb15e5ff,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,745a567f-bb90-4216-885c-cbdacfd63d2d,08/16/2001,#9f6f07,4,"Oak, Cigar Box","Oranges, Roasted",10,"Wood, Thyme",n/a
-8988e7b7-4933-4f59-8669-72e89907c399,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,53b25094-562a-4cc8-a1d0-5454cd072343,08/17/2001,#d40005,5,Cooked maize,"Coffee, Peanut, Hazelnut, Milky, Cream, Chocolate",5,Smoke,n/a
-4e8c5747-2c59-48a0-a8ab-d3c3a06c2875,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,6ff85c26-58bc-4df4-bf12-092349a4176b,08/18/2001,#9f6f07,3,"Jalapeno, Zest","Spicy, Lime, Grapefruit",12,"Sage, Yeast, Moss, Olive ",n/a
+fabe7cb4-8fde-4185-9769-61af94d0a918,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,deacf549-a763-4983-9027-cbd761875841,08/15/2001,#d40005,5.0,"Apple, Cinnamon, Vanilla, Raspberry",Basil,7,"Mint, Sage ",
+e3f80f1c-6793-4fc8-a288-c603fb15e5ff,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,745a567f-bb90-4216-885c-cbdacfd63d2d,08/16/2001,#9f6f07,4.0,"Oak, Cigar Box","Oranges, Roasted",10,"Wood, Thyme",
+8988e7b7-4933-4f59-8669-72e89907c399,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,53b25094-562a-4cc8-a1d0-5454cd072343,08/17/2001,#d40005,5.0,Cooked maize,"Coffee, Peanut, Hazelnut, Milky, Cream, Chocolate",5,Smoke,
+4e8c5747-2c59-48a0-a8ab-d3c3a06c2875,MBR,f6ed2132-e3d3-45d2-ae01-d1b339ada607,6ff85c26-58bc-4df4-bf12-092349a4176b,08/18/2001,#9f6f07,3.0,"Jalapeno, Zest","Spicy, Lime, Grapefruit",12,"Sage, Yeast, Moss, Olive ",
+1,MBR,1,32,10/14/2025,inherit,0.0,,,0,,
+2,MBR,1,53,10/14/2025,inherit,0.0,,,0,,
+3,MBR,1,15,10/14/2025,inherit,0.0,,,0,,
+4,MBR,1,23,10/14/2025,inherit,0.0,,,0,,
+5,MBR,1,49,10/14/2025,inherit,0.0,,,0,,
+6,MBR,1,32,10/17/2025,inherit,0.0,,,0,,
+7,MBR,1,53,10/17/2025,inherit,0.0,,,0,,
+8,MBR,1,15,10/17/2025,inherit,0.0,,,0,,
+9,MBR,1,23,10/17/2025,inherit,0.0,,,0,,
+10,MBR,1,49,10/17/2025,inherit,0.0,,,0,,
+11,MBR,1,32,10/12/2025,inherit,0.0,,,0,,
+12,MBR,1,53,10/12/2025,inherit,0.0,,,0,,
+13,MBR,1,15,10/12/2025,inherit,0.0,,,0,,
+14,MBR,1,23,10/12/2025,inherit,0.0,,,0,,
+15,MBR,1,49,10/12/2025,inherit,0.0,,,0,,
+16,MBR,2,54,07/31/2025,#fad44a,5.0,"Honey, Lemon Zest, Oak","Cinnamon, Ginger, Orange",3,"Baking Spices, Honey, Oak, Sherry, Warm",Has a tingling effect on the tongue.
+17,MBR,2,27,07/31/2025,#fad74b,5.0,"Apple, Peat","Apple, Dried Fruit, Honey, Oak, Raisin, Smoke, Sweet",2,"Pepper, Warm",Mouth tingle is less than the prior. Overall taste is great.
+18,MBR,2,38,07/31/2025,#dd701b,5.0,Grass,"Caramel, Malty, Vanilla",2,"Malty, Pepper, Vanilla",
+19,MBR,2,40,07/31/2025,#e9a90b,5.0,Smoke,"Butter, Ham, Sweet",2,"Salty, Smoke, Spice",So smooth.
+20,MBR,2,54,07/31/2025,inherit,2.0,"Honey, Lemon Zest","Ginger, Orange",2,Warm,
+21,MBR,2,27,07/31/2025,inherit,3.0,Apple,"Dried Fruit, Pepper",2,"Apricot, Warm",
+22,MBR,2,38,07/31/2025,#c0412c,3.0,Walnut,Malty,1,Malty,
+23,MBR,2,40,07/31/2025,#f9cf4b,4.0,Smoke,Ham,1,Spice,
+24,MBR,2,54,07/31/2025,#f7cb4c,4.0,Oak,Orange,3,Warm,
+25,MBR,2,27,07/31/2025,#fadd5a,4.0,Apple,Pepper,3,Warm,
+26,MBR,2,38,07/31/2025,#f9d950,4.0,,,3,,
+27,MBR,2,40,07/31/2025,#e0810e,4.0,Smoke,,3,Spice,
+28,MBR,2,54,07/31/2025,#f6bf36,1.0,Oak,Toffee,2,Warm,Smooth but warm and slight linger
+29,MBR,2,27,07/31/2025,#f6ca4c,2.0,Honey,Pepper,2,Vanilla,Very good
+30,MBR,2,38,07/31/2025,#e79e14,3.0,Walnut,Caramel,3,Malty,
+31,MBR,2,40,07/31/2025,inherit,0.0,,,0,,
+32,MBR,2,54,07/31/2025,#f9d14b,3.0,"Coconut Oil, Oak",Cinnamon,2,"Oak, Warm",
+33,MBR,2,27,07/31/2025,inherit,3.0,,,2,,
+34,MBR,2,38,07/31/2025,inherit,4.0,,,2,,
+35,MBR,2,40,07/31/2025,#f9dc59,4.0,"Apple, Smoke","Ham, Sweet",2,"Salty, Smoke, Spice","Best one, lots of flavor"
+36,MBR,2,54,07/31/2025,#f9d950,0.0,,,2,,
+37,MBR,2,27,07/31/2025,inherit,0.0,,,0,,
+38,MBR,2,38,07/31/2025,inherit,0.0,,,0,,
+39,MBR,2,40,07/31/2025,inherit,0.0,,,0,,
+40,MBR,2,54,07/31/2025,#f7cb4c,4.0,"Honey, Lemon Zest","Apple, Cinnamon, Orange",3,"Baking Spices, Honey, Oak",
+41,MBR,2,27,07/31/2025,#fad54a,4.0,"Apple, Honey, Peat","Oak, Pepper, Smoke",2,"Apricot, Vanilla, Warm","Additional fruit notes, berry, mild peat."
+42,MBR,2,38,07/31/2025,#e48f05,4.0,"Breadiness, Grass",Vanilla,2,Pepper,
+43,MBR,2,40,07/31/2025,#f9ce4b,5.0,Smoke,Ham,3,"Salty, Smoke, Spice","Big and bold, everything I love about Ardbeg."
+44,MBR,2,54,07/31/2025,#e9aa0a,4.0,"Honey, Oak",Ginger,2,"Sherry, Warm",Glengoyne 
+45,MBR,2,27,07/31/2025,#e8a111,5.0,"Apple, Salty","Dried Fruit, Pepper, Smoke, Sweet",2,"Apricot, Sweet, Vanilla, Warm",I really like this one. It’s a softer finish 
+46,MBR,2,38,07/31/2025,#d4582c,5.0,"Fig, Walnut","Caramel, Malty",3,Vanilla,So far my favorite. Maybe because it’s more like a bourbon 
+47,MBR,2,40,07/31/2025,#e8a50e,4.0,"Apple, Salty, Smoke","Ham, Sweet",2,"Smoke, Spice",A different finish but I liked it
+48,MBR,2,54,07/31/2025,#f6bf37,5.0,Oak,Orange,3,Sherry,
+49,MBR,2,27,07/31/2025,#e2870a,5.0,Peat,"Oak, Pepper, Smoke",2,Warm,
+50,MBR,2,38,07/31/2025,#e9a70c,5.0,Walnut,Malty,2,Malty,
+51,MBR,2,40,07/31/2025,#f7c13c,5.0,Smoke,Ham,3,Smoke,
+52,MBR,2,54,07/31/2025,#fffef8,3.0,"Coconut Oil, Honey","Ginger, Orange",2,"Sherry, Warm",
+53,MBR,2,27,07/31/2025,#f2b825,4.0,Honey,"Dried Fruit, Honey, Oak, Smoke",2,"Apricot, Sweet, Warm",
+54,MBR,2,38,07/31/2025,#dd701b,4.0,"Breadiness, Walnut","Caramel, Malty",3,Malty,
+55,MBR,2,40,07/31/2025,inherit,3.0,"Salty, Smoke",Ham,2,"Smoke, Spice",
+56,MBR,23,8,05/21/2025,inherit,0.0,,,0,,
+57,MBR,23,37,05/21/2025,inherit,0.0,,,0,,
+58,MBR,23,10,05/21/2025,inherit,0.0,,,0,,
+59,MBR,23,31,05/21/2025,inherit,0.0,,,0,,
+60,MBR,23,8,05/22/2025,inherit,0.0,,,0,,
+61,MBR,23,37,05/22/2025,inherit,0.0,,,0,,
+62,MBR,23,10,05/22/2025,inherit,0.0,,,0,,
+63,MBR,23,31,05/22/2025,inherit,0.0,,,0,,
+64,MBR,23,8,06/09/2025,inherit,0.0,,,0,,
+65,MBR,23,37,06/09/2025,inherit,0.0,,,0,,
+66,MBR,23,10,06/09/2025,inherit,0.0,,,0,,
+67,MBR,23,31,06/09/2025,inherit,0.0,,,0,,
+68,MBR,23,8,05/28/2025,inherit,0.0,,,0,,
+69,MBR,23,37,05/28/2025,inherit,0.0,,,0,,
+70,MBR,23,10,05/28/2025,inherit,0.0,,,0,,
+71,MBR,23,31,05/28/2025,inherit,0.0,,,0,,
+72,MBR,23,8,05/22/2025,inherit,0.0,,,0,,
+73,MBR,23,37,05/22/2025,inherit,0.0,,,0,,
+74,MBR,23,10,05/22/2025,inherit,0.0,,,0,,
+75,MBR,23,31,05/22/2025,inherit,0.0,,,0,,
+76,MBR,3,7,06/24/2025,inherit,0.0,,,0,,
+77,MBR,3,44,06/24/2025,inherit,0.0,,,0,,
+78,MBR,3,24,06/24/2025,inherit,0.0,,,0,,
+79,MBR,3,7,06/23/2025,#fbe165,3.0,Orange Peel,"Baking Spices, Bitter, burnt toast, Honey",4,"Dry, Earthy",
+80,MBR,3,44,06/23/2025,#e9aa09,4.0,"Banana, Chocolate, Cinnamon, Maple","Clove, Sugary, Vanilla, Wood",3,"Black Pepper, Oak, Sweet, Tannins",
+81,MBR,3,24,06/23/2025,#e79b0f,4.0,"Caramel, Sweet, Toffee, Vanilla","Charred Oak, Cinnamon, Clove, Orange Zest",1,"Charred Oak, Dry, Earthy Spice, Warm",
+82,MBR,24,33,10/21/2025,inherit,0.0,,,0,,
+83,MBR,24,2,10/21/2025,inherit,0.0,,,0,,
+84,MBR,24,39,10/21/2025,inherit,0.0,,,0,,
+85,MBR,24,21,10/21/2025,inherit,0.0,,,0,,
+86,MBR,24,34,10/21/2025,inherit,0.0,,,0,,
+87,MBR,24,13,10/21/2025,inherit,0.0,,,0,,
+88,MBR,25,33,10/21/2025,inherit,0.0,,,0,,
+89,MBR,25,2,10/21/2025,inherit,0.0,,,0,,
+90,MBR,25,39,10/21/2025,inherit,0.0,,,0,,
+91,MBR,25,21,10/21/2025,inherit,0.0,,,0,,
+92,MBR,25,13,10/21/2025,inherit,0.0,,,0,,
+93,MBR,25,34,10/21/2025,inherit,0.0,,,0,,
+94,MBR,5,6,07/10/2025,inherit,0.0,,,0,,
+95,MBR,5,20,07/10/2025,inherit,0.0,,,0,,
+96,MBR,5,1,07/10/2025,inherit,0.0,,,0,,
+97,MBR,5,52,07/10/2025,inherit,0.0,,,0,,
+98,MBR,5,6,07/10/2025,#f9cf4b,5.0,"Butterscotch, Herbal, Honey, Oak, Orange Peel, Sweet","Caramel, Dry, Oak, Sweet, Vanilla",2,"Dry, Leather, Oak","Prefer a longer finish for sipping, and enjoy this one still."
+99,MBR,5,20,07/10/2025,inherit,5.0,"Caramel, Grain, Marshmallow, Oak, Peanut Butter, Sweet, Toasted Nuts, Vanilla","Caramel, Flan, Ground Pepper, Nuts, Rich, Sweet, Wood",2,"Nuts, Oak, Tobacco Leaf, Vanilla, Warm",Yum
+100,MBR,5,1,07/10/2025,inherit,5.0,"Baking Spices, Butter, Cinnamon, Sweet","Citrus, Ginger, Oak, Orange Peel, Root, Sweet",3,"Almond, Bitter, Salty, Toasted Oak, White Pepper",Be still my heart.
+101,MBR,5,52,07/10/2025,#de6d1f,5.0,"Caramel, Chocolate, Dark Fruit, Honey, Toasted Oak, Vanilla","Caramel, Charred Oak, Dark Fruit, Spice, Vanilla",3,"Creamy, Dark Chocolate, Dry, Honey, Spicy",
+102,MBR,5,6,07/10/2025,#f9db54,4.0,Herbal,"Oak, Sweet",2,Oak,
+103,MBR,5,20,07/10/2025,#f7cb4c,2.0,Sweet,"Ground Pepper, Rich",3,Warm,
+104,MBR,5,1,07/10/2025,inherit,2.0,Sweet,Ginger,2,"Toasted Oak, White Pepper",
+105,MBR,5,52,07/10/2025,inherit,4.0,Dark Fruit,Charred Oak,2,Cherry,Table to move the color selection on any but the first whiskey
+106,MBR,5,6,07/10/2025,#fceb7f,4.0,,,2,,
+107,MBR,5,20,07/10/2025,inherit,3.0,,Sweet,2,,
+108,MBR,5,1,07/10/2025,#e79d13,3.0,Sweet,"Orange Peel, Sweet",2,,Has a bite to it
+109,MBR,5,52,07/10/2025,#e8a50e,4.0,Toasted Oak,Spice,2,,Smooth
+110,MBR,5,6,09/02/2025,inherit,0.0,,,0,,
+111,MBR,5,20,09/02/2025,inherit,0.0,,,0,,
+112,MBR,5,1,09/02/2025,inherit,0.0,,,0,,
+113,MBR,5,52,09/02/2025,inherit,0.0,,,0,,
+114,MBR,5,6,07/10/2025,#f7c33f,5.0,"Butterscotch, Oak, Sweet",Sweet,2,Toffee,Pretty good. Tastes good with or without food. Almost feels like a dessert. 
+115,MBR,5,20,07/10/2025,#f9cf4b,5.0,"Marshmallow, Peanut Butter","Nuts, Rich, Wood",2,Warm,I enjoy the warmth. Doesn't taste good after food. Better to drink some after light fasting. 
+116,MBR,5,1,07/10/2025,inherit,5.0,"Butter, Sweet","Citrus, Grapefruit, Orange Peel",1,Almond,"Tastes ""cooler"" and it pairs well with cheese and horseradish"
+117,MBR,5,52,07/10/2025,#e0820e,5.0,"marzipan, Toasted Oak","Apple, Hazelnut",3,Spicy,This tastes smoother. Better on its own without snacks. 
+118,MBR,5,6,07/10/2025,#f7c23d,3.0,"Leather, Oak","Dry, Oak, Vanilla",2,Oak,"Traditional bourbon, has some mass appeal."
+119,MBR,5,20,07/10/2025,inherit,3.0,"Marshmallow, Oak, Peanut Butter, Toasted Nuts",Wood,2,"Oak, Tobacco Leaf, Warm",
+120,MBR,5,1,07/10/2025,#e8a310,4.0,"Butter, Sweet","Bitter, Oak, Orange Peel",1,"Bitter, Toasted Oak",
+121,MBR,5,52,07/10/2025,#e7a012,5.0,"Caramel, Vanilla","Charred Oak, Spice",3,Spicy,Nose differs from palate
+122,MBR,5,6,07/10/2025,#fbe975,0.0,,,2,,
+123,MBR,5,20,07/10/2025,inherit,0.0,,,2,,
+124,MBR,5,1,07/10/2025,inherit,0.0,,,2,,
+125,MBR,5,52,07/10/2025,inherit,0.0,,,0,,
+126,MBR,5,6,07/10/2025,#f8cd4b,4.0,"Butterscotch, Sweet, Toffee","Caramel, Dry",1,Toffee,
+127,MBR,5,20,07/10/2025,#f6bf37,3.0,Peanut Butter,"Nuts, Sweet",2,Baking Spices,"Herbal, spices"
+128,MBR,5,1,07/10/2025,#e8a210,4.0,"Baking Spices, Clove","Citrus, Grapefruit, Orange Peel",2,White Pepper,"Spice. Citrus. Tastes like Christmas. 
+Much lighter on second round. Became my fav"
+129,MBR,5,52,07/10/2025,#ac2c26,3.0,Honey,Spice,1,"Creamy, Dry",
+130,MBR,5,6,07/10/2025,#fbe36a,3.0,Honey,Vanilla,2,"Dry, Oak",Vanilla. Light on the nose 
+131,MBR,5,20,07/10/2025,inherit,4.0,"Marshmallow, Toasted Nuts","Dry, Wood",2,"Baking Spices, Tobacco Leaf, Warm",A little bitter on the finish
+132,MBR,5,1,07/10/2025,inherit,3.0,Sweet,"Orange Peel, Sweet",1,"Bitter, Toasted Oak","Caramel on the nose
+Nutty on the palate 
+"
+133,MBR,5,52,07/10/2025,#de6c20,4.0,marzipan,"Caramel, Hazelnut",3,"Cherry, Dark Chocolate",Funky barn grains on the nose 
+134,MBR,5,6,07/10/2025,#f8cc4b,4.0,"Butterscotch, Orange Peel","Sweet, Vanilla",2,,Good example of a classic bourbon. 
+135,MBR,5,20,07/10/2025,#e8a50e,2.0,,Baking Spices,2,Baking Spices,Spicier but less enjoyable. 
+136,MBR,5,1,07/10/2025,#e69708,1.0,Cinnamon,Ginger,1,,"Very light and not as enjoyable. Spicy, ginery. "
+137,MBR,5,52,07/10/2025,#db602a,4.0,,"Caramel, Spice, Vanilla",2,Dark Chocolate,Some falnt tobacco notes on the nose. Some tobacco on palate. Finish goes on longer and goes to chocolate. 
+138,MBR,5,6,07/10/2025,#f6c038,4.0,"Butterscotch, Honey, Oak, Sweet","Caramel, Sweet, Vanilla",2,"Honey, Toffee",This one has an enhanced sweet aroma after swirling. After 2-3 sips it gets softer 
+139,MBR,5,20,07/10/2025,#e1820d,4.0,"Caramel, Sweet, Toasted Nuts","Caramel, Rich, Sweet",2,"Oak, Vanilla, Warm","A deeper finish, very soft."
+140,MBR,5,1,07/10/2025,#dc7218,4.0,"Baking Spices, Cinnamon, Sweet","Citrus, Orange Peel, Sweet",2,"Bitter, Toasted Oak",This one is forceful. A stronger body in my opinion. After a few sips it calms down. Still a bite at the end. 
+141,MBR,5,52,07/10/2025,#bc3c2c,4.0,"Dark Fruit, Honey, Vanilla","Dark Fruit, Fruity, Hazelnut, Spice",2,"Cherry, Dark Chocolate",A world of change from start to finish for me. Warm holiday type of flavor
+142,MBR,5,6,07/10/2025,#fbe56e,5.0,"Butterscotch, Oak","Caramel, Oak, Sweet",2,"Dry, Oak, Toffee",Excellent selection. Easy on palate.
+143,MBR,5,20,07/10/2025,#f4bb2d,5.0,"Caramel, Grain, Marshmallow","Baking Spices, Caramel, Nuts, Rich",3,"Baking Spices, Nuts, Tobacco Leaf",Wonderful 
+144,MBR,5,1,07/10/2025,#df7e10,2.0,"Cinnamon, Clove","Bitter, Ginger",3,"Bitter, White Pepper",Too spicy for me.
+145,MBR,5,52,07/10/2025,#df6924,5.0,"Caramel, Chocolate, Toasted Oak","Caramel, Charred Oak, Chocolate",2,"Apple, Creamy",Great!
+146,MBR,5,6,07/10/2025,inherit,4.0,"Butterscotch, Leather, Oak","Oak, Sweet",2,"Leather, Oak","Strong on the palate, might add a splash of water, or ice.  "
+147,MBR,5,20,07/10/2025,inherit,0.0,"Sweet, Toasted Nuts","Ground Pepper, Rich, Wood",3,"Oak, Warm",
+148,MBR,5,1,07/10/2025,inherit,4.0,Sweet,"Ginger, Oak",3,"Toasted Oak, White Pepper",
+149,MBR,5,52,07/10/2025,inherit,5.0,"Toasted Oak, Vanilla","Caramel, Charred Oak, Fruity, Spice",3,"Dry, Spicy",Excellent 
+150,MBR,5,6,07/10/2025,#f9d04b,3.0,"Leather, Orange Peel",Dry,1,Dry,"Surprisingly unpretentious for a small-batch whiskey. I tend to desire richer mouthfeel, so I am underwhelmed. It strikes me as a whiskey intended for a broad audience or special occasions."
+151,MBR,5,20,07/10/2025,#f1b722,4.0,Oak,Wood,2,"Baking Spices, Tobacco Leaf","I have familiarity with other vintages of Knob Creek, and this draught is clearly related."
+152,MBR,5,1,07/10/2025,#e79a0e,4.0,"Cinnamon, Sweet","Ginger, Sweet",2,Bitter,A wonderful whiskey that I'm sure will play well with other flavorants.
+153,MBR,5,52,07/10/2025,#dc7218,5.0,"Caramel, Vanilla","Charred Oak, Dark Fruit",3,Spicy,"Bold without being cloying. My opinion, as typically a rye whiskey drinker, is that a spicier whiskey may be more controversial than a neutral flavor, but distinct flavors inspire loyalty."
+154,MBR,5,6,07/10/2025,#f6ca4c,2.0,"Butterscotch, Sweet",Dry,2,Dry,"Very strong, not smooth. Butter finish"
+155,MBR,5,20,07/10/2025,#f0b51d,4.0,"Sweet, Vanilla","Nuts, Rich",2,Warm,"Smooth finish, warm ending. Sharp beginning."
+156,MBR,5,1,07/10/2025,#f0b620,4.0,"Baking Spices, Butter, Cinnamon",Citrus,1,Bitter,Spicy and short lived. Slightly bitter ending.
+157,MBR,5,52,07/10/2025,#e38a08,4.0,"Caramel, Toasted Oak, Vanilla",Spice,3,"Creamy, Dry, Spicy","Sharp beginning, cool sweet smooth finish"
+158,MBR,6,45,11/06/2025,inherit,4.0,"Brown Sugar, Vanilla","Earthy, Spice",1,Almond,
+159,MBR,6,55,11/06/2025,#f5c84a,4.0,Caramel,Sweet,1,Smoke,
+160,MBR,6,11,11/06/2025,#e69606,4.0,"Apricot, Dried Fruit, Honey","Baking Spices, Black Pepper, Oak",2,"Dried Fruit, Honey",
+161,MBR,6,9,11/06/2025,#f6c543,3.0,"Mesquite Smoke, Peat","Allspice, Smoke, Wood",3,"Charred Oak, Earthy, Leather",
+162,MBR,6,45,11/06/2025,#f9ce4b,5.0,"Brown Sugar, Honey, Lemon Zest, liquorice, Vanilla","Citrus, Earthy, Spice, Toffee, Vanilla, Wood",2,"Almond, Baking Spices, Dry, Pepper, Toasted Oak",Sweet and bitter finish. Fun on the palate.
+163,MBR,6,55,11/06/2025,#f7c13b,5.0,"Caramel, Dried Fruit, Floral, Herbal, Lemon","Cigar Box, Malty, Sweet, Toffee",2,"Malty, Smoke, Toasted Oak, Vanilla",Smooth overall. Aftertaste goes from smooth to peppery.
+164,MBR,6,11,11/06/2025,#f6c441,5.0,"Apricot, Cinnamon, Dried Fruit, Earthy, Honey, Leather","Baking Spices, Black Pepper, Butterscotch, Cream, Oak, Tannins, Vanilla",3,"Bitter, Dried Fruit, Grain, Honey, Sweet, Warm, Zest","Complicated finish, love it"
+165,MBR,6,9,11/06/2025,#fbe670,5.0,"Butterscotch, Clove, Mesquite Smoke, Orange Peel, Peat","Allspice, Citrus, Honey, Pear, Smoke, Wood",3,"Caramel, Charred Oak, Earthy, Leather, Spice",Smokey flavor doesn't overpower the other flavors. Good balance.
+166,MBR,6,45,11/06/2025,#e8a30f,3.0,"Lemon Zest, liquorice",Mint,2,"Pepper, Toasted Oak", Body on the tongue is quite light with a bit of zest. Finished clean on the palate.
+167,MBR,6,55,11/06/2025,#e48d07,3.0,"Dried Fruit, Floral, Grain","Cigar Box, Mint",2,Malty,
+168,MBR,6,11,11/06/2025,#f8cd4b,4.0,Apricot,"Butterscotch, Cream",2,Warm,Smooth body on the pallet.
+169,MBR,6,9,11/06/2025,#fdec8b,3.0,Peat,Smoke,3,Earthy,The peat lingers on the tongue. Nice.
+170,MBR,6,45,11/06/2025,#df6825,5.0,"Honey, Vanilla","Spice, Toffee, Vanilla, Wood",2,"Dry, Toasted Oak","Natterjack “The Mistake” is a lovely complex light, sweetish whiskey with a finish of corn that is appealing to American whiskey drinkers. "
+171,MBR,6,55,11/06/2025,#e2880a,5.0,"Caramel, Dried Fruit, Floral, Lemon","Cigar Box, Cinnamon, Malty, Mint, Sweet",2,"Cinnamon, Malty, Salty, Toasted Oak","Big cinnamon spice, malt finish, saline finish in a scotch style. Great choice for a seasoned whiskey drinker."
+172,MBR,6,11,11/06/2025,#e69504,4.0,"Apricot, Dried Fruit","Baking Spices, Butterscotch, Cream, Tannins, Vanilla",3,"Dried Fruit, Warm",Moderate whiskey for a beginner/intermediate whiskey drinker. Approachable for cocktails or an easy neat sipper. An easy recommendation for a Jameson drinker who needs to be converted to something more interesting!
+173,MBR,6,9,11/06/2025,#f7c13a,4.0,"Clove, Mesquite Smoke","Allspice, Smoke, Wood",2,"Charred Oak, Leather, Spice","Nose: initial funky musk - apple that’s been exposed to air 
+If you wanted to introduce an Irish whiskey drinker to scotch - this would be the way to go. Yummy peatiness but nothing too crazy. Sweet, balanced finish. 
+"
+174,MBR,6,45,11/06/2025,#f6ca4c,2.0,"Honey, Lemon Zest","Earthy, Toffee, Vanilla, Wood",2,Toasted Oak,
+175,MBR,6,55,11/06/2025,#e79b0f,5.0,"Dried Fruit, Grain, Lemon","Cinnamon, Sweet, Toffee",2,"Malty, Salty",
+176,MBR,6,11,11/06/2025,#e79b0f,3.0,Leather,"Butterscotch, Cream",2,Warm,
+177,MBR,6,9,11/06/2025,#de7814,4.0,"Clove, Mesquite Smoke, Peat","Honey, Pineapple, Smoke",3,"Caramel, Charred Oak",
+178,MBR,6,45,11/06/2025,#e79f13,3.0,"liquorice, Mesquite Smoke","Citrus, Spice, Wood",2,"Baking Spices, Bitter, Toasted Oak",
+179,MBR,6,55,11/06/2025,#e69707,3.0,"Dried Fruit, Grain, Lemon","Cigar Box, Malty, Sweet, Toffee",2,"Malty, Toasted Oak",+.5
+180,MBR,6,11,11/06/2025,#f5be34,3.0,"Apricot, Toffee","Black Pepper, Cream, Oak",2,"Bitter, Warm",
+181,MBR,6,9,11/06/2025,#f9ce4b,3.0,"Clove, Orange Peel, Peat","Allspice, Smoke, Wood",3,"Earthy, Spice",
+182,MBR,6,45,11/06/2025,inherit,0.0,,,0,,
+183,MBR,6,55,11/06/2025,inherit,0.0,,,0,,
+184,MBR,6,11,11/06/2025,inherit,0.0,,,0,,
+185,MBR,6,9,11/06/2025,inherit,0.0,,,0,,
+186,MBR,6,45,11/06/2025,#e0800f,4.0,"Brown Sugar, Mesquite Smoke","Earthy, Spice, Wood",2,"Baking Spices, Toasted Oak",
+187,MBR,6,55,11/06/2025,#e69402,1.0,"Floral, Herbal","Cigar Box, Malty",2,"Malty, Smoke",
+188,MBR,6,11,11/06/2025,#f7cc4b,2.0,"Apricot, Leather, Smoke",Baking Spices,2,"Warm, Zest",
+189,MBR,6,9,11/06/2025,inherit,3.0,"Clove, Mesquite Smoke, Peat","Citrus, Smoke, Wood",4,"Charred Oak, Earthy",
+190,MBR,6,45,11/07/2025,inherit,0.0,,,0,,
+191,MBR,6,55,11/07/2025,inherit,0.0,,,0,,
+192,MBR,6,11,11/07/2025,inherit,0.0,,,0,,
+193,MBR,6,9,11/07/2025,inherit,0.0,,,0,,
+194,MBR,6,45,11/06/2025,#f5c94b,0.0,,,2,,
+195,MBR,6,55,11/06/2025,inherit,0.0,,,2,,
+196,MBR,6,11,11/06/2025,inherit,0.0,,,0,,
+197,MBR,6,9,11/06/2025,inherit,0.0,,,0,,
+198,MBR,6,45,11/06/2025,#eeb318,2.0,"Brown Sugar, Honey, Vanilla","Spice, Vanilla, Wood",2,Bitter,80% corn 20% barley 
+199,MBR,6,55,11/06/2025,inherit,3.0,"Caramel, Dried Fruit",Mint,1,"Cinnamon, Salty",Barley 
+200,MBR,6,11,11/06/2025,#f7c039,3.0,"Apricot, Cinnamon","Baking Spices, Tannins",3,"Bitter, Grain",
+201,MBR,6,9,11/06/2025,#f9da53,3.0,"Clove, Mesquite Smoke, Peat",,1,"Caramel, Earthy",
+202,MBR,6,45,11/11/2025,inherit,0.0,,,0,,
+203,MBR,6,55,11/11/2025,inherit,0.0,,,0,,
+204,MBR,6,11,11/11/2025,inherit,0.0,,,0,,
+205,MBR,6,9,11/11/2025,inherit,0.0,,,0,,
+206,MBR,6,45,11/06/2025,#e59104,5.0,"Brown Sugar, Mesquite Smoke","Spice, Vanilla",3,Bitter,
+207,MBR,6,55,11/06/2025,#f7c33e,2.0,"Dried Fruit, Grain",Cigar Box,1,Smoke,
+208,MBR,6,11,11/06/2025,#f6c441,4.0,"Leather, Smoke","Black Pepper, Tannins",3,"Bitter, Sweet",
+209,MBR,6,9,11/06/2025,#fded90,2.0,Mesquite Smoke,"Honey, Smoke",3,"Bitter, Spice",
+210,MBR,6,45,11/06/2025,#f6bf37,2.0,"liquorice, Vanilla","Earthy, Vanilla",2,Toasted Oak,
+211,MBR,6,55,11/06/2025,#f2b927,3.0,"Caramel, Grain","Cinnamon, Malty",2,"Malty, Toasted Oak",
+212,MBR,6,11,11/06/2025,#e9a60e,3.0,"Apricot, Honey","Butterscotch, Oak",1,"Sweet, Warm",
+213,MBR,6,9,11/06/2025,#f6ca4c,2.0,"Mesquite Smoke, Peat",Smoke,3,"Charred Oak, Leather",
+214,MBR,7,7,06/25/2025,inherit,0.0,,,0,,
+215,MBR,7,44,06/25/2025,inherit,0.0,,,0,,
+216,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+217,MBR,7,7,06/25/2025,#e7990b,3.0,Orange Peel,Spice,2,,I taste grassy bites
+218,MBR,7,44,06/25/2025,#e79b0e,3.0,,"Black Pepper, Clove, Spice",3,"Black Pepper, Tannins",Oddly tastes like a bourbon to me
+219,MBR,7,24,06/25/2025,#e8a210,4.0,"Fudge, Toffee, Vanilla","Cinnamon, Orange Zest",1,"Dry, Earthy Spice",This one is my fave
+220,MBR,7,7,06/25/2025,inherit,0.0,,,0,,
+221,MBR,7,44,06/25/2025,inherit,0.0,,,0,,
+222,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+223,MBR,7,7,06/25/2025,#f5c748,4.0,"Bright Fruit, Orange Peel, Sweet","burnt toast, Butter, Cream, Spice, Vanilla",3,Caramel,Long game on the finish is surprising.
+224,MBR,7,44,06/25/2025,#f1b721,4.0,"Banana, Bright Fruit, Maple","Clove, Malty, Wood",1,"Black Pepper, Oak",Had before and enjoy it 
+225,MBR,7,24,06/25/2025,#e9a60d,4.0,"Caramel, Oak, Vanilla","Charred Oak, Clove, Cream Soda",3,"Caramel, Charred Oak, Earthy, Earthy Spice, Warm",Yum.
+226,MBR,7,7,06/25/2025,#de7a12,3.0,"Sweet, Toffee","Butter, Honey",2,Toffee,
+227,MBR,7,44,06/25/2025,#d0542e,4.0,"Banana, Bright Fruit, Chocolate","Malty, Spice, Vanilla, Wood",2,,
+228,MBR,7,24,06/25/2025,#f0b620,1.0,"Oak, Orange Peel",,1,"Charred Oak, Dry, Earthy",
+229,MBR,7,7,06/25/2025,inherit,4.0,"Orange Peel, Toffee","Butter, Spice, Vanilla",2,Caramel,
+230,MBR,7,44,06/25/2025,inherit,4.0,"Banana, Cherry, Cinnamon, Maple","Black Pepper, Spice, Sugary, Vanilla, Wood",1,"Banana, Black Pepper, Maple, Tannins",
+231,MBR,7,24,06/25/2025,inherit,4.0,"Caramel, Cherry, Sweet, Vanilla","Cinnamon, Orange Zest",2,"Caramel, Warm",
+232,MBR,7,7,06/25/2025,#e9aa0a,4.0,"Bright Fruit, Toffee","Butter, Honey",3,Earthy,
+233,MBR,7,44,06/25/2025,#f1b824,2.0,"Banana, Bright Fruit","Malty, Wood",2,,
+234,MBR,7,24,06/25/2025,#e69605,5.0,Oak,Charred Oak,1,"Charred Oak, Dry, Warm",
+235,MBR,7,7,06/25/2025,#e79a0d,4.0,"Bright Fruit, Orange Peel","Spice, Vanilla",1,"Dry, Earthy",
+236,MBR,7,44,06/25/2025,#eaac08,3.0,"Banana, Cherry, Chocolate, Orange","Black Pepper, Malty, Sugary, Wood",2,"Black Pepper, Maple, Oak",
+237,MBR,7,24,06/25/2025,#e79c10,4.0,"Caramel, Sweet, Toffee, Vanilla","Charred Oak, Cinnamon, Cream Soda",3,"Charred Oak, Earthy Spice, Warm",
+238,MBR,7,7,06/25/2025,inherit,0.0,,,0,,
+239,MBR,7,44,06/25/2025,inherit,0.0,,,0,,
+240,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+241,MBR,7,7,06/25/2025,#dd7615,4.0,Orange Peel,"Bitter, Honey",2,Toffee,
+242,MBR,7,44,06/25/2025,#e1820d,3.0,Banana,Spice,2,"Banana, Black Pepper",
+243,MBR,7,24,06/25/2025,#bb3c2b,4.0,"Caramel, Cherry, Sweet","Charred Oak, Orange Zest",1,"Caramel, Warm",
+244,MBR,7,7,06/25/2025,inherit,0.0,,,0,,
+245,MBR,7,44,06/25/2025,inherit,0.0,,,0,,
+246,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+247,MBR,7,7,07/19/2025,inherit,0.0,,,0,,
+248,MBR,7,44,07/19/2025,inherit,0.0,,,0,,
+249,MBR,7,24,07/19/2025,inherit,0.0,,,0,,
+250,MBR,7,7,06/25/2025,inherit,4.0,"biscuits, Sweet, Toffee","Honey, Vanilla",2,Caramel,
+251,MBR,7,44,06/25/2025,inherit,3.0,Maple,Sugary,2,Banana,
+252,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+253,MBR,7,7,06/25/2025,inherit,0.0,,,0,,
+254,MBR,7,44,06/25/2025,inherit,0.0,,,0,,
+255,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+256,MBR,7,7,06/25/2025,#e7a013,3.0,Toffee,"Butter, Cream",3,"Caramel, Toffee",
+257,MBR,7,44,06/25/2025,#e59203,3.0,"Banana, Maple",Vanilla,2,Maple,
+258,MBR,7,24,06/25/2025,#de6e1e,4.0,"Caramel, Orange Peel","Cinnamon, Orange Zest",3,Caramel,
+259,MBR,7,7,06/25/2025,inherit,0.0,,,0,,
+260,MBR,7,44,06/25/2025,inherit,0.0,,,0,,
+261,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+262,MBR,7,7,06/25/2025,#e8a30f,4.0,Sweet,"Honey, Vanilla",2,Caramel,
+263,MBR,7,44,06/25/2025,#eaac08,5.0,Banana,Wood,2,"Banana, Nutmeg, Oak",
+264,MBR,7,24,06/25/2025,#e79b0e,5.0,Oak,Charred Oak,2,"Charred Oak, Earthy, Earthy Spice",
+265,MBR,7,7,06/25/2025,#f5c94c,3.0,biscuits,Bitter,1,Dry,first time trier.  I don’t taste the flavor yet. Just alcohol. I hope to figure that out.
+266,MBR,7,44,06/25/2025,#c1432d,0.0,,Black Pepper,2,,
+267,MBR,7,24,06/25/2025,inherit,0.0,,,2,,"So sorry, I can’t tell the difference."
+268,MBR,7,7,06/25/2025,#e79c10,4.0,Orange Peel,"Honey, Spice, Vanilla",2,Dry,
+269,MBR,7,44,06/25/2025,#f6bf37,5.0,"Banana, Cherry, Pineapple","Malty, Spice, Wood",2,Oak,
+270,MBR,7,24,06/25/2025,inherit,0.0,"Caramel, Sweet, Toffee, Vanilla","Clove, Cream Soda",2,"Caramel, Charred Oak, Earthy Spice, Warm",
+271,MBR,7,7,06/25/2025,#eaac08,2.0,Orange Peel,"Bitter, Spice",1,Earthy,
+272,MBR,7,44,06/25/2025,inherit,2.0,"Banana, Bright Fruit","Malty, Spice, Wood",2,"Maple, Oak, Tannins",
+273,MBR,7,24,06/25/2025,inherit,4.0,"Cherry, Oak, Orange Peel","Charred Oak, Clove, Orange Zest",2,"Charred Oak, Earthy Spice, Warm",
+274,MBR,7,7,06/25/2025,inherit,4.0,"Bright Fruit, Orange Peel","Baking Spices, Bitter, Spice",2,Earthy,
+275,MBR,7,44,06/25/2025,inherit,4.0,Cherry,"Clove, Malty, Sugary",2,Oak,
+276,MBR,7,24,06/25/2025,inherit,4.0,"Caramel, Toffee, Vanilla",Charred Oak,2,Earthy Spice,
+277,MBR,7,7,06/25/2025,#e79d12,3.0,"Orange Peel, Toffee","Baking Spices, Cream, Honey, Spice",1,"Dry, Earthy",
+278,MBR,7,44,06/25/2025,#e69403,4.0,"Banana, Bright Fruit, Cherry, Pineapple","Apple, Chocolate, Malty, Vanilla, Wood",2,"Black Pepper, Maple, Oak, Tannins",
+279,MBR,7,24,06/25/2025,#f1b723,4.0,"Caramel, Fudge, Oak, Toffee, Vanilla",Charred Oak,2,"Charred Oak, Earthy, Warm",The earthy notes come on a lot stronger than any of the spice elements 
+280,MBR,7,7,06/25/2025,#fef1a8,3.0,"biscuits, Bright Fruit, Orange Peel, Sweet","Baking Spices, Butter, Cream, Honey, Spice",1,"Caramel, Toffee",Great nose. A classic Irish whiskey that reminds me of sweet biscuits. 
+281,MBR,7,44,06/25/2025,#fbe66f,4.0,"Banana, Cinnamon, Maple","Clove, Malty, Spice, Wood",2,"Oak, Tannins",A good blended scotch. The nose and pallets are a little different. It's got a lot of punch on the finish and feels a little flat on the pallet 
+282,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+283,MBR,7,7,06/25/2025,inherit,0.0,,,0,,
+284,MBR,7,44,06/25/2025,inherit,0.0,,,0,,
+285,MBR,7,24,06/25/2025,inherit,0.0,,,0,,
+286,MBR,8,54,08/16/2025,#fad64a,3.0,"Coconut Oil, Oak","Apple, Cinnamon, Ginger",1,Sherry,Finish also tasted like dog water. 
+287,MBR,8,27,08/16/2025,inherit,0.0,,,0,,
+288,MBR,8,40,08/16/2025,inherit,0.0,,,0,,
+289,MBR,8,26,08/16/2025,inherit,0.0,,,0,,
+290,MBR,8,29,08/16/2025,inherit,0.0,,,0,,
+291,MBR,8,54,07/10/2025,inherit,0.0,,,0,,
+292,MBR,8,27,07/10/2025,inherit,0.0,,,0,,
+293,MBR,8,40,07/10/2025,inherit,0.0,,,0,,
+294,MBR,8,26,07/10/2025,inherit,0.0,,,0,,
+295,MBR,8,29,07/10/2025,inherit,0.0,,,0,,
+296,MBR,8,54,07/08/2025,inherit,0.0,,,0,,
+297,MBR,8,27,07/08/2025,inherit,0.0,,,0,,
+298,MBR,8,40,07/08/2025,inherit,0.0,,,0,,
+299,MBR,8,26,07/08/2025,inherit,0.0,,,0,,
+300,MBR,8,54,07/10/2025,#f6cb4c,0.0,Oak,,1,,Getting some marshmallow sweetness on the nose.
+301,MBR,8,27,07/10/2025,#f9db54,3.0,Peat,"Oak, Pepper",2,,
+302,MBR,8,40,07/10/2025,inherit,0.0,,,0,,
+303,MBR,8,26,07/10/2025,inherit,0.0,,,0,,
+304,MBR,8,29,07/10/2025,inherit,0.0,,,0,,
+305,MBR,8,54,07/10/2025,inherit,0.0,,,0,,
+306,MBR,8,27,07/10/2025,inherit,0.0,,,0,,
+307,MBR,8,40,07/10/2025,inherit,0.0,,,0,,
+308,MBR,8,26,07/10/2025,inherit,0.0,,,0,,
+309,MBR,8,29,07/10/2025,inherit,0.0,,,0,,
+310,MBR,8,54,07/09/2025,inherit,0.0,,,0,,
+311,MBR,8,27,07/09/2025,inherit,0.0,,,0,,
+312,MBR,8,40,07/09/2025,inherit,0.0,,,0,,
+313,MBR,8,26,07/09/2025,inherit,0.0,,,0,,
+314,MBR,8,29,07/09/2025,inherit,0.0,,,0,,
+315,MBR,8,54,07/29/2025,inherit,0.0,,,0,,
+316,MBR,8,27,07/29/2025,inherit,0.0,,,0,,
+317,MBR,8,40,07/29/2025,inherit,0.0,,,0,,
+318,MBR,8,26,07/29/2025,inherit,0.0,,,0,,
+319,MBR,8,29,07/29/2025,inherit,0.0,,,0,,
+320,MBR,8,54,07/29/2025,#f1b824,0.0,,,2,,
+321,MBR,8,27,07/29/2025,inherit,0.0,,,0,,
+322,MBR,8,40,07/29/2025,inherit,0.0,,,0,,
+323,MBR,8,26,07/29/2025,inherit,0.0,,,0,,
+324,MBR,8,29,07/29/2025,inherit,0.0,,,0,,
+325,MBR,8,54,07/10/2025,inherit,0.0,,,0,,
+326,MBR,8,27,07/10/2025,inherit,0.0,,,0,,
+327,MBR,8,40,07/10/2025,inherit,0.0,,,0,,
+328,MBR,8,26,07/10/2025,inherit,0.0,,,0,,
+329,MBR,8,29,07/10/2025,inherit,0.0,,,0,,
+330,MBR,9,1,07/10/2025,inherit,0.0,,,0,,
+331,MBR,9,6,07/10/2025,inherit,0.0,,,0,,
+332,MBR,9,20,07/10/2025,inherit,0.0,,,0,,
+333,MBR,9,52,07/10/2025,inherit,0.0,,,0,,
+334,MBR,9,1,07/06/2025,inherit,0.0,,,0,,
+335,MBR,9,6,07/06/2025,inherit,0.0,,,0,,
+336,MBR,9,20,07/06/2025,inherit,0.0,,,0,,
+337,MBR,9,52,07/06/2025,inherit,0.0,,,0,,
+338,MBR,9,1,07/04/2025,#eaac08,3.0,Clove,Oak,1,Toasted Oak,"Sweet nose, need to come back to this one 
+Bitter & strong oak on palate "
+339,MBR,9,6,07/04/2025,#fceb83,3.0,"Leather, Toffee","Dry, Oak",3,"Dry, Leather, Oak","Sweet sweet, fruity nose
+
+2nd round: fruity compote on nose. Jam
+
+Upped rating from 2 to 3
+"
+340,MBR,9,20,07/04/2025,#f9ce4b,3.0,"Grain, Toasted Nuts, Vanilla","Baking Spices, Ground Pepper, Wood",3,"Baking Spices, Oak","Add dry on palate
+SWEET nose. Marshmallow...candy store nose
+
+Oak on nose after water...lost sweetness."
+341,MBR,9,52,07/04/2025,#e07f0f,4.0,"Caramel, Chocolate, Dark Fruit, Honey, Vanilla",Spice,3,,Strong caramel nose
+342,MBR,9,1,07/04/2025,#e79e14,3.0,"Cinnamon, Clove","Grapefruit, Oak",1,"Toasted Oak, White Pepper","Bitter citrus like grapefruit peel, strong root"
+343,MBR,9,6,07/04/2025,#f6c544,3.0,"Leather, Orange Peel","Dry, Oak",1,"Dry, Leather, Oak",Butterscotch nose
+344,MBR,9,20,07/04/2025,#ecb00f,4.0,"Grain, Oak, Vanilla","Baking Spices, Caramel, Ground Pepper, Wood",3,"Oak, Tobacco Leaf",Warm finish
+345,MBR,9,52,07/04/2025,#e38a08,4.0,"Caramel, Chocolate, Honey","Apple, Caramel, Dark Fruit, Spice",4,"Apple, Honey","Dry, woody, spicy"
+346,MBR,9,1,07/08/2025,inherit,0.0,,,0,,
+347,MBR,9,6,07/08/2025,inherit,0.0,,,0,,
+348,MBR,9,20,07/08/2025,inherit,0.0,,,0,,
+349,MBR,9,52,07/08/2025,inherit,0.0,,,0,,
+350,MBR,9,1,07/07/2025,inherit,0.0,,,0,,
+351,MBR,9,6,07/07/2025,inherit,0.0,,,0,,
+352,MBR,9,20,07/07/2025,inherit,0.0,,,0,,
+353,MBR,9,52,07/07/2025,inherit,0.0,,,0,,
+354,MBR,10,33,10/21/2025,inherit,0.0,,,0,,
+355,MBR,10,2,10/21/2025,inherit,0.0,,,0,,
+356,MBR,10,39,10/21/2025,inherit,0.0,,,0,,
+357,MBR,10,34,10/21/2025,inherit,0.0,,,0,,
+358,MBR,10,21,10/21/2025,inherit,0.0,,,0,,
+359,MBR,10,13,10/21/2025,inherit,0.0,,,0,,
+360,MBR,10,33,10/23/2025,inherit,0.0,,,0,,
+361,MBR,10,2,10/23/2025,inherit,0.0,,,0,,
+362,MBR,10,39,10/23/2025,inherit,0.0,,,0,,
+363,MBR,10,34,10/23/2025,inherit,0.0,,,0,,
+364,MBR,10,21,10/23/2025,inherit,0.0,,,0,,
+365,MBR,10,13,10/23/2025,inherit,0.0,,,0,,
+366,MBR,10,33,10/23/2025,inherit,0.0,,,0,,
+367,MBR,10,2,10/23/2025,inherit,0.0,,,0,,
+368,MBR,10,39,10/23/2025,inherit,0.0,,,0,,
+369,MBR,10,34,10/23/2025,inherit,0.0,,,0,,
+370,MBR,10,21,10/23/2025,inherit,0.0,,,0,,
+371,MBR,10,13,10/23/2025,inherit,0.0,,,0,,
+372,MBR,11,22,06/16/2025,inherit,0.0,,,0,,
+373,MBR,11,50,06/16/2025,#e8a210,4.0,Wet Dog,"Brown Sugar, Honey, Vanilla",3,"Chocolate, Spicy",
+374,MBR,11,12,06/16/2025,inherit,0.0,,,0,,
+375,MBR,11,19,06/16/2025,inherit,0.0,,,0,,
+376,MBR,11,22,06/13/2025,#e0800f,3.0,"Oak, Sweet","Vanilla, Warm, Wood",1,Cinnamon,"Warmth in the finish. Nothing jumped out at me.
+
+2nd time around, I found mint (and a lot of it) on the nose. More vanilla on the nose. Also got that cinnamon bite at the finish! "
+377,MBR,11,50,06/13/2025,#fff7c5,4.0,"Charred Oak, Oak, Raisin, Vanilla, Wet Dog","Black Pepper, Charred Oak",1,Charred Oak,"4th and Last whiskey of the flight. Sweet nose, some spice on the palate.
+
+After letting it rest, found the wet dog at the nose along with the charred oak!"
+378,MBR,11,12,06/13/2025,#f7c039,3.0,"Carmel, Sweet","Black Pepper, Caramel",3,Wood,"3rd whiskey of the night.
+
+2nd time around (after Basil Hayden) I smell Cola."
+379,MBR,11,19,06/13/2025,#fbe064,2.0,"Sweet, Vanilla",Cinnamon,2,"Herbal, Licorice, Oak","Marshmallow on the nose.
+
+2nd time around, getting stale cola on the nose as well as oak. Also getting more oak on the finish than the first time around. Also oak and spice
+
+Stronger cinnamon on the palate than first time.
+
+"
+380,MBR,12,51,09/16/2025,inherit,0.0,,,0,,
+381,MBR,12,43,09/16/2025,inherit,0.0,,,0,,
+382,MBR,12,48,09/16/2025,inherit,0.0,,,0,,
+383,MBR,12,41,09/16/2025,inherit,0.0,,,0,,
+384,MBR,12,51,09/17/2025,#d85c2c,3.0,"Butter, Grain",Oak,3,Warm,
+385,MBR,12,43,09/17/2025,#f6c544,0.0,"Vanilla, Warm",,2,,
+386,MBR,12,48,09/17/2025,#cb4e2f,2.0,"Cherry, Maple","Baking Spices, Rye Spice",2,Warm,
+387,MBR,12,41,09/17/2025,#d2562d,3.0,"Baking Spices, Cinnamon","Bitter, Herbal",3,Earthy,
+388,MBR,12,51,09/15/2025,inherit,0.0,,,0,,
+389,MBR,12,43,09/15/2025,inherit,0.0,,,0,,
+390,MBR,12,48,09/15/2025,inherit,0.0,,,0,,
+391,MBR,12,41,09/15/2025,inherit,0.0,,,0,,
+392,MBR,12,51,09/17/2025,#e06727,3.0,Sweet Corn,Oak,2,"Oak, Warm",
+393,MBR,12,43,09/17/2025,#dc7218,3.0,"Oak, Sweet","Butter, Spice",1,"Oak, Warm",
+394,MBR,12,48,09/17/2025,#e79b0f,3.0,"Fruity, Honey",Baking Spices,2,"Cinnamon, Warm",
+395,MBR,12,41,09/17/2025,#e06628,5.0,"Brown Sugar, Vanilla","Spicy, Vanilla",3,"Orange Peel, Spice, Warm",
+396,MBR,12,51,09/17/2025,#f6cb4c,3.0,"Butter, Cream, Sweet","Bitter, Oak, Wood",3,"Oak, Toasted Nuts","Strong aftertaste, I was surprised that the note did not match the taste"
+397,MBR,12,43,09/17/2025,#f9da52,3.0,"Spice, Vanilla","Butter, Caramel",3,Warm,very very creamy
+398,MBR,12,48,09/17/2025,#fad44a,4.0,Maple,Caramel,2,"Butter, Cola, Vanilla, Warm","Very smooth and creamy when drinking, slick, resembles vanilla coke"
+399,MBR,12,41,09/17/2025,#f6c747,5.0,"Baking Spices, Brown Sugar","Corn, Toffee, Vanilla",2,"Malty, Spice, Warm",
+400,MBR,12,51,09/17/2025,#f9da53,3.0,"Butter, Cream, Sweet",,2,"Oak, Warm","Vanilla & honey on nose
+"
+401,MBR,12,43,09/17/2025,#fdec8b,3.0,"Oak, Spice, Sweet, Vanilla","Oak, Spice",2,"Bitter, Oak, Spice",
+402,MBR,12,48,09/17/2025,#f5c749,4.0,"Cherry, Citrus, Fruity","Baking Spices, Caramel, Oak",2,Warm,
+403,MBR,12,41,09/17/2025,inherit,0.0,,,0,,
+404,MBR,12,51,09/17/2025,#e8a112,4.0,"Cream, Sweet","Butter, Earthy",2,Oak,Vanilla - nose. 
+405,MBR,12,43,09/17/2025,inherit,4.0,Spice,"Earthy, Spice",3,"Bitter, Salty, Spice",
+406,MBR,12,48,09/17/2025,inherit,4.0,Maple,Rye Spice,2,Cinnamon,
+407,MBR,12,41,09/17/2025,inherit,5.0,"Brown Sugar, Cinnamon","Spicy, Toffee, Vanilla",2,"Spice, Warm",
+408,MBR,12,51,09/16/2025,inherit,0.0,,,0,,
+409,MBR,12,43,09/16/2025,inherit,0.0,,,0,,
+410,MBR,12,48,09/16/2025,inherit,0.0,,,0,,
+411,MBR,12,41,09/16/2025,inherit,0.0,,,0,,
+412,MBR,12,51,09/17/2025,inherit,3.0,"Cream, Sweet, Toasted Oak","Oak, Sweet Corn, Wood",2,"Oak, Toasted Nuts, Warm",
+413,MBR,12,43,09/17/2025,inherit,3.0,"Oak, Vanilla, Warm",Sweet Corn,2,"Apricot, Spice",
+414,MBR,12,48,09/17/2025,inherit,3.0,"Honey, Vanilla","Baking Spices, Wood",2,"Cinnamon, Warm",
+415,MBR,12,41,09/17/2025,inherit,3.0,"Cinnamon, Oak",Toffee,2,"Spice, Warm",
+416,MBR,12,51,09/17/2025,#e79c10,3.0,"Sweet, Sweet Corn","Bitter, Oak, Wood",2,Toasted Nuts,
+417,MBR,12,43,09/17/2025,#dc7218,3.0,"Spice, Sweet",,4,Apricot,
+418,MBR,12,48,09/17/2025,#e8a40f,3.0,Maple,"Baking Spices, Caramel",3,"Cola, Vanilla, Warm",
+419,MBR,12,41,09/17/2025,#f6c038,4.0,"Brown Sugar, Cinnamon, Vanilla","liquorice, Spicy, Toffee",4,"Malty, Orange Peel, Spice",
+420,MBR,12,51,09/17/2025,#f5c94c,4.0,"Cream, Sweet",Butter,3,Warm,Vanilla nose
+421,MBR,12,43,09/17/2025,#e1820d,4.0,"Spice, Vanilla","Caramel, Spice",3,Warm,
+422,MBR,12,48,09/17/2025,inherit,3.0,,Wood,1,,
+423,MBR,12,41,09/17/2025,inherit,5.0,"Brown Sugar, Vanilla",Toffee,3,"Spice, Warm",
+424,MBR,13,36,04/30/2025,#fad54a,3.0,"Sweet, Vanilla","Baking Spices, Cherry, Oak, Vanilla",2,"Smooth, Vanilla",Good baseline bourbon
+425,MBR,13,8,04/30/2025,#f7c13b,5.0,"Dark Fruit, Fig, Leather, Vanilla",Oak,1,"Oak Tannins, Spice",My favorite go-to bourbon!
+426,MBR,13,17,04/30/2025,#ecb010,3.0,"Almond, Breadiness, Caramel, Vanilla","Cinnamon, Creamy, Honey, Smooth, Spice",3,"Sweet, Vanilla",Longer finish.
+427,MBR,13,10,04/30/2025,#f6bf37,4.0,"Grapefruit Zest, Tangerine","Cocoa, Spicy",2,Baking Spices,
+428,MBR,13,31,04/30/2025,#dc7317,4.0,"Cherry, Fig, Honey","Caramel, Sandalwood",2,"Cinnamon, Molasses, Orange Zest",Good spice
+429,MBR,13,36,04/30/2025,inherit,3.0,Orange Peel,Apricot,2,Warm,
+430,MBR,13,8,04/30/2025,inherit,2.0,"Dark Fruit, Fig, Plum",Dried Cherry,3,Spice,
+431,MBR,13,17,04/30/2025,inherit,4.0,Floral,"Spice, Sweet",2,Oak,
+432,MBR,13,10,04/30/2025,inherit,5.0,Peppercorn,Cured Leather,2,Baking Spices,
+433,MBR,13,31,04/30/2025,inherit,3.0,"Clove, Coffee",Ginger,2,"Molasses, Orange Zest",
+434,MBR,13,36,04/30/2025,#ecb110,4.0,"Oak, Orange Peel, Vanilla","Caramel, Oak",2,"Spice, Warm",
+435,MBR,13,8,04/30/2025,#f7c13a,5.0,"Fig, Toffee",Toffee,1,"Sweet, Warm",
+436,MBR,13,17,04/30/2025,#eaad07,4.0,"Almond, Caramel","Creamy, Spice",2,Honey,
+437,MBR,13,10,04/30/2025,#e38a08,5.0,Cinnamon,"Cardamom, Spicy",2,Baking Spices,
+438,MBR,13,31,04/30/2025,#dd7615,3.0,"Cherry, Clove",Apricot,2,Rye Spice,
+439,MBR,13,36,04/30/2025,#e8a40f,3.0,Oak,"Baking Spices, Fruity",3,"Dry, Spice, Warm",
+440,MBR,13,8,04/30/2025,#f2b928,4.0,Toffee,Pepper,1,"Spice, Sweet",
+441,MBR,13,17,04/30/2025,#e38a08,4.0,Vanilla,"Smooth, Sweet",3,"Honey, Oak, Sweet",
+442,MBR,13,10,04/30/2025,#e69505,5.0,"Cinnamon, Tangerine",Spicy,2,Baking Spices,
+443,MBR,13,31,04/30/2025,#e38909,4.0,Clove,"Ginger, Sandalwood",1,"Nutmeg, Rye Spice",
+444,MBR,13,36,04/30/2025,inherit,0.0,"Honey, Oak, Sweet, Vanilla","Caramel, Oak, Vanilla",2,,
+445,MBR,13,8,04/30/2025,#dd701a,0.0,"Leather, Oak, Toffee, Vanilla",,2,,
+446,MBR,13,17,04/30/2025,#f7c13c,0.0,"Almond, Caramel, Honeysuckle",,2,,
+447,MBR,13,10,04/30/2025,#f9d04b,0.0,"Cinnamon, Grapefruit Zest",,2,,
+448,MBR,13,31,04/30/2025,#f6c441,4.0,"Clove, Fig, Honey","Apricot, Caramel",1,"Molasses, Nutmeg, Rye Spice",
+449,MBR,13,36,04/30/2025,#f6cb4c,2.0,,Baking Spices,3,"Spice, Warm",I didn't pick up any notes that were suggested for the nose or palate.
+450,MBR,13,8,04/30/2025,#dc7317,3.0,"Leather, Oak, Vanilla","Baking Spices, Pepper",2,"Oak Tannins, Spice",Lots of vanilla in the nose. A little leather
+451,MBR,13,17,04/30/2025,#e69707,3.0,"Almond, Caramel, Vanilla","Cinnamon, Spice",2,Oak,Fruity nose on the 2nd tad5ing after whistlepig
+452,MBR,13,10,04/30/2025,#e9a90a,0.0,"Grapefruit Zest, Tangerine",Spicy,3,,"Vanilla nose.
+
+Cola nose"
+453,MBR,13,31,04/30/2025,#fad44a,0.0,Fig,Ginger,4,"Cinnamon, Rye Spice",
+454,MBR,13,36,04/30/2025,#f9d24b,3.0,"Sweet, Vanilla","Butterscotch, Caramel",2,"Caramel, Warm",
+455,MBR,13,8,04/30/2025,#f6c038,3.0,"Dark Fruit, Toffee",Caramel,2,"Oak Tannins, Warm",Would want a chip a of ice
+456,MBR,13,17,04/30/2025,#e8a211,2.0,"Floral, Honeysuckle",Spice,1,Sweet,Warm
+457,MBR,13,10,04/30/2025,#e79a0c,4.0,Cinnamon,"Cardamom, Cured Leather, Spicy",3,"Baking Spices, Vanilla",Warm
+458,MBR,13,31,04/30/2025,#df7d11,4.0,"Cherry, Clove, Fig",Ginger,2,"Cinnamon, Molasses, Rye Spice",
+459,MBR,13,36,04/30/2025,inherit,0.0,,,0,,
+460,MBR,13,8,04/30/2025,inherit,0.0,,,0,,
+461,MBR,13,17,04/30/2025,inherit,0.0,,,0,,
+462,MBR,13,10,04/30/2025,inherit,0.0,,,0,,
+463,MBR,13,31,04/30/2025,inherit,0.0,,,0,,
+464,MBR,13,36,04/30/2025,#e79f13,4.0,"Oak, Sweet, Vanilla",Oak,3,"Clean, Spice, Warm",Initially burns the back of the throat
+465,MBR,13,8,04/30/2025,#df7c11,4.0,Vanilla,Dried Cherry,2,"Oak Tannins, Spice, Sweet, Warm",
+466,MBR,13,17,04/30/2025,#d85d2b,3.0,"Floral, Honeysuckle, Vanilla","Apple, Cinnamon, Creamy, Honey, Pear, Smooth, soft fruit, Spice, Sweet",1,Oak,Maybe not a wheat fan
+467,MBR,13,10,04/30/2025,#e9a70c,5.0,"Cinnamon, Grapefruit Zest, Tangerine","Cocoa, Spicy",3,"Citrus, Vanilla",Rye fan
+468,MBR,13,31,04/30/2025,#e0800f,4.0,"Cherry, Clove, Fig, Honey",Sandalwood,1,"Molasses, Nutmeg, Orange Zest, Rye Spice",
+469,MBR,14,14,10/18/2025,inherit,0.0,,,0,,
+470,MBR,14,28,10/18/2025,#edb214,5.0,"Breadiness, Floral, Malty, Mint","Clove, Pepper, Vanilla",3,"Butter, Hibiscus, Spice","“Legacy Reserve straight bourbon”
+N- Grass
+P- toffee, dark chocolate 
+F- charred oak"
+471,MBR,14,42,10/18/2025,inherit,0.0,,,2,,
+472,MBR,14,47,10/18/2025,#fad44a,3.0,"Cherry, Sweet, Toasted Oak","Cinnamon, Toasted Oak",3,"Dry, Floral, Ginger, Smoke","“Firehouse whiskey”
+N- grain
+P- spicy, vanilla
+F- butter, bitter"
+473,MBR,14,21,10/18/2025,inherit,0.0,,,0,,
+474,MBR,14,39,10/18/2025,inherit,0.0,,,0,,
+475,MBR,14,33,10/18/2025,#f7cb4c,4.0,"Oak, Orange Zest, Tobacco","Cinnamon, Vanilla",2,"Burnt Sugar, Charred Oak, Cracked Pepper, Leather","N- cereal
+P- oak, tobacco
+F- dry"
+476,MBR,14,2,10/18/2025,inherit,0.0,,,0,,
+477,MBR,14,18,10/18/2025,inherit,0.0,,,0,,
+478,MBR,26,8,05/09/2025,inherit,0.0,,,0,,
+479,MBR,26,17,05/09/2025,inherit,0.0,,,0,,
+480,MBR,26,10,05/09/2025,inherit,0.0,,,0,,
+481,MBR,26,31,05/09/2025,inherit,0.0,,,0,,
+482,MBR,26,8,05/16/2025,#d95d2b,0.0,,,2,,
+483,MBR,26,17,05/16/2025,inherit,0.0,,,0,,
+484,MBR,26,10,05/16/2025,inherit,0.0,,,0,,
+485,MBR,26,31,05/16/2025,inherit,0.0,,,0,,
+486,MBR,26,8,05/15/2025,inherit,0.0,,,0,,
+487,MBR,26,17,05/15/2025,inherit,0.0,,,0,,
+488,MBR,26,10,05/15/2025,inherit,0.0,,,0,,
+489,MBR,26,31,05/15/2025,inherit,0.0,,,0,,
+490,MBR,26,8,05/16/2025,inherit,0.0,,,0,,
+491,MBR,26,17,05/16/2025,inherit,0.0,,,0,,
+492,MBR,26,10,05/16/2025,inherit,0.0,,,0,,
+493,MBR,26,31,05/16/2025,inherit,0.0,,,0,,
+494,MBR,26,8,05/12/2025,inherit,0.0,,,0,,
+495,MBR,26,17,05/12/2025,inherit,0.0,,,0,,
+496,MBR,26,10,05/12/2025,inherit,0.0,,,0,,
+497,MBR,26,31,05/12/2025,inherit,0.0,,,0,,
+498,MBR,15,8,05/16/2025,#eeb317,0.0,,,2,,
+499,MBR,15,37,05/16/2025,inherit,0.0,,,0,,
+500,MBR,15,10,05/16/2025,inherit,0.0,,,0,,
+501,MBR,15,31,05/16/2025,inherit,0.0,,,0,,
+502,MBR,15,8,05/19/2025,inherit,0.0,,,0,,
+503,MBR,15,37,05/19/2025,inherit,0.0,,,0,,
+504,MBR,15,10,05/19/2025,inherit,0.0,,,0,,
+505,MBR,15,31,05/19/2025,inherit,0.0,,,0,,
+506,MBR,15,8,05/16/2025,#feee95,5.0,"Oak, Vanilla","Baking Spices, Pepper",3,"Oak Tannins, Spice",Smells good taste great
+507,MBR,15,37,05/16/2025,#f9d24b,4.0,Light Oak,"Honey, Orange Zest, Vanilla",2,"Cinnamon, Toasted Oak",Light taste
+508,MBR,15,10,05/16/2025,#eeb318,3.0,"Cinnamon, Tangerine",Cardamom,4,"Baking Spices, Citrus",Has a strong taste
+509,MBR,15,31,05/16/2025,#fff8cb,3.0,"Cherry, Clove","Ginger, Sandalwood",4,"Nutmeg, Rye Spice",Very spice but smells light
+510,MBR,15,8,05/16/2025,#e59203,3.0,"Dark Fruit, Oak","Baking Spices, Oak, Toffee",2,Oak Tannins,Average whisky. Not a lot of backend flavor
+511,MBR,15,37,05/16/2025,#eeb316,4.0,Sweet Corn,Honey,3,Brown Sugar,Good drinker. Nice flavor sweet and easy going down
+512,MBR,15,10,05/16/2025,#e69707,3.0,"Grapefruit Zest, Tangerine",Spicy,4,Citrus,Very unique compared to the rest. Nose is different than the palate. Fun to drink and pulls a lot of different characteristics. 
+513,MBR,15,31,05/16/2025,#dc7416,4.0,Cherry,"Caramel, Chocolate",2,"Nutmeg, Rye Spice",Another
+514,MBR,15,8,05/16/2025,#e0800f,3.0,"Dark Fruit, Oak, Vanilla","Dried Cherry, Oak, Toffee",2,"Oak Tannins, Spice",
+515,MBR,15,37,05/16/2025,inherit,3.0,,,2,,"74% corn, 14% wheat"
+516,MBR,15,10,05/16/2025,inherit,3.0,"Cinnamon, Peppercorn","Cardamom, Spicy",2,Vanilla,
+517,MBR,15,31,05/16/2025,inherit,4.0,,"Apricot, Caramel, Ginger",2,"Orange Zest, Rye Spice",
+518,MBR,15,8,05/16/2025,#e6990a,4.0,"Cigar Box, Toffee",,2,"Spice, Warm",
+519,MBR,15,37,05/16/2025,inherit,3.0,Light Oak,Honey,2,Toasted Oak,
+520,MBR,15,10,05/16/2025,#e1840c,5.0,Cinnamon,Spicy,2,Baking Spices,
+521,MBR,15,31,05/16/2025,inherit,5.0,Fig,Sandalwood,2,"Molasses, Rye Spice",
+522,MBR,15,8,05/16/2025,#dc7218,4.0,"Oak, Vanilla","Caramel, Dried Cherry",2,"Sweet, Warm",
+523,MBR,15,37,05/16/2025,#ebae0a,1.0,Light Oak,,2,,Rubbing alcohol finish and smell
+524,MBR,15,10,05/16/2025,#f6be35,5.0,Cinnamon,Spicy,2,Vanilla,"Sweet, smooth, nice!"
+525,MBR,15,31,05/16/2025,#df7d11,4.0,"Cherry, Clove, Honey","Apricot, Caramel, Chocolate",2,"Nutmeg, Rye Spice","Sweet, smooth"
+526,MBR,15,8,05/16/2025,#f0b61e,4.0,Cigar Box,Dried Cherry,2,"Spice, Sweet, Warm",Had a strong taste.  Firm but had after taste of acigar
+527,MBR,15,37,05/16/2025,#e79c11,5.0,Apple,"Caramel Apple, Honey",3,Toasted Oak,
+528,MBR,15,10,05/16/2025,#fad34a,3.0,"Grapefruit Zest, Tangerine","Cured Leather, Spicy",3,Baking Spices,Very strong and spicy
+529,MBR,15,31,05/16/2025,#dc612a,2.0,"Fig, Honey","Ginger, Sandalwood",4,"Orange Zest, Rye Spice",Very strong on taste.  Long after taste.  
+530,MBR,15,8,05/16/2025,inherit,0.0,,,0,,
+531,MBR,15,37,05/16/2025,inherit,0.0,,,0,,
+532,MBR,15,10,05/16/2025,inherit,0.0,,,0,,
+533,MBR,15,31,05/16/2025,inherit,0.0,,,0,,
+534,MBR,15,8,05/16/2025,inherit,4.0,"Oak, Vanilla","Baking Spices, Caramel, Oak, Pepper",2,"Oak Tannins, Warm",
+535,MBR,15,37,05/16/2025,#f9ce4b,2.0,"Light Oak, Pear, Sweet Corn","Honey, Vanilla",1,"Cinnamon, Toasted Oak",
+536,MBR,15,10,05/16/2025,#e79b0f,5.0,"Cinnamon, Tangerine","Cardamom, Cured Leather, Spicy",3,"Baking Spices, Citrus, Vanilla",
+537,MBR,15,31,05/16/2025,#e59005,2.0,"Cherry, Honey","Apricot, Caramel, Chocolate",1,"Cinnamon, Rye Spice",
+538,MBR,15,8,05/16/2025,inherit,0.0,,,0,,
+539,MBR,15,37,05/16/2025,inherit,0.0,,,2,,
+540,MBR,15,10,05/16/2025,inherit,0.0,,,0,,
+541,MBR,15,31,05/16/2025,inherit,0.0,,,0,,
+542,MBR,15,8,05/16/2025,#efb41a,5.0,"Oak, Vanilla","Baking Spices, Caramel",3,"Oak Tannins, Spice, Sweet",This was delicious
+543,MBR,15,37,05/16/2025,#eeb215,5.0,"Apple, Sweet Corn","Caramel Apple, Honey",3,"Brown Sugar, Toasted Oak",Tastes very good!
+544,MBR,15,10,05/16/2025,#e69707,5.0,"Cinnamon, Grapefruit Zest","Cardamom, Cured Leather, Spicy",2,"Baking Spices, Citrus",Also very good!
+545,MBR,15,31,05/16/2025,#b7372a,5.0,"Cherry, Clove, Honey","Apricot, Caramel, Sandalwood",1,"Molasses, Orange Zest, Rye Spice",All 4 were delicious 
+546,MBR,15,8,05/16/2025,inherit,3.0,Leather,Pepper,3,"Spice, Warm",Spicy warm finish comes on fast. Splash of water took away the bite but still spicy. 
+547,MBR,15,37,05/16/2025,#fded90,1.0,"Apple, Sweet Corn",,4,Toasted Oak,Heavy spice up front with a hot bitter finish
+548,MBR,15,10,05/16/2025,#e0800f,3.0,"Cinnamon, Peppercorn",Spicy,3,Baking Spices,It’s a rye
+549,MBR,15,31,05/16/2025,#dd622a,3.0,Fig,Caramel,3,Rye Spice,Would be good in a cocktail.  Smoothed out with a bit of ice/water added
+550,MBR,15,8,05/16/2025,#e9a60d,3.0,"Dark Fruit, Oak, Vanilla","Caramel, Oak",2,"Dark Fruit, Spice, Warm",
+551,MBR,15,37,05/16/2025,#fad44a,4.0,"Light Oak, Sweet Corn",Honey,2,"Cinnamon, Toasted Oak",
+552,MBR,15,10,05/16/2025,#f5ca4c,5.0,"Cinnamon, Peppercorn","Cardamom, Spicy",2,"Baking Spices, Vanilla",
+553,MBR,15,31,05/16/2025,#e79b0f,4.0,"Cherry, Clove","Apricot, Ginger",2,"Cinnamon, Orange Zest",
+554,MBR,15,8,05/16/2025,inherit,0.0,,,0,,
+555,MBR,15,37,05/16/2025,inherit,0.0,,,0,,
+556,MBR,15,10,05/16/2025,inherit,0.0,,,0,,
+557,MBR,15,31,05/16/2025,inherit,0.0,,,0,,
+558,MBR,15,8,05/16/2025,inherit,0.0,,,0,,
+559,MBR,15,37,05/16/2025,inherit,0.0,,,0,,
+560,MBR,15,10,05/16/2025,inherit,0.0,,,0,,
+561,MBR,15,31,05/16/2025,inherit,0.0,,,0,,
+562,MBR,15,8,05/16/2025,#e9aa09,5.0,,,2,,
+563,MBR,15,37,05/16/2025,inherit,0.0,,,0,,
+564,MBR,15,10,05/16/2025,inherit,0.0,,,0,,
+565,MBR,15,31,05/16/2025,inherit,0.0,,,0,,
+566,MBR,15,8,05/16/2025,#bc3c2c,5.0,Vanilla,,2,,
+567,MBR,15,37,05/16/2025,#e59203,4.0,"Light Oak, Sweet Corn",,2,,
+568,MBR,15,10,05/16/2025,#de6d1f,3.0,Peppercorn,,2,,
+569,MBR,15,31,05/16/2025,#dc602a,3.0,"Clove, Honey",,2,,
+570,MBR,15,8,05/16/2025,inherit,3.0,"Dark Fruit, Oak",Dried Cherry,2,"Dark Fruit, Warm",I usually like bourbons that are “creamier” This one was fruitier
+571,MBR,15,37,05/16/2025,inherit,4.0,"Apple, Light Oak",Vanilla,2,Toasted Oak,This is the “creamier” type I like
+572,MBR,15,10,05/16/2025,inherit,4.0,Cinnamon,"Cardamom, Spicy",2,Baking Spices,
+573,MBR,15,31,05/16/2025,inherit,4.0,"Coffee, Honey",Caramel,2,"Nutmeg, Rye Spice",
+574,MBR,15,8,05/16/2025,inherit,5.0,"Oak, Toffee, Vanilla","Baking Spices, Pepper",3,Warm,I liked it. 
+575,MBR,15,37,05/16/2025,#f9d950,5.0,"Apple, Light Oak, Pear",Orange Zest,4,Brown Sugar,N/a
+576,MBR,15,10,05/16/2025,#fad54a,5.0,"Cinnamon, Tangerine",Spicy,2,Baking Spices,Really good. 
+577,MBR,15,31,05/16/2025,#dd701a,5.0,Clove,Sandalwood,3,Rye Spice,Thank you! 
+578,MBR,15,8,05/16/2025,#e2860b,3.0,Plum,Dried Cherry,3,Bitter,Cinnamon smell
+579,MBR,15,37,05/16/2025,inherit,4.0,Apple,Caramel Apple,2,Toasted Oak,Love the name!!
+580,MBR,15,10,05/16/2025,#eaae09,5.0,Grapefruit Zest,Spicy,2,Baking Spices,Delicious!
+581,MBR,15,31,05/16/2025,#e2880a,4.0,Coffee,Apricot,2,Nutmeg,More bitter
+582,MBR,15,8,05/16/2025,#fadd5a,3.0,Vanilla,Baking Spices,3,"Spice, Warm",A little burn for me. Not smooth enough for me. 
+583,MBR,15,37,05/16/2025,#fbe268,3.0,Light Oak,Vanilla,2,Toasted Oak,Cool feeling when hits the palate. It’s ok for me. Probably wouldn’t buy. 
+584,MBR,15,10,05/16/2025,#e69504,4.0,Cinnamon,Spicy,4,Baking Spices,I like this one. Spicy but not burning. 
+585,MBR,15,31,05/16/2025,#e06628,4.0,Honey,Caramel,3,Rye Spice,Like this one. A little burn. 
+586,MBR,15,8,05/16/2025,inherit,5.0,"Dark Fruit, Vanilla",Caramel,3,Warm,Long lasting smooth taste. 
+587,MBR,15,37,05/16/2025,#f8cd4b,1.0,Light Oak,Honey,4,Cinnamon,Strong first touch. 
+588,MBR,15,10,05/16/2025,#f6c442,2.0,Cinnamon,Spicy,2,Baking Spices,Strong to the taste. 
+589,MBR,15,31,05/16/2025,#dd701b,5.0,Honey,Caramel,2,Rye Spice,Good strong really enjoyable. 
+590,MBR,15,8,05/16/2025,#eaab09,2.0,"Cigar Box, Oak",Oak,1,"Oak Tannins, Warm","Russell’s Reserve 10 Year Bourbon delivers a solid pour with classic depth. On the nose, I picked up oak, dark fruit, cigar box, and a touch of leather giving it an old-school, robust vibe. 
+
+The palate follows with oak, caramel, toffee, and dried cherry, layered nicely with baking spice and a hint of pepper. 
+
+The finish leans warm and tannic, with a short fade and lingering notes of spice and dark fruit. 
+
+at 45% ABV, it didn’t quite blow me away perhaps a bit too oak-heavy for my taste. Solid, but not unforgettable.
+
+ I’d rate it 2.5 stars."
+591,MBR,15,37,05/16/2025,#e8a50e,3.0,Light Oak,Vanilla,4,Toasted Oak,"Penelope Wheated Straight Bourbon surprised me in the best way. It’s soft, sweet, and full of charm like a warm slice of apple pie with a vanilla drizzle. 
+
+The nose pulled me in with notes of light oak, corn, and fresh orchard fruit. The palate followed through beautifully: caramel apple, honey, and just enough orange zest to keep things interesting. 
+
+But the finish that’s where it really stuck with me. Long and lingering, with toasted oak, cinnamon, and brown sugar that made me go back for another sip. 
+
+Not the boldest pour out there, but one I’d happily share with friends. Solid 3 stars."
+592,MBR,15,10,05/16/2025,#d2562d,3.0,"Cinnamon, Tangerine",Spicy,3,Citrus,"WhistlePig had me intrigued from the first whiff cinnamon, peppercorn, and citrus zest came in hot like a late-night kitchen spice raid. 
+
+The palate? Spicy, a little grassy, and full of character with cardamom and cured leather. It’s bold and not trying to please everyone like that one friend who always orders the weirdest thing on the menu and somehow pulls it off. The 48.28% ABV packs a confident punch, but the long, citrusy finish smooths it out beautifully. 
+
+This pour isn’t about being easy it’s about being memorable. I respect it. 
+
+Not my everyday sipper, but definitely worth the ride. Solid 3 stars."
+593,MBR,15,31,05/16/2025,#de622a,4.0,"Cherry, Honey",Chocolate,2,,
+594,MBR,15,8,05/16/2025,inherit,5.0,Vanilla,Caramel,3,"Spice, Sweet, Warm",This has to be my favorite
+595,MBR,15,37,05/16/2025,inherit,2.0,Light Oak,Orange Zest,1,Toasted Oak,Don’t taste honey
+596,MBR,15,10,05/16/2025,inherit,3.0,Tangerine,Spicy,3,Citrus,Strong taste
+597,MBR,15,31,05/16/2025,#f6c544,2.0,Clove,"Ginger, Sandalwood",4,Rye Spice,The smell doesnt like it tastes
+598,MBR,15,8,05/16/2025,#de7a12,2.0,"Oak, Toffee, Vanilla",Pepper,2,"Dark Fruit, Spice, Warm",It’s whiskey 
+599,MBR,15,37,05/16/2025,#e69302,3.0,Apple,"Orange Zest, Vanilla",2,Toasted Oak,"Straight bourbon 
+Good with rotisserie chicken "
+600,MBR,15,10,05/16/2025,#e69707,3.0,"Grapefruit Zest, Tangerine",Spicy,2,"Citrus, Vanilla","100% Rye
+Goes well with mixed greens salad "
+601,MBR,15,31,05/16/2025,#dc7218,3.0,"Cherry, Honey","Apricot, Caramel",2,"Orange Zest, Rye Spice","100% Rye
+Good with roasted carrots "
+602,MBR,15,8,05/16/2025,#f5bd32,3.0,,Pepper,3,,
+603,MBR,15,37,05/16/2025,#fad54a,4.0,Pear,,2,Cinnamon,
+604,MBR,15,10,05/16/2025,#f6bf36,5.0,Peppercorn,Spicy,2,Baking Spices,
+605,MBR,15,31,05/16/2025,#e06529,3.0,Honey,Apricot,3,,
+606,MBR,16,25,10/19/2025,inherit,0.0,,,0,,
+607,MBR,16,25,10/19/2025,inherit,0.0,,,0,,
+608,MBR,16,25,10/19/2025,inherit,0.0,,,0,,
+609,MBR,16,25,10/19/2025,inherit,0.0,,,0,,
+610,MBR,16,25,10/19/2025,inherit,0.0,,,0,,
+611,MBR,16,25,10/19/2025,inherit,0.0,,,0,,
+612,MBR,16,25,10/19/2025,inherit,0.0,,,0,,
+613,MBR,16,25,10/20/2025,inherit,0.0,,,0,,
+614,MBR,16,25,10/20/2025,inherit,0.0,,,0,,
+615,MBR,16,25,10/20/2025,inherit,0.0,,,0,,
+616,MBR,16,25,10/20/2025,inherit,0.0,,,0,,
+617,MBR,16,25,10/20/2025,inherit,0.0,,,0,,
+618,MBR,16,25,10/20/2025,inherit,0.0,,,0,,
+619,MBR,16,25,10/20/2025,inherit,0.0,,,0,,
+620,MBR,16,25,10/19/2025,#e9a60d,5.0,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+621,MBR,16,25,10/19/2025,#e9a60d,5.0,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+622,MBR,16,25,10/19/2025,#e9a60d,5.0,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+623,MBR,16,25,10/19/2025,#e9a60d,5.0,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+624,MBR,16,25,10/19/2025,#e9a60d,5.0,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+625,MBR,16,25,10/19/2025,#e9a60d,5.0,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+626,MBR,16,25,10/19/2025,#e9a60d,5.0,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+627,MBR,17,4,11/05/2025,#e69708,4.0,"Raisin, Unctuous","Fruit Tea, Honey",3,"Gingerbread, Molasses, Pipe Tobacco",
+628,MBR,17,35,11/05/2025,inherit,0.0,,,0,,
+629,MBR,17,30,11/05/2025,inherit,0.0,,,0,,
+630,MBR,17,46,11/05/2025,#9d241d,4.0,Raspberry Jam,"Dark Fruits, Fig, Red Fruits",0,"Chocolate, Toffee",Marshmallow on the nose.
+631,MBR,17,5,11/05/2025,#f7c23d,4.0,"Charred Oak, Fudge","Dry Spice, Toasted Oak, Vanilla",3,"Sweet Spice, Warm",
+632,MBR,17,4,11/05/2025,#f4bb2d,4.0,"Plum, Raisin","Fig, Fruit Tea, Honey",2,"Gingerbread, Pipe Tobacco","MK- 1022
+7 yr bourbon moonshine single barrel
+N- pepper, ginger
+P- oak, sarsaparilla, wheat
+F- smoke, charred oak, spice"
+633,MBR,17,35,11/05/2025,#de7814,5.0,"candied fruits, Grapefruit Zest","Fruity, Orange Zest",4,"Clove, Leather","MI-391
+8 yr high-barley rye moonshine single be
+N- wheat, oak
+P- peat, smoke, mint
+F- peat, smoke, spice, paprika"
+634,MBR,17,30,11/05/2025,#e06529,3.0,"Brown Sugar, Dried Fruit","Chai Spice, Molasses",2,"Clove, Oak Spice","N- zest, floral
+P- bitter, herbal
+F- charred oak, cinnamon"
+635,MBR,17,46,11/05/2025,#dd6f1c,3.0,Orange Zest,"Dark Fruits, Fig",3,"Orange Peel, Toffee","N- raisin, cereal
+P- spice, pepper, butter
+F- tobacco, smoke, pepper"
+636,MBR,17,5,11/05/2025,#e1820d,3.0,"candied fruits, Charred Oak, Cinnamon, Orange Peel","Clove, Dry Spice, Toasted Oak, Vanilla",2,"Charred Oak, Sweet Spice, Warm","N- salt
+P- pepper, cinnamon 
+F- paprika"
+637,MBR,19,63,12/06/2025,#d95d2b,0.0,"Caramel, Leather, Tobacco","Butterscotch, Caramel",1,"Charred Oak, Oak, Warmth",
+638,MBR,19,85,12/06/2025,#f9ce4b,0.0,"Baked Apples, Floral, Spice",Orange Peel,4,"burnt toast, Orange Peel, Sweet Spice",
+639,MBR,19,72,12/06/2025,#95261d,0.0,"Blackberry, Cinnamon, Dark Fruit, Earthy","Dark Fruit, Spicy, Peppery",3,"Brown Sugar, Spicy, Warm",
+640,MBR,21,66,11/23/2025,#dd7615,2.0,"Brown Sugar, Caramel, Sandalwood","Dried Fruit, Oak, Cinnamon Spice",2,"Clove, Sandalwood",
+641,MBR,21,59,11/23/2025,#b4342a,1.0,"Brown Sugar, Butter, Cooked sweet corn, Mesquite Smoke","Charred Oak, Sweet, Tobacco",3,"Earthy, Smokey",
+642,MBR,21,71,11/23/2025,#c0422c,2.0,"Brown Sugar, Orange Peel","Corn, Earthy, Molasses",1,Tannins,
+643,MBR,21,66,11/23/2025,#db602a,2.0,"Caramel, Grape","Cinnamon Spice, Barrel Char",2,Caramel,
+644,MBR,21,59,11/23/2025,#ad2d27,3.0,Mesquite Smoke,"Charred Oak, Tobacco, Chili Pepper",3,Smokey,
+645,MBR,21,71,11/23/2025,#d2562d,3.0,"Caramel, Pipe Tobacco","Hazelnut, Molasses",2,Vanilla Essence,
+646,MBR,27,66,11/22/2025,inherit,0.0,,,0,,
+647,MBR,27,59,11/22/2025,inherit,0.0,,,0,,
+648,MBR,27,71,11/22/2025,inherit,0.0,,,0,,
+649,MBR,22,78,11/27/2025,#fad84e,4.0,Vanilla,Anise,1,Cardamom,I will buy it 
+650,MBR,22,83,11/27/2025,#fffce2,4.0,"Charred Oak, Earthy","Medicinal, Sweet, Smokey",1,"Charred Oak, Dry",
+651,MBR,22,76,11/27/2025,#e8a310,5.0,Caramel,"Toffee, Brown Butter",2,"Caramel, Warmth",
+652,MBR,22,62,11/27/2025,#f7c23d,5.0,,Rye,1,Dry,My favorite 
+653,MBR,22,56,11/27/2025,#de6b21,5.0,"Cigar Box, Honeysuckle","Clove, Toffee",2,"Caramel, Warmth",
+654,MBR,21,66,11/23/2025,#e38909,3.0,"Brown Sugar, Caramel, Orange Peel, Vanilla","Molasses, Oak, Vanilla",2,"Caramel, Vanilla Essence",
+655,MBR,21,59,11/23/2025,#af2e28,3.0,"Brown Sugar, Mesquite Smoke","Black Pepper, Charred Oak, Marmalade, Tobacco",2,"Earthy, Oak, Smokey",
+656,MBR,21,71,11/23/2025,#e1820d,5.0,"Caramel, Orange Peel, Vanilla","Caramel, Molasses, Vanilla, Barrel Char",2,"Caramel, Honey, Oak, Heat",
+657,MBR,19,63,12/06/2025,#e8a50e,3.0,"Brown Sugar, Tobacco, Warm, Cinnamon Roll Dough","Cinnamon, Cornbread, Dark Cherry, Licorice",2,"Licorice, Spicy, Tobacco, Warmth",
+658,MBR,19,85,12/06/2025,#f5c849,4.0,"Brown Sugar, Caramel, Dark Fruit, Toasted Oak, Vanilla","Butterscotch, Caramel, Honey, Oak, Rich, Soft",2,"Oak, Sweet Spice, Vanilla, Warmth",
+659,MBR,19,72,12/06/2025,#d85c2c,2.0,"Black Pepper, Cinnamon, Earthy","Cherry, Dark Fruit, Oak Spice, Rye, Spicy, Peppery",3,"Dry, Ground Pepper, Plum, Spicy",
+660,MBR,19,63,12/06/2025,#df7e10,4.0,Oak,Cinnamon,2,Spicy,
+661,MBR,19,85,12/06/2025,,4.0,Vanilla,Rich,2,Spicy,
+662,MBR,19,72,12/06/2025,,3.0,Earthy,Peppery,2,Dry,
+663,MBR,22,78,11/27/2025,#f0b61f,3.0,"Vanilla, Creme Brulee",Spicy,2,Rye Spice,
+664,MBR,22,83,11/27/2025,#feee96,5.0,"Earthy, Peat, Chalk","Oak, Peat, Sweet",1,"Charred Oak, Peaty",
+665,MBR,22,76,11/27/2025,#eaab09,3.0,"Brown Sugar, Pineapple",Cinnamon,3,Spicy,
+666,MBR,22,62,11/27/2025,#f7c13a,4.0,"Dried Fruit, Sweet Peppers","Rye, Peppery",1,"Dry, Spice",
+667,MBR,22,56,11/27/2025,#e79b0e,5.0,"Brown Sugar, Cigar Box, Honeysuckle, Vanilla","Baking Spices, Peanut Brittle",1,"Oak, Simple Syrup, Spicy",
+668,MBR,21,66,11/23/2025,#f5bd32,2.0,"Caramel, Charred Oak, Dried Figs, Tea",,2,"Oak, Heat",Hot without some dilution
+669,MBR,21,59,11/23/2025,#da5e2b,1.0,"Corn grits, Mesquite Smoke, Oak","Charred Oak, Tobacco",1,Dry,
+670,MBR,21,71,11/23/2025,#c0412c,3.0,"Brown Sugar, Caramel, Toasted Oak","Corn, Molasses, Vanilla",3,"Heat, Vanilla Essence",
+671,MBR,19,63,12/06/2025,#eaab09,3.0,"Caramel, Honey, Leather, Tobacco","Baking Spices, Caramel, Oak",2,"Caramel, Charred Oak, Oak, Spicy, Warmth",
+672,MBR,19,85,12/06/2025,#e9a90a,4.0,"Caramel, Chocolate, Dark Fruit, Floral, Toasted Oak, Vanilla","Honey, Oak, Rich",3,"Caramel, Oak, Spicy, Tannins, Warmth",
+673,MBR,19,72,12/06/2025,#df6726,4.0,"Black Pepper, Cinnamon, Dark Fruit, Earthy","Anise, Oak Spice, Rich, Rye, Spicy, Peppery",1,"Dry, Spicy, Warm",
+674,MBR,19,63,12/06/2025,#e6980a,4.0,"Brown Sugar, Vanilla, Cinnamon Roll Dough","Sugary, Vanilla Bean",2,Spicy,
+675,MBR,19,85,12/06/2025,#dc612a,4.0,"Brown Sugar, Spice",Oak,2,"Oak, Spicy, Warmth",
+676,MBR,19,72,12/06/2025,#be3f2c,4.0,"Chocolate, Cinnamon","Rye, Spicy",2,"Spicy, Warm",
+677,MBR,21,66,11/23/2025,#e79e14,3.0,Brown Sugar,Barrel Char,2,Heat,
+678,MBR,21,59,11/23/2025,#9b251d,3.0,"Brown Sugar, Sweetness",Charred Oak,2,"Dry, Smokey",
+679,MBR,21,71,11/23/2025,,0.0,,,2,,
+680,MBR,21,66,11/22/2025,#ffffff,0.0,,,2,,
+681,MBR,21,59,11/22/2025,#f9da53,0.0,,,2,,
+682,MBR,21,71,11/22/2025,#f9ce4b,0.0,,,4,,
+683,MBR,27,66,11/22/2025,inherit,0.0,,,0,,
+684,MBR,27,59,11/22/2025,inherit,0.0,,,0,,
+685,MBR,27,71,11/22/2025,inherit,0.0,,,0,,
+686,MBR,19,63,12/06/2025,#e58f05,2.0,"Baking Spices, Oak, Vanilla, Warm","Baking Spices, Oak",2,Spicy,
+687,MBR,19,85,12/06/2025,#e2860b,4.0,"Caramel, Toasted Oak, Vanilla","Baking Spices, Caramel, Dark Chocolate",2,"Oak, Sweet Spice, Warmth",
+688,MBR,19,72,12/06/2025,#de6a22,2.0,"Black Currant, Black Pepper","Anise, Clove, Oak Spice, Spicy",2,"Ground Pepper, Spicy, Warm",
+689,MBR,19,63,12/06/2025,#ecb00f,3.0,"Brown Sugar, Honey, Maple, Warm, Cinnamon Roll Dough","Baking Spices, Caramel, Cinnamon, Licorice",3,"Leather, Oak, Spicy, Warmth","Great taste, medium flavor, spicy, "
+690,MBR,19,85,12/06/2025,#f4bc2f,4.0,"Baked Apples, Blackberry, Brown Sugar, Caramel, Chocolate, Cinnamon, Toasted Oak","Baking Spices, Clove, Oak, Rich",4,"Oak, Spicy, Sweet Spice, Warmth","Initially smooth, with a slow burning punch, and long finish. Second drink follows up strong punch with long finish. Initial drink feels it will be smooth, but follow-ups beg to differ dramatically. Rating based on initial drink. 2 starts on followups."
+691,MBR,19,72,12/06/2025,#e2850b,4.0,"Blackberry, Chocolate, Cinnamon","Oak Spice, Rich, Rye, Spicy",2,"Smooth, Spicy, Warm","Good and smooth! Peppery and spiced finish but not over bearing. Would love more sweetness, more boldness which is great! I want more flavors! It teases with hints of everything I like, that falls off quickly."
+692,MBR,19,63,12/06/2025,#e8a111,3.0,"Brown Sugar, Vanilla","Vanilla Cream, Vanilla Bean",3,Warmth,
+693,MBR,19,85,12/06/2025,#e1850c,4.0,"Brown Sugar, Caramel, Cinnamon, Spice, Vanilla","Butterscotch, Caramel, Honey",2,"Caramel, Oak",smooth
+694,MBR,19,72,12/06/2025,#dc612a,3.0,"Chocolate, Cinnamon","Cherry, Oak Spice, Spicy",2,"Brown Sugar, Spicy, Warm","smells like butter, powerful first taste "
+695,MBR,19,63,12/06/2025,#e79d12,4.0,"Citrus, Maple, Oak, Orange Zest, Vanilla","Caramel, Cinnamon, Dark Cherry, Sugary, Toffee, Vanilla Cream, Vanilla Bean",3,"Burnt Sugar, Cracked Pepper, Oak, Spicy",
+696,MBR,19,85,12/06/2025,#f9ce4b,4.0,"Brown Sugar, Caramel, Chocolate, Cinnamon, Dark Fruit, Spice, Vanilla","Butterscotch, Caramel, Clove, Honey, Toffee",2,"Caramel, Oak, Spicy, Sweet Spice, Vanilla, Warmth","Spicy, smoky, with a smooth finish."
+697,MBR,19,72,12/06/2025,#df6a23,4.0,"Blackberry, Chocolate, Cinnamon, Earthy","Brown Sugar, Cherry, Oak Spice, Rye, Spicy, Peppery, Chewy",1,"Cardamom, Dry, Ground Pepper, Smooth, Spicy, Warm","Spicy, peppery, with a smooth, quick finish."
+698,MBR,20,67,11/15/2025,inherit,0.0,,,0,,
+699,MBR,20,82,11/15/2025,inherit,0.0,,,0,,
+700,MBR,20,65,11/15/2025,inherit,0.0,,,0,,
+701,MBR,20,77,11/15/2025,inherit,0.0,,,0,,
+702,MBR,20,57,11/15/2025,inherit,0.0,,,0,,
+703,MBR,20,79,11/15/2025,inherit,0.0,,,0,,
+704,MBR,20,70,11/15/2025,inherit,0.0,,,0,,
+705,MBR,20,73,11/15/2025,inherit,0.0,,,0,,
+706,MBR,20,58,11/15/2025,inherit,0.0,,,0,,
+707,MBR,20,84,11/15/2025,inherit,0.0,,,0,,
+708,MBR,20,81,11/15/2025,inherit,0.0,,,0,,
+709,MBR,20,80,11/15/2025,inherit,0.0,,,0,,
+710,MBR,20,61,11/15/2025,inherit,0.0,,,0,,
+711,MBR,20,69,11/15/2025,inherit,0.0,,,0,,
+712,MBR,21,66,11/23/2025,#dd711a,3.0,"Brown Sugar, Caramel, Charred Oak, Orange Peel, Vanilla","Oak, Vanilla, Barrel Char",2,"Caramel, Oak, Heat","Light, drinkable on its own!"
+713,MBR,21,59,11/23/2025,#ab2b25,3.0,"Butter, Caramel, Sweetness","Charred Oak, Tea",2,Smokey,
+714,MBR,21,71,11/23/2025,,0.0,,,2,,
+715,MBR,19,63,12/07/2025,#fad34a,4.0,"Baking Spices, Orange Zest",,2,,
+716,MBR,19,85,12/07/2025,,0.0,,,2,,
+717,MBR,19,72,12/07/2025,,0.0,,,2,,
+718,MBR,20,67,11/16/2025,#e06627,4.0,"Oak, Vanilla",Spice,2,Warmth,six street soirit Burbon 10 year 
+719,MBR,20,82,11/16/2025,#de7814,3.0,Toasted Oak,Spice,1,Charred Oak,Brimstone whisky 53% roasted blue corn smoke 
+720,MBR,20,65,11/16/2025,#f0b51d,4.0,Butterscotch,Smooth,2,Light Oak,Blade and Bow  
+721,MBR,20,77,11/16/2025,,0.0,,,2,,
+722,MBR,20,57,11/16/2025,#dd6f1c,4.0,Plum,"Clove, Fig",2,Orange Peel,Andalucias whiskey  
+723,MBR,20,79,11/16/2025,,0.0,,,2,,
+724,MBR,20,70,11/16/2025,,0.0,,,2,,
+725,MBR,20,73,11/16/2025,#e9a70c,4.0,"Fruity, Rye Spice",Cardamom,1,Sweet,Hard truth 
+726,MBR,20,58,11/16/2025,,0.0,,,2,,
+727,MBR,20,84,11/16/2025,,0.0,,,2,,
+728,MBR,20,81,11/16/2025,,0.0,,,2,,
+729,MBR,20,80,11/16/2025,,0.0,,,2,,
+730,MBR,20,61,11/16/2025,#a52822,2.0,Sandalwood,Light Oak,2,"Smoke, Oaky",Hakata whisky  
+731,MBR,20,69,11/16/2025,,0.0,,,2,,
+732,MBR,22,78,12/13/2025,#f9d24b,4.0,"Vanilla, Creme Brulee","Spicy, Peppery",3,"Ground Pepper, Rye Spice",
+733,MBR,22,83,12/13/2025,#fff9d3,4.0,"Peat, Smoke","Honey, Oak, Smokey",3,"Chocolate, Spicy",
+734,MBR,22,76,12/13/2025,#f6c647,5.0,"Brown Sugar, Caramel, Vanilla","Baking Spices, Butterscotch",3,"burnt toast, Warmth",Licorice on palate 
+735,MBR,22,62,12/13/2025,#fef2ac,3.0,,"Rye, Spicy, Peppery",2,"Dry, Ground Pepper",
+736,MBR,22,56,12/13/2025,,4.0,Almond,,2,"burnt toast, Simple Syrup, Smooth",
+737,MBR,18,64,11/19/2025,#f9cf4b,4.0,"Malty, Orange, Piney","Apple, Toasted Cereal, Toffee",3,"Ginger, Spice, Warmth",
+738,MBR,18,68,11/19/2025,#fbe062,4.0,"Citrus, Dried Fruit, Light Oak","Oak, Spice, Sweet",2,"Clean, Sugary",Amazing nose.  Reminds me of being in a blood orange orchard in Sicily.  Can’t get enough of that scent.
+739,MBR,18,86,11/19/2025,#feed93,3.0,"Pear, Sweet","Honey, Spice",2,"Sugary, Warmth",
+740,MBR,18,75,11/19/2025,#fffffc,3.0,"Apple, Citrus, Fruity","Nuts, Spice, Sweetness",2,"Light Oak, Warmth",
+741,MBR,18,60,11/19/2025,#fef1a9,4.0,"Cream, Dried Fruit, Vanilla","Honey, Smooth",1,"Dry, Sweet",Really interesting nose. Hard to describe…
+742,MBR,21,66,11/23/2025,#e69302,2.0,"Orange Peel, Vanilla",Molasses,1,Heat,
+743,MBR,21,59,11/23/2025,#92261d,4.0,"Caramel, Mesquite Smoke, Oak","Black Pepper, Charred Oak",2,"Dry, Herbal, Smokey",
+744,MBR,21,71,11/23/2025,#e79b0f,4.0,"Orange Peel, Toasted Oak","Caramel, Dried Fruit, Vanilla",2,"Honey, Tannins",
+745,MBR,21,66,11/23/2025,#e79f13,2.0,"Brown Sugar, Orange Peel, Sandalwood, Vanilla, Tea",Cinnamon Spice,2,"Caramel, Clove, Menthol, Heat",
+746,MBR,21,59,11/23/2025,#7a2a1d,3.0,"Mesquite Smoke, Sweetness","Orange, Tobacco, Buttery, Chili Pepper",2,"Oak, Smokey, Buttery",Pairs well with chocolate pretzels
+747,MBR,21,71,11/23/2025,,0.0,,,2,,
+748,MBR,21,66,11/23/2025,#e1840c,4.0,"Caramel, Vanilla","Molasses, Vanilla",1,Caramel,Very smooth and good starter 
+749,MBR,21,59,11/23/2025,#99251d,4.0,"Brown Sugar, Oak, Sweetness",Charred Oak,2,"Oak, Smokey",
+750,MBR,21,71,11/23/2025,#c0412c,4.0,"Caramel, Vanilla, Maraschino Cherry","Chocolate, Molasses, Vanilla",2,"Caramel, Oak, Vanilla Essence",
+751,MBR,21,66,11/23/2025,#e7a012,0.0,Caramel,"Oak, Barrel Char",2,Menthol,
+752,MBR,21,59,11/23/2025,,0.0,,,2,,
+753,MBR,21,71,11/23/2025,,0.0,,,2,,
+754,MBR,21,66,11/23/2025,#a92b24,1.0,Orange Peel,Molasses,4,"Burnt Sugar, Clove, Heat",
+755,MBR,21,59,11/23/2025,#92261d,2.0,Mesquite Smoke,"Charred Oak, Tobacco",2,"Caramel, Smokey",Good pairing with chocolate pretzels
+756,MBR,21,71,11/23/2025,#dd701b,1.0,Toasted Oak,"Bitter, Molasses",3,Tannins,
+757,MBR,19,63,12/06/2025,#f5be34,5.0,"Caramel, Leather, Vanilla","Butterscotch, Caramel",1,"Caramel, Light, Buttered Rum, Warmth",
+758,MBR,19,85,12/06/2025,#e8a40f,3.0,"Charred Oak, Floral, Spice, Vanilla","Butterscotch, Caramel, Rich",2,"Caramel, Oak, Spicy, Warmth",
+759,MBR,19,72,12/06/2025,#e6990a,4.0,"Cinnamon, Dark Fruit, Earthy",Rich,3,"Brown Sugar, Dry, Smooth, Warm",
+760,MBR,19,63,12/06/2025,,0.0,,,2,,
+761,MBR,19,85,12/06/2025,inherit,0.0,Spice,Rich,2,Oak,
+762,MBR,19,72,12/06/2025,,0.0,Cinnamon,"Rich, Spicy",2,Spicy,
+763,MBR,18,64,11/19/2025,#fef2ad,4.0,"Malty, Orange, Peat","Toasted Cereal, Toffee",3,"Ginger, Pepper, Spice, Warmth",
+764,MBR,18,68,11/19/2025,#fffbe0,4.0,"Citrus, Dried Fruit, Floral, Honey, incense","Spice, Sweet, Vanilla",3,"Spice, Sugary, Warm",
+765,MBR,18,86,11/19/2025,#fff8cb,4.0,"Pear, Sweet",Spice,1,"Sweet, Warmth",
+766,MBR,18,75,11/19/2025,#ffffff,3.0,Fruity,"Malty, Spice",2,"Light Oak, Warmth",
+767,MBR,18,60,11/19/2025,#fffbde,4.0,"Dried Fruit, Piney",Spicy,1,"Sweet, Warmth",Spice on the nose 
+768,MBR,22,78,11/27/2025,#f5bd33,3.0,Vanilla,"Rye, Spicy",1,Rye Spice,
+769,MBR,22,83,11/27/2025,#fbe874,3.0,"Charred Oak, Smoke","Butterscotch, Oak, Smokey",3,"Charred Oak, Smoky",
+770,MBR,22,76,11/27/2025,#e06628,4.0,"Caramel, Coconut","Butterscotch, Toffee",2,"Toffee, Warmth",
+771,MBR,22,62,11/27/2025,#e8a112,4.0,"Black Pepper, Earthy","Clean, Rye",1,Spice,
+772,MBR,22,56,11/27/2025,#c5472d,4.0,"Brown Sugar, Charred Oak, Leather","Clove, Toffee",2,"Baking Spices, Warmth",
+773,MBR,21,66,11/23/2025,#edb112,5.0,"Brown Sugar, Caramel, Orange Peel",Vanilla,2,"Caramel, Vanilla Essence",I like it. Slightly sweet
+774,MBR,21,59,11/23/2025,,4.0,"Brown Sugar, Butter, Mesquite Smoke, Sweetness","Charred Oak, Orange, Buttery",2,Buttery,Pairs well with chocolate pretzels 
+775,MBR,21,71,11/23/2025,,0.0,,,2,,
+776,MBR,19,63,12/06/2025,#e79b0f,4.0,"Brown Sugar, Vanilla",Licorice,3,"Spicy, Warmth",
+777,MBR,19,85,12/06/2025,#e1840c,4.0,Spice,"Clove, Oak",2,"Spicy, Tannins",
+778,MBR,19,72,12/06/2025,#b7372a,3.0,Earthy,"Brown Sugar, Oak Spice, Tannins",2,"Smooth, Spicy, Warm",
+779,MBR,21,66,11/22/2025,#f6bf37,2.0,"Caramel, Orange Peel, Vanilla",Cinnamon Spice,2,"Caramel, Vanilla Essence",
+780,MBR,21,59,11/22/2025,#f6c544,1.0,"Corn grits, Mesquite Smoke, Oak","Marmalade, Sweet, Tea",2,Buttery,
+781,MBR,21,71,11/22/2025,#e9aa0a,5.0,"Dark Fruit, Pipe Tobacco, Vanilla","Bitter, Black Pepper, Caramel",2,Clove,
+782,MBR,21,66,11/23/2025,#df6924,4.0,Caramel,"Almond, Barrel Char",2,"Menthol, Oak, Heat",
+783,MBR,21,59,11/23/2025,#ad2d27,2.0,"Brown Sugar, Mesquite Smoke","Black Pepper, Charred Oak, Tobacco",1,"Earthy, Oak, Smokey",
+784,MBR,21,71,11/23/2025,#d75b2c,3.0,Toasted Oak,Barrel Char,3,Heat,
+785,MBR,20,67,11/16/2025,#edb112,5.0,"Caramel, Vanilla","Maple, Spice",2,"Smooth, Spice, Warmth",SBW10 David Ops Director
+786,MBR,20,82,11/16/2025,#f5c94c,4.0,Corn,"Maple, Toffee",1,Sweet,Balcones. TX finish in wine cask blue corn
+787,MBR,20,65,11/16/2025,#e79d13,5.0,Butterscotch,"Oak, Smooth",2,"Dry, Light Oak",22yr and 6yr. Blade & Bow. 
+788,MBR,20,77,11/16/2025,,0.0,,,2,,
+789,MBR,20,57,11/16/2025,#f9cf4b,5.0,"Nutmeg, Smoke","Chocolate, Fruit Cake",2,Orange Peel,Andulusia. Trippledistilled. 
+790,MBR,20,79,11/16/2025,,0.0,,,2,,
+791,MBR,20,70,11/16/2025,,0.0,,,2,,
+792,MBR,20,73,11/16/2025,#e79b0e,5.0,"Fruity, Rye Spice, Vanilla",,1,"Oaky, Warmth",Hard Truth. Sweet mash bourbon. 
+793,MBR,20,58,11/16/2025,,0.0,,,2,,
+794,MBR,20,84,11/16/2025,,0.0,,,2,,
+795,MBR,20,81,11/16/2025,,0.0,,,2,,
+796,MBR,20,80,11/16/2025,,0.0,,,2,,
+797,MBR,20,61,11/16/2025,#e79b0e,5.0,"Citrus Zest, Floral","Honey, Light Oak, Smooth, Sweetness",1,"Dry, Smoke",Indri. 
+798,MBR,20,69,11/16/2025,,0.0,,,2,,
+799,MBR,22,78,11/27/2025,#e79c11,4.0,"Vanilla, Creme Brulee","Rye, Peppery",1,Rye Spice,
+800,MBR,22,83,11/27/2025,#fbe975,2.0,"Peat, Smoke","Peat, Smokey",2,Smoky,
+801,MBR,22,76,11/27/2025,#e79d12,4.0,"Brown Sugar, Caramel","Baking Spices, Butterscotch, Clove",2,"Spicy, Tropical Fruit",
+802,MBR,22,62,11/27/2025,#e69707,4.0,Dried Fruit,Anise,1,"Cardamom, Spice",
+803,MBR,22,56,11/27/2025,#dc7416,0.0,Cigar Box,Clove,2,"burnt toast, Smooth",
+804,MBR,20,67,11/16/2025,inherit,0.0,,,2,,
+805,MBR,20,82,11/16/2025,#c6492e,3.0,"Caramel, Toasted Oak",,3,,Kylie Boaz - Spec's 
+806,MBR,20,65,11/16/2025,,3.0,Toasted Oak,,2,,"Andalusia 
+
+Campfire on the nose! Spices all over the place
+Mario (have is business card)"
+807,MBR,20,77,11/16/2025,,0.0,,,2,,
+808,MBR,20,57,11/16/2025,#f7cc4b,3.0,"Iodine, Peat, Smoke","Chocolate, Peat Reek",3,"Dry, Oak Tannins",Ardbeg Islay Ten
+809,MBR,20,79,11/16/2025,,0.0,,,2,,
+810,MBR,20,70,11/16/2025,,4.0,"Caramel, Fruity, Plum, Raisin, Vanilla",Peat Reek,2,Oak Tannins,INDRI Dru
+811,MBR,20,73,11/16/2025,,4.0,"Black Pepper, Sweet, Vanilla","Clove, Ginger, Smooth, Warm",2,"Dry, Oaky, Warmth",Kooper family Rye
+812,MBR,20,58,11/16/2025,,3.0,"Mint, Oak, Vanilla","Smooth, Warm",2,,"10 year aged barrel proof rye
+Redemption - spoke with James Joseph. They are focused in n Texas in 2026"
+813,MBR,20,84,11/16/2025,,0.0,,,2,,
+814,MBR,20,81,11/16/2025,,0.0,,,2,,
+815,MBR,20,80,11/16/2025,,0.0,,,2,,
+816,MBR,20,61,11/16/2025,,0.0,,,2,,
+817,MBR,20,69,11/16/2025,,0.0,,,2,,
+818,MBR,21,66,11/23/2025,inherit,0.0,,,0,,
+819,MBR,21,59,11/23/2025,inherit,0.0,,,0,,
+820,MBR,21,71,11/23/2025,inherit,0.0,,,0,,
+821,MBR,18,64,11/18/2025,inherit,0.0,,,0,,
+822,MBR,18,68,11/18/2025,inherit,0.0,,,0,,
+823,MBR,18,86,11/18/2025,inherit,0.0,,,0,,
+824,MBR,18,75,11/18/2025,inherit,0.0,,,0,,
+825,MBR,18,60,11/18/2025,inherit,0.0,,,0,,
+100cd0e8-babe-46a8-b429-848ac120b33f,,,,12/29/2025,,4.0,"Peat, Campfire","Earthy, Smokey",0,"Smoky, Dry",Test. Updating notes
+58575f80-c305-4918-94a4-a5f47cd1251c,,,,12/29/2025,,4.0,"Campfire, Smoke","Earthy, Smokey, Medicinal",0,"Astringent, Dry, Peaty",Testing. Came back to save note.
+a559ec2b-ef8d-4499-8f54-31205c78baa9,,,,01/03/2026,,4.0,Black Pepper,Spicy,0,Spicy,"Strong spice but smooth, lasting burn in the throat"
+d945c919-3e50-4450-8eae-aa44c2fc4134,,,,01/03/2026,,4.0,Cinnamon,Spicy,0,Cardamom,"Sweet aroma, no real burn on the finish"
+3c534c26-0793-4b19-a6cf-0baf6beb92fd,,,,03/30/2026,,3.0,,,0,,n/a
+f1056130-96d1-4966-9cd7-7b2704c92ded,,,db7de0be-9969-44eb-929d-e5edba708c28,01/10/2026,,5.0,,,0,,n/a
+95eb195f-8687-4f31-84f9-1ee85824ca8d,,,db7de0be-9969-44eb-929d-e5edba708c28,01/10/2026,,0.0,,,0,,n/a
+4e28bb36-a6dc-4736-b8a9-a0bbabe89284,,,db7de0be-9969-44eb-929d-e5edba708c28,01/10/2026,,4.0,Caramel,Butterscotch,0,"Warmth, Oak, Spicy",n/a
+1be0cd8a-34d4-4a70-9062-2293b8978f1c,,,,01/03/2026,,4.0,Cinnamon,Anise,0,Cardamom,Sweet aroma on the nose
+7aede06f-10e6-4f6c-8fe5-ab84b6414e83,,,,11/24/2025,,4.0,"Brown Sugar, Citrus Zest, Caramelized Sugar","Leather, Dried Fruit, Honey",0,"Medium, Sweet, Warming",Better than an old pussy.
+ac70ef3b-1c8b-4ecf-9969-490fab32c660,,,,10/16/2025,,4.0,"Fresh Oak, Herbal, Floral, Citrus Zest, Orchard Fruit","Citrus, Dried Fruit, Honey",0,"Dry, Warming",n/a
+c6d9bb17-0180-4095-a65c-73fdbd29dd44,,,,03/06/2026,,5.0,Charred Oak,Toffee,0,"Oak, Spicy","Limited edition (only sourced whiskey for this producer).
+
+Blend:
+-Scraped/Recharged barrels 96% 12 year Tennessee
+-4% 15yr bourbon from Indiana blend
+
+Almost a slightly burnt maple syrup texture/flavor. Medium-Lomg finish, in my opinion."
+8b735003-5ab2-46bd-8f9e-23553dc6e751,,,,03/30/2026,,3.0,,,0,,n/a
+1a52ad2c-927d-4d8f-9ed2-fccace2e75d7,,,e55e7432-a778-4e54-a950-faa21d07fb21,01/12/2026,,0.0,,,0,,n/a
+c9048583-78eb-4ffe-80ba-9a10079453e9,,,e55e7432-a778-4e54-a950-faa21d07fb21,01/10/2026,,5.0,,,0,,n/a
+ce86c8ff-0f18-445b-a59d-1d4ba9e229db,,,e55e7432-a778-4e54-a950-faa21d07fb21,01/10/2026,,5.0,"Baking Spices, Vanilla",Toffee,0,Caramel,n/a
+b05f953e-9b22-4dff-9724-8a64157aea28,,,e55e7432-a778-4e54-a950-faa21d07fb21,01/10/2026,,0.0,,,0,,n/a
+04602c6d-d57d-4021-ab66-2e1d1a2d2c80,,,e55e7432-a778-4e54-a950-faa21d07fb21,01/10/2026,,5.0,,,0,,n/a
+1b7ba4a0-4c65-4479-a185-eb6b74432058,,,3e2c0907-2390-488b-bf1b-e85c2ce5bfc4,03/06/2026,,,,,0,,n/a
+ba6dd5c4-18c5-49a8-b0aa-fd2da39f859d,,,3e2c0907-2390-488b-bf1b-e85c2ce5bfc4,01/10/2026,,4.0,,,0,,n/a
+2d6a2491-bffb-4f55-8187-4fecfd1f985f,,,3e2c0907-2390-488b-bf1b-e85c2ce5bfc4,01/10/2026,,0.0,,,0,,n/a
+357262b0-033b-4465-ac19-fdef0707f31f,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,01/10/2026,,5.0,,,0,,n/a
+9be14f55-a07f-4020-a167-b80161808624,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,01/29/2026,,,,,0,,n/a
+197a0c57-ad24-4556-803a-15006f1dab15,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,01/10/2026,,0.0,,,0,,n/a
+a037d616-9778-4016-9cb5-69c88e7d6a31,,,6d8c4ceb-f245-4fac-baaa-990a5ecc62af,01/10/2026,,5.0,,,0,,n/a
+d175b80f-4f46-444a-9dad-f4c2a63a504f,,,,01/03/2026,,3.0,Earthy,Spicy,0,Spicy,n/a
+8ffc785f-ec75-49a8-ab53-9ad6298c3665,,,,01/03/2026,,2.0,Charred Oak,Baking Spices,0,Spicy,n/a
+f17848d1-db17-483f-ae6b-5e01f60e1323,,,,01/03/2026,,3.0,Caramel,Butterscotch,0,"Caramel, Spicy",n/a
+0bd23720-6567-4102-8434-b8a3ce98da84,,,,01/03/2026,,5.0,"Campfire, Peat, Tar","Medicinal, Brine",0,Peaty,"Delicious with oysters, clams, anything from the sea. Delicously briney and peaty."
+7435a217-7ec0-4294-8d86-33ca79da3d8f,,,,03/06/2026,,4.0,"Black Pepper, Dill","Peppery, Spicy",0,"Cardamom, Ground Pepper, Spicy",n/a
+273bea3f-9be2-41e8-a7a5-d44b67c7b15e,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/10/2026,,,,,0,,n/a
+e6131251-f6a3-4540-ab99-5488c0018480,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/10/2026,,3.0,"Bonfire, Campfire, Peat, Smoke","Earthy, Petrol, Smokey",0,"Peaty, Smoky",n/a
+7811c15d-7315-4688-9b10-0468a298157d,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/10/2026,,,,,0,,n/a
+89e79a9c-a3ce-427c-98c6-4db922fb0aa9,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/10/2026,,,,,0,,n/a
+40b419ec-c910-4a07-9275-b858385d6da9,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/10/2026,,0.0,,,0,,n/a
+a5759d5c-b996-4b2a-882c-d5e0f8dd3469,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/12/2026,,,,,0,,n/a
+1503eeb3-b5e5-46f6-ab1c-45dadd8d8aaa,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/10/2026,,1.0,"Smoke, Peat","Petrol, Medicinal",0,"Smoky, Peaty",n/a
+1bbe0056-017e-498c-acfb-e2aee7975e8d,,,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,01/10/2026,,5.0,,,0,,n/a
+74ae83ea-11b1-4503-9f3f-79f611bfc5ba,,,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,01/10/2026,,5.0,,,0,,n/a
+8b5b2ce9-0d2e-4fa8-a341-7cad13662fac,,,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,01/10/2026,,4.0,Vanilla,Spicy,0,Warmth,n/a
+d65fb48d-f4cc-456d-a80c-3ee5aacd1aff,,,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,01/10/2026,,5.0,"Caramel, Oak, Vanilla","Honey, Smooth, Sweetness",0,"Dry, Warmth",n/a
+647eff14-dc50-44f3-965d-760adee4c96b,,,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,01/10/2026,,5.0,,,0,,n/a
+dd1ca639-f6e8-4b41-b36f-7b1e9dfb4a40,,,3d4659d3-d0fc-4198-858b-063dd6a4b485,01/10/2026,,5.0,Charred Oak,"Baking Spices, Clove",0,Warmth,n/a
+65bd2535-ca55-429e-a28c-77a2fd6a34d7,,,3d4659d3-d0fc-4198-858b-063dd6a4b485,01/14/2026,,0.0,Brown Sugar,Baking Spices,0,,n/a
+ffdc7d18-ef15-410d-9baf-f4b2a3b349ad,,,3d4659d3-d0fc-4198-858b-063dd6a4b485,01/10/2026,,5.0,,,0,,n/a
+603ecf3a-94e3-40ca-bfdd-490f5d305685,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,4.0,"Bonfire, Campfire, Smoke","Earthy, Earthy Spice, bonfire, Smokey",0,,n/a
+493c8555-8c44-413a-88fb-29fa17c1356d,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,2.0,"Peat, Smoke","Smokey, Earthy, Earthy Spice",0,"Peaty, Ashy",n/a
+4c9a5775-48c1-48df-9671-0d121c65e567,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,0.0,"Campfire, Bonfire","Earthy Spice, Smokey",0,"Smoky, Peaty",DELICIOUS
+34de4277-a82f-46a4-bdf2-894a4b5fcd99,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,,,,0,,n/a
+d09b83ea-e6ca-45bf-9bbb-3fe4d3c070b0,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,1.0,"Peat, Iodine",Earthy,0,Peaty,n/a
+df79523d-48a8-4170-9aaa-5f0d93dc5269,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,4.0,"Bonfire, Peat, Sea Salt, Smoke","Smokey, Earthy, Citrus",0,"Ashy, Peaty, Smoky, Vanilla","Smooth, warm finish"
+03e22920-646b-4b0f-b1d7-170f524bbbef,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,1.0,"Smoke, Peat",Smokey,0,Peaty,Peat is just too much. Not enjoyable
+78d9ddf3-041e-4379-a218-011f348b38a8,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,0.0,"Iodine, Smoke, Campfire, Bonfire","Smokey, Medicinal, bonfire",0,"Vanilla, Ashy, Astringent, Smoky",n/a
+14ff0f70-a24f-4d06-b216-e28750546c79,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,1.0,Iodine,"Medicinal, Minerality",0,Astringent,n/a
+03ccb75f-4c26-4a40-98d4-9c76d9c307d0,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,1.0,"Bonfire, Peat, Melon","Black Pepper, Earthy Spice",0,"Smoky, Dry, Ashy",Not a big fan of scotch
+73d46d7b-d2a6-4945-af7c-90026b0d17e5,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,1.0,"Peat, Smoke","Earthy Spice, Smokey",0,Astringent,n/a
+773838e0-a582-4458-b1f0-09a2c1f05a35,,,c9e15857-f712-4ee9-bbcd-8f35153770a5,04/10/2026,,3.0,"Iodine, Peat","Grilled Lemons, Medicinal",0,,n/a
+1eefdad9-ed5b-4d72-80af-323df7c1e25c,,,,01/01/2026,,3.0,"Campfire, Peat","Smokey, Earthy",0,"Smoky, Dry",n/a
+f1c34856-dc43-4d45-a33d-4eadbf0ae5da,,,,01/09/2026,,0.0,Brown Sugar,Baking Spices,0,,n/a
+8b692b27-29f9-4fe4-8c85-057a15726053,,,,01/10/2026,,5.0,Cooked Sweet Corn,Sweet,0,Sweet,n/a
+312cc48f-80cd-4022-a3c8-dbe9671f1157,,,2b2a1b2a-71bd-4a6a-bdff-59035da1aafa,01/10/2026,,3.0,Brown Sugar,"Baking Spices, Spicy",0,"Warmth, Dry, Baking Spices",n/a
+4f86a446-5a78-41da-b935-2f75aead4ca9,,,2b2a1b2a-71bd-4a6a-bdff-59035da1aafa,01/10/2026,,2.0,Brown Sugar,Spicy,0,"Baking Spices, Warmth",n/a
+a5c15c86-b9a4-401b-9594-9fb4d63a102c,,,2b2a1b2a-71bd-4a6a-bdff-59035da1aafa,01/10/2026,,5.0,,,0,,n/a
+ed3d4e04-4b8f-4103-8ba2-cd9d8b071770,,,6b276139-bde2-4d81-8b17-4a33ad43dbc0,03/21/2026,,,,,0,,n/a
+744d6b0a-c7ec-4051-bc5e-0f92b3d7b31f,,,6b276139-bde2-4d81-8b17-4a33ad43dbc0,03/06/2026,,0.0,,"Citrus Peel, Vanilla, Spicy, Smooth",0,,This is for Bo's benefit.
+28e29ed6-3fa1-402a-8d18-8cd842484810,,,6b276139-bde2-4d81-8b17-4a33ad43dbc0,03/19/2026,,0.0,"Baking Spices, Fruity, Vanilla","Citrus Peel, Savory, Spicy",0,"Baking Spices, Oaky, Warmth","Quite delicious, a little woody."
+e5569265-e91e-4cfd-b39d-3ade2dce7ec1,,,98da776f-e4b0-4d81-81e1-ee3133c67948,03/06/2026,,5.0,Marshmallow,"Graham Cracker, Vanilla",0,Warmth,n/a
+d1d74574-e964-4640-9d06-1b2a61a0f608,,,22183f6f-938b-41dc-866a-2ccbcda1009f,03/06/2026,,5.0,,Butterscotch,0,,n/a
+d5db2050-f30b-47c0-bb9f-01309395c0f4,,,74fd7665-71b8-4d57-9aea-70ba477fb408,01/10/2026,,3.0,Dark Fruit,Spicy,0,"Warm, Spicy",n/a
+d948c159-30c6-41b3-9de8-9dce3f5faeaf,,,74fd7665-71b8-4d57-9aea-70ba477fb408,01/10/2026,,3.0,,,0,,n/a
+ecb7eeed-f3de-4d88-aab0-ece1280cd5ec,,,74fd7665-71b8-4d57-9aea-70ba477fb408,01/12/2026,,,,,0,,n/a
+7705ae3d-a9a1-496a-89aa-4717b665f13f,,,547ec65e-5d28-4a41-b86d-669d55afc374,01/10/2026,,4.0,,,0,,n/a
+eb3db2a0-61fd-4891-ac2f-b7f4a96cc537,,,547ec65e-5d28-4a41-b86d-669d55afc374,01/02/2026,,3.0,"Brown Sugar, Caramel",,0,Caramel,n/a
+945e84c2-eeaa-46bd-b8e0-3635e40162cd,,,547ec65e-5d28-4a41-b86d-669d55afc374,01/10/2026,,5.0,"Charred Oak, Roasted nuts","Sweetness, Toffee",0,"Burnt Sugar, Burnt Toast, Dark Cocoa, Oak, Worn Leather",n/a
+7953fdf1-c4f5-4711-8509-da68fa3edee7,,,547ec65e-5d28-4a41-b86d-669d55afc374,01/01/2026,,,,,0,,n/a
+9e4d9cfd-237f-46dc-b7eb-0ac6588c9724,,,9c1979f0-2809-4552-886f-4b886294abc8,01/10/2026,,,,,0,,n/a
+e4bee18d-d991-41ea-9a1e-dafb961e8a6b,,,9201c207-9bab-4669-82a5-93779f3ad24d,01/10/2026,,0.0,Vanilla,,0,Oaky,n/a
+ad98e777-9f45-4e1a-b1ce-0514d8ddb772,,,9201c207-9bab-4669-82a5-93779f3ad24d,01/10/2026,,3.0,Fruity,"Baking Spices, Spicy, Dark Chocolate",0,Dry,n/a
+0bb5d9a8-b113-4ee0-a37d-b19bb2bf78be,,,9201c207-9bab-4669-82a5-93779f3ad24d,02/11/2026,,,,,0,,n/a
+19d64654-7b9e-4167-a5e9-0a7868f1dafa,,,9201c207-9bab-4669-82a5-93779f3ad24d,01/10/2026,,5.0,,,0,,n/a
+d0902f1a-0e2c-478d-ab11-3170713153ce,,,677c4aab-7462-401d-b689-b487f79c89a6,01/10/2026,,2.0,Vanilla,"cedar, Clove",0,"Burnt Toast, Spicy, Warmth",n/a
+b87015ac-4f4d-4b6f-b89e-60bf4f71f755,,,73e8ad5b-d866-4bb9-85d0-7d017eff377c,02/26/2026,,4.0,,,0,,n/a
+21751aff-5913-49a4-a570-a1882dedd539,,,73e8ad5b-d866-4bb9-85d0-7d017eff377c,01/10/2026,,0.0,,,0,,n/a
+89b2bdd9-631d-4e72-a292-439a0aaa9b07,,,73e8ad5b-d866-4bb9-85d0-7d017eff377c,02/19/2026,,,,,0,,n/a
+f7943835-de55-4c96-984f-32bd13f36f70,,,6265b911-77be-4ef8-89fc-02ed08a59269,01/10/2026,,5.0,,,0,,n/a
+7ef67ac5-299a-4faa-8840-4ab58ca7c0ba,,,6265b911-77be-4ef8-89fc-02ed08a59269,01/10/2026,,0.0,,,0,,n/a
+b98f9153-9f00-4947-a502-8b14eab512df,,,6265b911-77be-4ef8-89fc-02ed08a59269,03/06/2026,,0.0,,,0,,n/a
+ee62f152-9529-4eec-a634-1e09965c983b,,,6265b911-77be-4ef8-89fc-02ed08a59269,01/10/2026,,,,,0,,n/a
+e160c795-dfe3-4ac6-93a4-e2a00fa33545,,,6265b911-77be-4ef8-89fc-02ed08a59269,01/10/2026,,4.0,,,0,,n/a
+3a53cdc8-3c99-4888-9471-531ee9f293b0,,,85e2d235-225b-4927-af46-aaf56e1694a0,01/10/2026,,5.0,English Toffee,Caramel Corn Candy,0,"Oaky, Sweet, Warmth",n/a
+675da141-bec5-4ca4-a18f-322f683d2745,,,85e2d235-225b-4927-af46-aaf56e1694a0,01/10/2026,,5.0,Caramel,"Caramel Corn Candy, Sweetness, Smooth",0,"Sweet, Warmth, Creamy",n/a
+4e01e0d0-e2e2-4db6-b8a8-e5dc63205e45,,,85e2d235-225b-4927-af46-aaf56e1694a0,01/12/2026,,,,,0,,n/a
+bc37426e-af42-42e7-b82d-20c9120aed6d,,,,11/20/2025,,5.0,"Caramelized Sugar, Fresh Oak, Herbal, Smoke, Baking Spice","Spice, Oak, Leather, Toasted Nuts",0,"Bitter, Dry, Long, Smoky, Spicy, Warming, Sweet",Smokey good time!👍
+764088c4-063c-4619-8a05-138fe9c3729b,,,423b1cbf-a46d-4099-92f0-5fea51821e87,01/10/2026,,0.0,,,0,,n/a
+ad957479-a534-40b3-b20f-a08b451b35b1,,,423b1cbf-a46d-4099-92f0-5fea51821e87,01/10/2026,,5.0,,,0,,n/a
+c3fddd27-1f81-49bc-a925-2257ab742eda,,,423b1cbf-a46d-4099-92f0-5fea51821e87,01/10/2026,,5.0,,,0,,n/a
+cc03cd7c-2651-4bac-93cf-81b34fc4d579,,,423b1cbf-a46d-4099-92f0-5fea51821e87,01/10/2026,,5.0,,,0,,n/a
+36a6815c-fd5a-44ec-9a95-1f8c4b01fb5a,,,2c5b0353-a27b-4b0b-a878-ab1cfc46e6b6,01/10/2026,,4.0,,,0,,n/a
+f78dc38a-9efa-4bd3-b4c5-ea277a0d4a96,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,01/10/2026,,5.0,,,0,,n/a
+2ee496eb-7015-4499-b511-4cb11e0e581f,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,2.0,,,0,,n/a
+df54cf98-103b-4155-be38-a0c2c9a3e945,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,4.0,"Malt, Tobacco",,0,,n/a
+e8c283fd-21bc-4327-96c6-6bc64bb596fc,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,2.0,"Leather, Malt, Baking Spices",,0,Baking Spices,n/a
+0248407d-5f3e-4c34-95a8-6157623c011b,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,Malt,Malt,0,Warmth,n/a
+7daae6d2-099e-4d46-a4f8-23474a86af37,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,0.0,"Leather, Tobacco",,0,,n/a
+07d617b5-deb8-4335-ab52-e81cfa1581c6,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,Malt,Brown Sugar,0,Baking Spices,n/a
+60fae3a9-7b66-4415-a776-233f05d4eef6,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,"Nutty, Malt",,0,"Dry, Grain",n/a
+8c563239-f34b-4c39-8ef4-d00f5c06f41f,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,"Dried Apricot, Grain, Malt","Brown Sugar, Butterscotch, Malt, Sweetness",0,"Malty, Warmth",n/a
+1e3b41f3-612e-46ef-bce7-3a58f597d39c,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,Dried Apricot,"Malt, Brown Sugar",0,"Warmth, Malty",Short
+74c16aa4-c82f-42cf-8b06-218d42294754,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,,Brown Sugar,0,Malty,n/a
+f76a5b61-4e1f-4f49-a937-6e5176d7316a,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,5.0,Malt,"Brown Sugar, Malt",0,Malty,n/a
+3cdaa6cd-0a9e-4344-8a6d-eb832c314623,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,2.0,"Malt, Baking Spices",Malt,0,Dry,Little bland and lacks finish.
+256ba3b8-9367-43e1-bb04-e713668f3595,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,"Malt, Grain","Malt, Baking Spices",0,"Baking Spices, Malty",Manhattan’s   Schotchy
+cd525549-26f8-49dc-9593-e6cbef83ec0f,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,2.0,"Baking Spices, Nutty",Malt,0,"Warmth, Malty",n/a
+5ed5a3c3-1117-4779-8fbe-01a85735d8a0,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,3.0,"Baking Spices, Malt","Baking Spices, Brown Sugar, Sweetness, Malt, Apple, Butterscotch",0,"Dry, Earthy",n/a
+ffa072b7-15e6-4ed8-82a5-532873ce7997,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,0.0,"Baking Spices, Malt","Malt, Butterscotch",0,Dry,n/a
+ff73d6e4-7b92-4f8b-b169-51e6ef83778c,,,797e4584-c4dd-48d7-b325-43e62b7b12dc,04/10/2026,,4.0,"Baking Spices, Leather, Tobacco","Baking Spices, Nutty, Cereal",0,"Dry, Malty, Warmth, Baking Spices",n/a
+c63aadb7-595e-4863-b004-56a9642fbe87,,,0cb0141f-5e2f-4e48-8a18-7c3f2bbfaa21,01/10/2026,,,,,0,,n/a
+dc8e250f-eb2c-4aa9-8bfd-9eb1f8136bca,,,8208bbc9-f3ec-4988-9dc3-a1fbb597c9f3,01/10/2026,,,,,0,,n/a
+ba23e6b2-1013-42e9-9015-1285f1030927,,,0d2d4cff-0080-4ea1-b969-7d47c04ab595,01/10/2026,,3.0,Grain,"Blackcurrant, Sweetness",0,"Marshmallow, Warmth",n/a
+f0baa3b5-7f63-4de2-bac7-a1912458cff7,,,0d2d4cff-0080-4ea1-b969-7d47c04ab595,01/10/2026,,5.0,Nutty,"Sweetness, Cherry",0,Caramel,n/a
+db8179ce-079a-4e8e-ba6d-a72e41a7b26b,,,0d2d4cff-0080-4ea1-b969-7d47c04ab595,01/10/2026,,0.0,,,0,,n/a
+40474229-037f-44ed-9371-b9ce9960705f,,,,12/03/2025,,4.0,"Baking Spice, Fresh Oak","Honey, Vanilla, Caramel, Spice",0,"Dry, Long, Smoky, Sweet, Warming",So far so good
+383e843b-1d80-4c05-b775-8f1628dc5bee,,,,04/19/2026,,0.0,"Caramel, Vanilla","Smooth, Butterscotch",0,"Warmth, Dry, Caramel",Very smooth and tasty.
+2d9abdb3-3885-4b66-8e47-e9d0725f1847,,,559742d6-c212-49f4-b404-6e2bde26981f,01/10/2026,,5.0,,,0,,n/a
+c1c990b6-dfa8-4e44-9ada-40b84fafc91a,,,559742d6-c212-49f4-b404-6e2bde26981f,01/04/2026,,,,,0,,n/a
+8da6fb3c-a93b-4806-9f12-0a3c9ee9cd38,,,,03/30/2026,,0.0,,,0,Oak,n/a
+f0198b8d-7c63-49df-b180-305456baacda,,,,01/09/2026,,4.0,Caramel,Baking Spices,0,,n/a
+c53fbb0e-e811-43f2-8b38-64050d8905a8,,,,11/24/2025,,4.0,,,0,Warming,n/a
+acf97dac-30b2-4b52-a393-95d5ef5374cc,,,,12/31/2025,,0.0,,,0,,n/a
+3b5277f4-0870-45bf-97c3-0517a372e91b,,,,11/24/2025,,0.0,,,0,,n/a
+3b8ea3f6-5318-4e31-b5fe-5c5d23c770fe,,,,11/25/2025,,0.0,,,0,,n/a
+0cc4d18f-0eec-4d90-a3b3-ca5fd7950f03,,,,11/24/2025,,0.0,,,0,,n/a
+a6927db7-cf9b-434e-9f3a-d2c8e3d1d581,,,,12/10/2025,,5.0,Oak,"Honey, Spicy",0,Oaky,n/a
+c355cfd7-51dd-426f-82e9-9370668a533e,,,,12/11/2025,,0.0,"Oak, Fruity",,0,,asdfasdf
+331c1dac-1ac5-4864-ac98-8477ce72332d,,,,12/11/2025,,4.0,Breadiness,Creamy,0,,asDASDasdasD
+81feec34-895f-4566-8db9-38a1d77bda17,,,,12/08/2025,,0.0,,,0,,n/a
+61607819-d3e6-4dd5-ba7e-70c6eded62c8,,,,12/11/2025,,0.0,"Vanilla, Fruity",,0,,n/a
+e2e490ed-cffc-4e6b-bae5-98c9714dcb98,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,3.0,Charred Oak,"Charred Oak, Spice",0,"Warmth, Spicy",n/a
+d28adfb6-088b-451b-98a6-d15c53b43a19,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,,,,0,,n/a
+d05e8c24-3333-4b8d-97d3-e8bc8401b496,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,3.0,"Caramel, Brown Sugar, Vanilla","Wood, Banana, Butterscotch, Charred Oak",0,"Warmth, Spicy, Oak, Burnt Toast",n/a
+a0ecc180-522c-40c4-b114-2be19093243a,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,5.0,Orange Peel,"Apple, Stone Fruit, Peaches",0,Citrus,smells Fruity in a good way
+a8a143ed-02e3-4edc-a94d-9baa710884f8,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,"Caramel, Cinnamon, Charred Oak, Baking Spices","Charred Oak, Peaches, Spice, Wood, Butterscotch",0,"Warmth, Burnt Toast",n/a
+db500caf-8587-4752-9b6e-1bf20f3de62e,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,2.0,Wood,"Wood, Spice",0,"Spicy, Oak",n/a
+85d3871b-438c-4806-a058-f828c6aca4f1,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,Orange Peel,Spice,0,"Oak, Spicy, Wood",n/a
+27419429-5b64-4e1d-8461-fabddb91a090,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,"Cedar, Wood","Charred Oak, Wood",0,"Wood, Warmth",n/a
+510f76a7-90de-4484-8e2d-733df950599e,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,,"Baking Spices, Coffee",0,Warmth,n/a
+7dcf43e8-9911-4e8e-bdc0-9c7047f7ea26,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,0.0,,,0,,n/a
+d07300a2-a3a6-46fd-8708-e41156fa2754,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,Orange Peel,"Clove, Spice, Wood",0,"Warmth, Wood, Banana",Thumbs up 👍🏻
+54faa70e-7ef9-471a-9e46-c71dd22d1898,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,"Orange Peel, Citrus, Wood","Spice, Wood",0,"Spicy, Warmth, Wood, Oak",n/a
+70f18d9e-2e5f-4e30-8645-050b7e2953ff,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,3.0,"Caramel, Brown Sugar, Cinnamon","Wood, Spice, Clove",0,Wood,n/a
+9d20d5e7-cb17-4bba-a666-b11fb0be3f90,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,"Vanilla, Citrus, Cedar",,0,Warmth,n/a
+f9dcdc01-61cc-4cb9-a29a-5014329b4daa,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,4.0,"Brown Sugar, Caramel, Charred Oak",,0,,n/a
+ae9792ce-8ae5-44eb-aa22-0191f6f58aca,,,3c241383-2f6a-4096-82aa-e3bfbab7e738,04/10/2026,,2.0,"Cedar, Wood, Mesquite, Orange Peel","Wood, Charred Oak",0,"Wood, Spicy, Oak","Long after taste, but rough and lacks sophistication."
+f2d1d455-4766-429e-a606-a8b6dce848e0,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,3.0,Citrus,Baking Spices,0,Toasted Oak,n/a
+c8961eed-2bf6-4ee0-9a50-cf4cb6af661b,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,2.0,"Nutmeg, Citrus, Smoke","Mesquite Smoke, Vanilla, Smoke",0,"Spicy, Warmth",Stay away from mesquite
+5b2ec987-42ab-486e-9155-d69daf858e65,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,,,,0,,n/a
+9a7ca318-9762-4348-81be-eafd9328f792,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,4.0,,"Citrus, Clove, Orange",0,"Toasted Oak, Warmth",Good mckaughnahey
+e215ee3e-9133-4753-a9e4-db0209364574,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,4.0,,Mesquite Smoke,0,"Burnt Toast, Toasted Oak",n/a
+6aa75231-0ed0-4797-a90f-5db263a0508e,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,5.0,Maple Syrup,Butterscotch,0,Burnt Toast,n/a
+8d45964e-77e1-45a4-97bc-cc7084ae2cc3,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,2.0,Citrus,"Mesquite Smoke, Citrus",0,,n/a
+f9091d23-367d-46a9-9d69-5d45efc08476,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,2.0,Citrus,"Baking Spices, Mesquite Smoke, Minerality",0,"Oak, Warmth",n/a
+56dd9d3c-1093-453d-a0f6-b07066502cbc,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,2.0,Maple Syrup,"Mesquite Smoke, Baking Spices",0,"Oak, Spicy",n/a
+31111086-26eb-4b01-92e8-dfe88bcb34c2,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,2.0,Smoke,Mesquite Smoke,0,,To Smokey
+364d0481-23f9-40e0-9652-9e9618d38a6f,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,,,,0,,n/a
+9085f4cd-27a9-40d7-8913-dad96b4c25ed,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,3.0,Apple,"Mesquite Smoke, Brown Butter",0,,n/a
+cb1619f2-0bed-4236-9d6f-71aa5dc7904c,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,2.0,"Pear, Citrus, Stone Fruit","Clove, Oaky, Mesquite Smoke",0,Oak,Olive with the whiskey helped tame it a little
+43594284-d1c9-4fb3-86d8-18c969d91f7b,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,0.0,"Caramel, Brown Sugar, Vanilla, Nutmeg, Stone Fruit","Brown Butter, Butterscotch, Citrus, Honey, Vanilla",0,"Caramel, Spicy, Warmth, Toasted Oak",n/a
+956a2f6a-d184-47b2-8a4c-5dcc93c28956,,,e2de4454-fbc1-4459-b291-5b1dfe9d79db,04/10/2026,,2.0,Citrus,"Oaky, Minerality",0,"Spicy, Warmth, Oak",n/a
+6d50ec22-db1f-4e55-829f-988b24c6c725,,,6b276139-bde2-4d81-8b17-4a33ad43dbc0,04/18/2026,,5.0,,,0,,n/a
+53e47bc3-0765-424e-95d4-6a7085ebe4dc,,,98da776f-e4b0-4d81-81e1-ee3133c67948,04/18/2026,,0.0,,,0,,n/a
+dc3d1baa-3180-45fe-9fec-8a8b401ce8fd,,,22183f6f-938b-41dc-866a-2ccbcda1009f,04/18/2026,,0.0,Caramel,,0,,n/a
+13c56b3f-b2d3-4a55-8723-00ce3ae9331b,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,5.0,"Dried Cherry, Chocolate, Dark Fruit","Peppery, Berry, Spicy, Rich, Velvety",0,"Ground Pepper, Warm",Favorite    Good for manhattan
+07341def-3103-4cf3-a52d-7edc22aca708,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,0.0,Earthy,Velvety,0,Warm,n/a
+f472da21-8e11-4870-84d1-fac5112d5d2f,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,4.0,"Earthy, Black Currant","Cinnamon, Rye",0,"Warm, Ground Pepper",n/a
+6b42be6b-77e2-419c-83cc-823675313b45,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,3.0,"Dried Cherry, Dark Fruit","Rye, Baking Spices",0,"Dry, Tannins",n/a
+9fab0d5f-325a-4baa-9420-537b9107f397,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,3.0,Dried Cherry,Rye,0,Cardamom,n/a
+1a144ad6-038b-4817-b8fd-056a52510cf4,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,4.0,"Black Pepper, Earthy",,0,,Paired really well with chocolate
+83a9e1f1-be6a-4ebc-a1a8-0df0dcc107e9,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,,,,0,,n/a
+5eede6d8-f063-457d-a2c9-603fc5148643,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,3.0,Dark Fruit,Rich,0,Ground Pepper,n/a
+76d12863-2d05-40a0-a246-48f63ff56a42,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,5.0,Dried Cherry,"Rye, Spicy",0,,n/a
+f609ed8e-92d0-41c5-b44c-c72cfe394df4,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,4.0,"Dried Cherry, Dark Fruit","Peppery, Rye, Berry",0,"Warm, Dry",n/a
+1a44e285-f984-4f19-a2ba-0234723e3dcd,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,5.0,"Chocolate, Dried Cherry","Rich, Rye",0,Spicy,n/a
+fb990b3e-029f-40d3-b83a-baa7f71e76b4,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,4.0,Black Currant,"Velvety, Brown Sugar",0,"Warm, Spicy",n/a
+b5576983-cd9f-43a5-b78c-5f80f1eed94a,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,4.0,"Dried Cherry, Cinnamon","Rye, Velvety, Raspberry Jam",0,"Dry, Spicy, Ground Pepper",n/a
+ef7b145a-4188-4488-a2ee-348a5c08e360,,,74fd7665-71b8-4d57-9aea-70ba477fb408,04/10/2026,,4.0,"Blackberry, Dried Cherry",Berry,0,Spicy,n/a
+2cee80d8-f57f-4472-9bdb-d05ef19b734b,,,9c1979f0-2809-4552-886f-4b886294abc8,02/19/2026,,,,,0,,n/a
+cc2ae7ea-0ec0-430a-826a-d9858306dd3e,,,9201c207-9bab-4669-82a5-93779f3ad24d,04/10/2026,,,,,0,,n/a
+a3d9881e-d535-4e3c-bbca-364678f51903,,,9201c207-9bab-4669-82a5-93779f3ad24d,02/19/2026,,,,,0,,n/a
+f9aba7ef-406c-446c-8578-db9922ecb842,,,677c4aab-7462-401d-b689-b487f79c89a6,02/21/2026,,,,,0,,n/a
+faa69b6a-163e-42a0-a492-ac986c2449ba,,,73e8ad5b-d866-4bb9-85d0-7d017eff377c,04/24/2026,,3.0,"Oak, Vanilla","Honey, Spicy, Sweetness",0,"Dry, Oaky, Warmth, Black Pepper",n/a
+cf0e9398-00fc-4511-a3ae-f834dc173301,,,73e8ad5b-d866-4bb9-85d0-7d017eff377c,04/24/2026,,3.0,"Vanilla, Oak","Honey, Smooth",0,"Sweet, Black Pepper",n/a
+72e4f11e-1377-4cf9-8e12-35424f0715a3,,,6265b911-77be-4ef8-89fc-02ed08a59269,12/31/2025,,0.0,,,0,,n/a
+a9ca1a6e-7ea1-44c4-9b0c-7559550069ee,,,6265b911-77be-4ef8-89fc-02ed08a59269,12/31/2025,,0.0,,,0,,n/a
+ef23b919-03c9-4014-ba84-35e7c89d8443,,,f11bad66-b2c9-430d-9301-d3df03eb653a,04/07/2026,,,,,0,,n/a
+05d6be22-e3f5-4930-8680-d2db1230cfce,,,f11bad66-b2c9-430d-9301-d3df03eb653a,03/07/2026,,,,,0,,n/a
+aaf15c93-180a-4518-bfbf-df1a3efa4a8b,,,d5362de9-fad6-409d-81a7-4323294c35b3,03/07/2026,,,,,0,,n/a

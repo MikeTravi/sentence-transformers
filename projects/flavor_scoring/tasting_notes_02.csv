@@ -1,0 +1,1177 @@
+id,user_id,whiskey_id,whiskey_name,whiskey_producer,whiskey_type,whiskey_abv,whiskey_age_years,tasted_at,rating,data,created_at,updated_at,status,whiskey_snapshot,config,expedition_run_task_id,datastream_metadata
+100cd0e8-babe-46a8-b429-848ac120b33f,ea734fa1-b9f2-4469-a947-5341bc2965e3,,Test Whiskey ,Test Diatillery ,Scotch,67,8,2025-12-29 07:00:00.000000 UTC,4,"{""configKey"":""20251203"",""finish"":[""Smoky"",""Dry""],""nose"":[""Peat"",""Campfire""],""overall_impression"":""Test. Updating notes "",""palate"":[""Earthy"",""Smokey""]}",2025-12-29 22:07:39.615952 UTC,2025-12-29 22:08:22.295183 UTC,final,,,,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5150f8d3-c35b-4d60-b599-953fb43de84e"",
+    ""source_timestamp"": ""1773888123026""
+  }
+}"
+58575f80-c305-4918-94a4-a5f47cd1251c,ea734fa1-b9f2-4469-a947-5341bc2965e3,,Laphroaig 10 Year,Laphroaig Diatillery ,Scotch,67,8,2025-12-29 07:00:00.000000 UTC,4,"{""configKey"":""20251203"",""finish"":[""Astringent"",""Dry"",""Peaty""],""nose"":[""Campfire"",""Smoke""],""overall_impression"":""Testing. Came back to save note."",""palate"":[""Earthy"",""Smokey"",""Medicinal""]}",2025-12-29 22:05:25.774047 UTC,2025-12-29 22:06:21.887907 UTC,final,,,,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f3a6c050-f285-4283-b363-09b62b21d059"",
+    ""source_timestamp"": ""1773888123020""
+  }
+}"
+a559ec2b-ef8d-4499-8f54-31205c78baa9,225c2771-f8b8-45c9-a015-9930a1b3df54,,,,,,,2026-01-03 06:00:00.000000 UTC,4,"{""color"":{""label"":""Copper"",""rgb"":""rgb(195, 70, 43)"",""value"":28},""finish"":[""Spicy""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Black Pepper""],""overall_impression"":""Strong spice but smooth, lasting burn in the throat"",""palate"":[""Spicy""]}",2026-01-03 22:12:00.302105 UTC,2026-01-03 22:12:00.302105 UTC,final,"{""abv"":100,""age_years"":2.7,""name"":""100 Rye"",""producer"":""Giant"",""type"":""Rye""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""531d157b-be2c-4db0-a26b-54d46f6e3545"",
+    ""source_timestamp"": ""1773888123019""
+  }
+}"
+d945c919-3e50-4450-8eae-aa44c2fc4134,225c2771-f8b8-45c9-a015-9930a1b3df54,,,,,,,2026-01-03 06:00:00.000000 UTC,4,"{""color"":{""label"":""Copper"",""rgb"":""rgb(212, 88, 45)"",""value"":34},""finish"":[""Cardamom""],""nose"":[""Cinnamon""],""overall_impression"":""Sweet aroma, no real burn on the finish"",""palate"":[""Spicy""]}",2026-01-03 22:33:26.885757 UTC,2026-01-03 22:33:26.885757 UTC,final,"{""abv"":50,""age_years"":6,""name"":""6 year rye"",""producer"":""The prideful goat"",""type"":""Rye""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""117b6cad-9c88-4dc3-866f-0dd827065f8d"",
+    ""source_timestamp"": ""1773888123013""
+  }
+}"
+3c534c26-0793-4b19-a6cf-0baf6beb92fd,57e3b985-fc95-4947-95e1-fbcd9d11fa35,,,,,,,2026-03-30 04:00:00.000000 UTC,3,"{""color"":{""label"":""Copper"",""rgb"":""rgb(200, 75, 45)"",""value"":29},""finish"":[],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-03-31 02:39:47.068306 UTC,2026-03-31 03:08:55.313965 UTC,final,"{""abv"":null,""age_years"":7,""name"":""Baker’s"",""producer"":""Jim Beam Spirits"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b31f318d-b02c-4e4d-b609-c107455e0482"",
+    ""source_timestamp"": ""1774926535327""
+  }
+}"
+f1056130-96d1-4966-9cd7-7b2704c92ded,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,db7de0be-9969-44eb-929d-e5edba708c28,Blue Corn Bourbon Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:35:38.566386 UTC,2026-01-11 00:35:49.778759 UTC,final,"{""abv"":50,""age_years"":6,""name"":""Blue Corn Bourbon Whiskey"",""producer"":""Still Austin"",""type"":""Bourbon""}","{""key"":""20260101""}",c2a2806c-9ea8-407f-a35e-e7a597550d5f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4daff9f9-ecf0-4b8d-9c48-ab4decef8385"",
+    ""source_timestamp"": ""1773888123038""
+  }
+}"
+95eb195f-8687-4f31-84f9-1ee85824ca8d,cff4ce69-6ae6-49c1-9629-137c8bcba77a,db7de0be-9969-44eb-929d-e5edba708c28,Blue Corn Bourbon Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:50:05.401373 UTC,2026-01-11 01:50:11.205926 UTC,final,"{""abv"":50,""age_years"":6,""name"":""Blue Corn Bourbon Whiskey"",""producer"":""Still Austin"",""type"":""Bourbon""}","{""key"":""20260101""}",06dc3b4f-7fe7-436b-8af4-9c39fc696a4c,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""9e33611a-c424-4cf4-b5bf-b37321bd7738"",
+    ""source_timestamp"": ""1773888123040""
+  }
+}"
+4e28bb36-a6dc-4736-b8a9-a0bbabe89284,431f51b0-fb5d-472f-b462-22ac282640cf,db7de0be-9969-44eb-929d-e5edba708c28,Blue Corn Bourbon Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,4,"{""finish"":[""Warmth"",""Oak"",""Spicy""],""nose"":[""Caramel""],""overall_impression"":"""",""palate"":[""Butterscotch""]}",2026-01-11 00:30:57.423255 UTC,2026-01-11 00:31:20.116154 UTC,final,"{""abv"":50,""age_years"":6,""name"":""Blue Corn Bourbon Whiskey"",""producer"":""Still Austin"",""type"":""Bourbon""}","{""key"":""20260101""}",0ef55a50-2001-4eb5-b949-b9ea23999c44,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""d0c89aa1-1f37-4c13-83cb-c9a878dbe8c6"",
+    ""source_timestamp"": ""1773888123013""
+  }
+}"
+1be0cd8a-34d4-4a70-9062-2293b8978f1c,225c2771-f8b8-45c9-a015-9930a1b3df54,,,,,,,2026-01-03 06:00:00.000000 UTC,4,"{""color"":{""label"":""Copper"",""rgb"":""rgb(206, 81, 46)"",""value"":31},""finish"":[""Cardamom""],""nose"":[""Cinnamon""],""overall_impression"":""Sweet aroma on the nose"",""palate"":[""Anise""]}",2026-01-03 22:17:13.043184 UTC,2026-01-03 22:17:13.043184 UTC,final,"{""abv"":60,""age_years"":3,""name"":""Cask strength rye"",""producer"":""Giant"",""type"":""Rye""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""41c01e06-d4c6-4747-9b7e-1ec0e506f598"",
+    ""source_timestamp"": ""1773888123025""
+  }
+}"
+7aede06f-10e6-4f6c-8fe5-ab84b6414e83,acb6a9b4-7f71-42d9-a2ed-088c8d8fbd30,,Elijah Craig,EC,Bourbon,40,5,2025-11-24 06:00:00.000000 UTC,4,"{""configKey"":""20251123"",""finish"":[""Medium"",""Sweet"",""Warming""],""nose"":[""Brown Sugar"",""Citrus Zest"",""Caramelized Sugar""],""overall_impression"":""Better than an old pussy."",""palate"":[""Leather"",""Dried Fruit"",""Honey""]}",2025-11-26 02:59:44.419940 UTC,2025-11-26 02:59:44.419940 UTC,final,"{""abv"":40,""ageYears"":5,""name"":""Elijah Craig"",""producer"":""EC"",""type"":""Bourbon""}","{""key"":""20251123""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4e9b803e-541a-4a0b-b5f1-9115bd3935bc"",
+    ""source_timestamp"": ""1773888123011""
+  }
+}"
+ac70ef3b-1c8b-4ecf-9969-490fab32c660,ea734fa1-b9f2-4469-a947-5341bc2965e3,,Floral Gardens,Nok Works Distilling ,Japanese,42,14,2025-10-16 05:00:00.000000 UTC,4,"{""configKey"":""20251123"",""finish"":[""Dry"",""Warming""],""nose"":[""Fresh Oak"",""Herbal"",""Floral"",""Citrus Zest"",""Orchard Fruit""],""overall_impression"":"""",""palate"":[""Citrus"",""Dried Fruit"",""Honey""]}",2025-12-04 02:16:22.240919 UTC,2025-12-04 02:16:22.240919 UTC,final,"{""abv"":42,""ageYears"":14,""name"":""Floral Gardens"",""producer"":""Nok Works Distilling "",""type"":""Japanese""}","{""key"":""20251123""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""cfa4cc9e-a9e6-4279-a47e-5fa603af76e9"",
+    ""source_timestamp"": ""1773888123036""
+  }
+}"
+c6d9bb17-0180-4095-a65c-73fdbd29dd44,f3de1955-15ea-49be-be2d-41f691fa47c5,,,,,,,2026-03-06 08:00:00.000000 UTC,5,"{""color"":{""label"":""Mahogany"",""rgb"":""rgb(131, 41, 29)"",""value"":14},""finish"":[""Oak"",""Spicy""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Charred Oak""],""overall_impression"":""Limited edition (only sourced whiskey for this producer).\n\nBlend:\n-Scraped/Recharged barrels 96% 12 year Tennessee\n-4% 15yr bourbon from Indiana blend\n\nAlmost a slightly burnt maple syrup texture/flavor. Medium-Lomg finish, in my opinion."",""palate"":[""Toffee""]}",2026-03-06 22:16:33.457788 UTC,2026-03-06 23:42:23.693765 UTC,final,"{""abv"":53.5,""age_years"":12,""name"":""Founders Find"",""producer"":""Woodinville Whiskey Co"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""dd5723e8-d46c-48b7-8cd7-4d5b1de4c90d"",
+    ""source_timestamp"": ""1773888123045""
+  }
+}"
+8b735003-5ab2-46bd-8f9e-23553dc6e751,57e3b985-fc95-4947-95e1-fbcd9d11fa35,,,,,,,2026-03-30 04:00:00.000000 UTC,3,"{""color"":{""label"":""Russet"",""rgb"":""rgb(220, 97, 42)"",""value"":38},""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-03-31 02:21:24.646230 UTC,2026-03-31 03:09:01.728576 UTC,final,"{""abv"":null,""age_years"":7,""name"":""Four Roses Single Barrel"",""producer"":""Four Roses Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""88d7f914-90ee-4290-81c6-133fe91c4035"",
+    ""source_timestamp"": ""1774926541738""
+  }
+}"
+1a52ad2c-927d-4d8f-9ed2-fccace2e75d7,ea734fa1-b9f2-4469-a947-5341bc2965e3,e55e7432-a778-4e54-a950-faa21d07fb21,Garrison Brothers Balmorhea Bourbon,,,,,2026-01-12 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-13 00:54:05.523194 UTC,2026-01-13 00:54:09.692385 UTC,draft,"{""abv"":57.5,""age_years"":4,""name"":""Garrison Brothers Balmorhea Bourbon"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",4b683f4d-9ec1-4266-8574-0a583ab94f78,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""2629661e-cb99-4edc-8987-00a8856cd28b"",
+    ""source_timestamp"": ""1773888123041""
+  }
+}"
+c9048583-78eb-4ffe-80ba-9a10079453e9,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,e55e7432-a778-4e54-a950-faa21d07fb21,Garrison Brothers Balmorhea Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:41:01.745409 UTC,2026-01-11 00:41:06.086995 UTC,final,"{""abv"":57.5,""age_years"":4,""name"":""Garrison Brothers Balmorhea Bourbon"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",0d9f1177-8066-4274-8a16-db91a6bbd16c,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5237406c-d22a-4ed4-a1fa-678c358c1c0a"",
+    ""source_timestamp"": ""1773888123014""
+  }
+}"
+ce86c8ff-0f18-445b-a59d-1d4ba9e229db,431f51b0-fb5d-472f-b462-22ac282640cf,e55e7432-a778-4e54-a950-faa21d07fb21,Garrison Brothers Balmorhea Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[""Caramel""],""finishLength"":{""label"":""Medium"",""value"":2},""nose"":[""Baking Spices"",""Vanilla""],""overall_impression"":"""",""palate"":[""Toffee""]}",2026-01-11 00:30:14.265591 UTC,2026-01-11 00:30:40.696445 UTC,final,"{""abv"":57.5,""age_years"":4,""name"":""Garrison Brothers Balmorhea Bourbon"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",f780e7df-2efa-48d2-b32a-21dd63e9bc1d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""84801898-ebde-4e70-b24e-828815a9e6db"",
+    ""source_timestamp"": ""1773888123008""
+  }
+}"
+b05f953e-9b22-4dff-9724-8a64157aea28,e9b7e319-b726-423d-9433-6f9c1da22b0b,e55e7432-a778-4e54-a950-faa21d07fb21,Garrison Brothers Balmorhea Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:18:48.182792 UTC,2026-01-11 00:18:51.927251 UTC,final,"{""abv"":57.5,""age_years"":4,""name"":""Garrison Brothers Balmorhea Bourbon"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",f2a09d69-7098-458c-a5df-3d6e6669e621,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""57c3e0af-fc2e-4000-9789-217fa99524f1"",
+    ""source_timestamp"": ""1773888123038""
+  }
+}"
+04602c6d-d57d-4021-ab66-2e1d1a2d2c80,354d46e8-a3cc-4222-b068-38f9bc7ac210,e55e7432-a778-4e54-a950-faa21d07fb21,Garrison Brothers Balmorhea Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:50:07.971271 UTC,2026-01-11 00:50:11.232778 UTC,final,"{""abv"":57.5,""age_years"":4,""name"":""Garrison Brothers Balmorhea Bourbon"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",97791356-de3b-4282-8daa-ca0137901660,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fc815910-19f5-40b2-97fd-822a95122fd4"",
+    ""source_timestamp"": ""1773888123009""
+  }
+}"
+1b7ba4a0-4c65-4479-a185-eb6b74432058,ea734fa1-b9f2-4469-a947-5341bc2965e3,3e2c0907-2390-488b-bf1b-e85c2ce5bfc4,Garrison Brothers Honeydew,,,,,2026-03-06 06:00:00.000000 UTC,,{},2026-03-06 10:51:05.152452 UTC,2026-03-06 10:51:05.152452 UTC,draft,"{""abv"":40,""age_years"":null,""name"":""Garrison Brothers Honeydew"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",f68339a1-3218-41f6-8736-8db392b7fec3,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""94d07a5d-9f5a-4a98-8db7-094adef560ac"",
+    ""source_timestamp"": ""1773888123031""
+  }
+}"
+ba6dd5c4-18c5-49a8-b0aa-fd2da39f859d,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,3e2c0907-2390-488b-bf1b-e85c2ce5bfc4,Garrison Brothers Honeydew,,,,,2026-01-10 06:00:00.000000 UTC,4,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:40:51.612919 UTC,2026-01-11 00:40:56.822451 UTC,final,"{""abv"":40,""age_years"":null,""name"":""Garrison Brothers Honeydew"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",b8e85f8f-dc03-4734-a4dd-6ea00786c23b,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""1506d9a1-609b-4c0a-b14d-b772650dabd5"",
+    ""source_timestamp"": ""1773888123014""
+  }
+}"
+2d6a2491-bffb-4f55-8187-4fecfd1f985f,e9b7e319-b726-423d-9433-6f9c1da22b0b,3e2c0907-2390-488b-bf1b-e85c2ce5bfc4,Garrison Brothers Honeydew,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:18:58.033461 UTC,2026-01-11 00:19:00.495855 UTC,final,"{""abv"":40,""age_years"":null,""name"":""Garrison Brothers Honeydew"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",a78ed236-2752-4a14-9eed-1af6e58c3589,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4c4ecbef-70e0-4a61-b331-0e1ff7069a5e"",
+    ""source_timestamp"": ""1773888123038""
+  }
+}"
+357262b0-033b-4465-ac19-fdef0707f31f,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,3c241383-2f6a-4096-82aa-e3bfbab7e738,Garrison Brothers Single Barrel,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:41:12.237378 UTC,2026-01-11 00:41:19.872187 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Garrison Brothers Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",9cbd56f2-49e7-472f-accb-99cbedb2b245,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ad1e1297-fe3e-4a9d-818d-60aaa22dcc72"",
+    ""source_timestamp"": ""1773888123015""
+  }
+}"
+9be14f55-a07f-4020-a167-b80161808624,ea734fa1-b9f2-4469-a947-5341bc2965e3,3c241383-2f6a-4096-82aa-e3bfbab7e738,Garrison Brothers Single Barrel,,,,,2026-01-29 06:00:00.000000 UTC,,{},2026-01-30 03:58:15.576243 UTC,2026-01-30 03:58:15.576243 UTC,draft,"{""abv"":47,""age_years"":null,""name"":""Garrison Brothers Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",1a97e1cd-bcc9-45b5-8110-4dc36a17fc3d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""25bd1ac8-cdf7-48dd-9fce-30ccc47eeeb6"",
+    ""source_timestamp"": ""1773888123037""
+  }
+}"
+197a0c57-ad24-4556-803a-15006f1dab15,cff4ce69-6ae6-49c1-9629-137c8bcba77a,3c241383-2f6a-4096-82aa-e3bfbab7e738,Garrison Brothers Single Barrel,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:48:35.789730 UTC,2026-01-11 00:48:42.532763 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Garrison Brothers Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",e95378b6-68e8-4b12-bbf7-10fd1d3dc3ee,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4ce9fc86-740f-4765-8480-295afcf8d63a"",
+    ""source_timestamp"": ""1773888123039""
+  }
+}"
+a037d616-9778-4016-9cb5-69c88e7d6a31,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,6d8c4ceb-f245-4fac-baaa-990a5ecc62af,Garrison Brothers Small Batch Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:41:23.175849 UTC,2026-01-11 00:41:26.630061 UTC,final,"{""abv"":47,""age_years"":4,""name"":""Garrison Brothers Small Batch Bourbon"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",c1ca08a5-0183-4cbe-b7e9-a19ec6123453,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a3f7de9d-c351-44eb-9c0b-5f314efd3680"",
+    ""source_timestamp"": ""1773888123015""
+  }
+}"
+d175b80f-4f46-444a-9dad-f4c2a63a504f,de726ac2-cf33-4e28-9470-597413a0c547,,,,,,,2026-01-03 06:00:00.000000 UTC,3,"{""color"":{""label"":""Russet"",""rgb"":""rgb(226, 115, 29)"",""value"":43},""finish"":[""Spicy""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Earthy""],""overall_impression"":"""",""palate"":[""Spicy""]}",2026-01-03 22:27:19.053730 UTC,2026-01-03 22:27:19.053730 UTC,final,"{""abv"":null,""age_years"":null,""name"":""Giant Texas 100 proof Rye"",""producer"":""Giant texas"",""type"":""Rye""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fcecc7f8-93ef-4741-bfbd-2deba805905b"",
+    ""source_timestamp"": ""1773888123037""
+  }
+}"
+8ffc785f-ec75-49a8-ab53-9ad6298c3665,de726ac2-cf33-4e28-9470-597413a0c547,,,,,,,2026-01-03 06:00:00.000000 UTC,2,"{""color"":{""label"":""Russet"",""rgb"":""rgb(225, 110, 33)"",""value"":42},""finish"":[""Spicy""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Charred Oak""],""overall_impression"":"""",""palate"":[""Baking Spices""]}",2026-01-03 22:29:44.684753 UTC,2026-01-03 22:29:44.684753 UTC,final,"{""abv"":null,""age_years"":null,""name"":""Giant Texas 100 proof bourbon "",""producer"":""Giant texas"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""985d2789-d52c-49e4-9c62-ddb8f179453c"",
+    ""source_timestamp"": ""1773888123007""
+  }
+}"
+f17848d1-db17-483f-ae6b-5e01f60e1323,de726ac2-cf33-4e28-9470-597413a0c547,,,,,,,2026-01-03 06:00:00.000000 UTC,3,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(168, 45, 33)"",""value"":22},""finish"":[""Caramel"",""Spicy""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Caramel""],""overall_impression"":"""",""palate"":[""Butterscotch""]}",2026-01-03 22:18:45.097430 UTC,2026-01-03 22:38:37.024201 UTC,final,"{""abv"":null,""age_years"":null,""name"":""Giant Texas Bourbon 95 proof"",""producer"":""Giant Texas "",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5f15fb54-cb54-4a2e-9872-762f4209092e"",
+    ""source_timestamp"": ""1773888123032""
+  }
+}"
+0bd23720-6567-4102-8434-b8a3ce98da84,23ce0d47-4196-4ebb-a090-a3be73806b30,,,,,,,2026-01-03 05:00:00.000000 UTC,5,"{""finish"":[""Peaty""],""finishLength"":{""label"":""Very Long"",""value"":4},""nose"":[""Campfire"",""Peat"",""Tar""],""overall_impression"":""Delicious with oysters, clams, anything from the sea. Delicously briney and peaty. "",""palate"":[""Medicinal"",""Brine""]}",2026-01-03 16:45:03.853044 UTC,2026-01-03 16:45:18.537099 UTC,final,"{""abv"":44,""age_years"":14,""name"":""Glenmorangie Uiguidall"",""producer"":""Glenmorangie"",""type"":""Scotch""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""7e221e2f-bf8d-4947-8632-0b0bf13c85a1"",
+    ""source_timestamp"": ""1773888123013""
+  }
+}"
+7435a217-7ec0-4294-8d86-33ca79da3d8f,ea734fa1-b9f2-4469-a947-5341bc2965e3,,,,,,,2026-03-06 06:00:00.000000 UTC,4,"{""color"":{""label"":""Gold"",""rgb"":""rgb(249, 208, 78)"",""value"":81},""finish"":[""Cardamom"",""Ground Pepper"",""Spicy""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Black Pepper"",""Dill""],""overall_impression"":"""",""palate"":[""Peppery"",""Spicy""]}",2026-03-06 19:30:50.840283 UTC,2026-03-06 19:31:19.226874 UTC,final,"{""abv"":null,""age_years"":null,""name"":""Hejjehe"",""producer"":""Test"",""type"":""Rye""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""43d36427-f672-4990-9734-7b51b91e72f9"",
+    ""source_timestamp"": ""1773888123043""
+  }
+}"
+273bea3f-9be2-41e8-a7a5-d44b67c7b15e,126077c3-519b-4877-89ed-0575714733d4,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-10 06:00:00.000000 UTC,,{},2026-01-11 00:52:46.652312 UTC,2026-01-11 00:52:46.652312 UTC,draft,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",e1127b09-0937-4cf3-9236-4958f1d78362,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""663b607e-8a98-4427-816f-d2f9e057c222"",
+    ""source_timestamp"": ""1773888123025""
+  }
+}"
+e6131251-f6a3-4540-ab99-5488c0018480,431f51b0-fb5d-472f-b462-22ac282640cf,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-10 06:00:00.000000 UTC,3,"{""color"":{""label"":""Amber"",""rgb"":""rgb(236, 176, 16)"",""value"":62},""finish"":[""Peaty"",""Smoky""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Bonfire"",""Campfire"",""Peat"",""Smoke""],""overall_impression"":"""",""palate"":[""Earthy"",""Petrol"",""Smokey""]}",2026-01-11 01:08:42.138180 UTC,2026-01-11 01:09:16.112972 UTC,final,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",afb6bf3f-405b-46a1-b52d-67e7f2be1743,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""c8434cbf-391e-41d7-b103-14ff06874a3c"",
+    ""source_timestamp"": ""1773888123035""
+  }
+}"
+7811c15d-7315-4688-9b10-0468a298157d,72acb20f-c340-4a07-a60b-1fc29514a2cd,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-10 06:00:00.000000 UTC,,{},2026-01-11 01:04:09.969529 UTC,2026-01-11 01:04:09.969529 UTC,draft,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",e0cdde33-81cf-4938-b325-0bf3e5f795c8,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""33a0b42a-f81f-4a05-b139-e82df9b4ba60"",
+    ""source_timestamp"": ""1773888123012""
+  }
+}"
+89e79a9c-a3ce-427c-98c6-4db922fb0aa9,994054f9-9e53-4b9f-b5a8-205f50c56332,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-10 06:00:00.000000 UTC,,{},2026-01-11 01:06:48.440437 UTC,2026-01-11 01:06:48.440437 UTC,draft,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",21d533db-fc89-424d-8bc4-fef77d986d2b,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f8e43895-7649-4959-aef8-504fc00d9514"",
+    ""source_timestamp"": ""1773888123029""
+  }
+}"
+40b419ec-c910-4a07-9275-b858385d6da9,cff4ce69-6ae6-49c1-9629-137c8bcba77a,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:45:12.116363 UTC,2026-01-11 01:45:15.559124 UTC,final,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",a410b48b-6b29-4c84-80f4-d13ae4d68a63,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5a9aa948-eda2-4ab1-ab27-7f832413ed7f"",
+    ""source_timestamp"": ""1773888123036""
+  }
+}"
+a5759d5c-b996-4b2a-882c-d5e0f8dd3469,ea734fa1-b9f2-4469-a947-5341bc2965e3,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-12 06:00:00.000000 UTC,,{},2026-01-13 00:52:11.719990 UTC,2026-01-13 00:52:11.719990 UTC,draft,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",b76546bb-3cbc-470a-898e-61b7885cab65,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""e9685a67-f21e-42bc-b33e-33092a123f22"",
+    ""source_timestamp"": ""1773888123036""
+  }
+}"
+1503eeb3-b5e5-46f6-ab1c-45dadd8d8aaa,9db908fb-593a-48aa-8153-1465879b59d6,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-10 06:00:00.000000 UTC,1,"{""finish"":[""Smoky"",""Peaty""],""nose"":[""Smoke"",""Peat""],""overall_impression"":"""",""palate"":[""Petrol"",""Medicinal""]}",2026-01-11 01:08:44.885723 UTC,2026-01-11 01:09:22.384264 UTC,final,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",6db77758-16e5-44ad-96cf-6391c2f59cd9,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""e8a08e74-87bd-41e1-8381-1249ee1de575"",
+    ""source_timestamp"": ""1773888123035""
+  }
+}"
+1bbe0056-017e-498c-acfb-e2aee7975e8d,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,b0f1e4ff-6fec-4e90-881f-88b06c34e64d,Highland Park 12 year,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:48:00.434036 UTC,2026-01-11 00:48:31.164081 UTC,final,"{""abv"":43,""age_years"":12,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}}},""name"":""Highland Park 12 year"",""producer"":""Highland Park"",""type"":""Scotch""}","{""key"":""20260101""}",89ef752b-5181-4c2d-866d-b1c1251d3429,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""7c677d86-eb2f-497a-9b88-6aeadd4fd76c"",
+    ""source_timestamp"": ""1773888123033""
+  }
+}"
+74ae83ea-11b1-4503-9f3f-79f611bfc5ba,354d46e8-a3cc-4222-b068-38f9bc7ac210,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,J. T. Melek ,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:38:31.770342 UTC,2026-01-11 00:38:34.321447 UTC,final,"{""abv"":48,""age_years"":5,""name"":""J. T. Melek "",""producer"":""J. T. Meleck Distillers"",""type"":""Light""}","{""key"":""20260101""}",a337178a-0312-4188-8df9-2768e789de42,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""66abaa66-c689-48aa-80b3-dee3669e7b84"",
+    ""source_timestamp"": ""1773888123009""
+  }
+}"
+8b5b2ce9-0d2e-4fa8-a341-7cad13662fac,9db908fb-593a-48aa-8153-1465879b59d6,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,J. T. Melek ,,,,,2026-01-10 06:00:00.000000 UTC,4,"{""color"":{""label"":""Russet"",""rgb"":""rgb(225, 110, 33)"",""value"":42},""finish"":[""Warmth""],""nose"":[""Vanilla""],""overall_impression"":"""",""palate"":[""Spicy""]}",2026-01-11 00:40:17.141067 UTC,2026-01-11 00:42:22.626716 UTC,final,"{""abv"":48,""age_years"":5,""name"":""J. T. Melek "",""producer"":""J. T. Meleck Distillers"",""type"":""Light""}","{""key"":""20260101""}",7ecdcc69-29b9-4fc5-9cbe-88962a7db47e,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""cfaeaf38-a18e-454b-a6c5-a6a32870d040"",
+    ""source_timestamp"": ""1773888123016""
+  }
+}"
+d65fb48d-f4cc-456d-a80c-3ee5aacd1aff,431f51b0-fb5d-472f-b462-22ac282640cf,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,J. T. Melek ,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(228, 134, 14)"",""value"":47},""finish"":[""Dry"",""Warmth""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Caramel"",""Oak"",""Vanilla""],""overall_impression"":"""",""palate"":[""Honey"",""Smooth"",""Sweetness""]}",2026-01-11 00:41:34.477321 UTC,2026-01-11 00:42:44.604499 UTC,final,"{""abv"":48,""age_years"":5,""name"":""J. T. Melek "",""producer"":""J. T. Meleck Distillers"",""type"":""Light""}","{""key"":""20260101""}",90945bb0-03ce-4094-9404-0926541c5394,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""c9fc14eb-f8e6-4cfc-aa0a-871090d492d2"",
+    ""source_timestamp"": ""1773888123023""
+  }
+}"
+647eff14-dc50-44f3-965d-760adee4c96b,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,d8d027d1-eb57-4a9e-b400-42cb7d36dc89,J. T. Melek ,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:53:53.505575 UTC,2026-01-11 00:54:46.082611 UTC,final,"{""abv"":48,""age_years"":5,""name"":""J. T. Melek "",""producer"":""J. T. Meleck Distillers"",""type"":""Light""}","{""key"":""20260101""}",21ba1af9-3178-48f0-a555-63efef05b88b,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5fb13f79-53cf-49e0-a48b-07ee14fb01dd"",
+    ""source_timestamp"": ""1773888123028""
+  }
+}"
+dd1ca639-f6e8-4b41-b36f-7b1e9dfb4a40,431f51b0-fb5d-472f-b462-22ac282640cf,3d4659d3-d0fc-4198-858b-063dd6a4b485,Jacob's Pardon Sherry Cask,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[""Warmth""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Charred Oak""],""overall_impression"":"""",""palate"":[""Baking Spices"",""Clove""]}",2026-01-11 01:04:27.122372 UTC,2026-01-11 01:04:48.787937 UTC,final,"{""abv"":48.3,""age_years"":null,""name"":""Jacob's Pardon Sherry Cask"",""producer"":""Jacob's Pardon"",""type"":""Bourbon""}","{""key"":""20260101""}",454ba004-2d0a-45a7-9b77-1a8c2021a3e8,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""cbf9c211-dd55-48af-8031-7035a2efeb30"",
+    ""source_timestamp"": ""1773888123012""
+  }
+}"
+65bd2535-ca55-429e-a28c-77a2fd6a34d7,d9a75ae8-44e7-4078-84ca-ed699959160f,3d4659d3-d0fc-4198-858b-063dd6a4b485,Jacob's Pardon Sherry Cask,,,,,2026-01-14 05:00:00.000000 UTC,0,"{""finish"":[],""nose"":[""Brown Sugar""],""overall_impression"":"""",""palate"":[""Baking Spices""]}",2026-01-15 02:18:19.830161 UTC,2026-01-15 02:18:35.185110 UTC,draft,"{""abv"":48.3,""age_years"":null,""name"":""Jacob's Pardon Sherry Cask"",""producer"":""Jacob's Pardon"",""type"":""Bourbon""}","{""key"":""20260101""}",1f11ebaa-393c-4411-8392-8e023ef5006a,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""68deab44-91c8-4550-8d03-af371d5750ae"",
+    ""source_timestamp"": ""1773888123031""
+  }
+}"
+ffdc7d18-ef15-410d-9baf-f4b2a3b349ad,354d46e8-a3cc-4222-b068-38f9bc7ac210,3d4659d3-d0fc-4198-858b-063dd6a4b485,Jacob's Pardon Sherry Cask,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:27:07.630786 UTC,2026-01-11 01:27:13.186186 UTC,final,"{""abv"":48.3,""age_years"":null,""name"":""Jacob's Pardon Sherry Cask"",""producer"":""Jacob's Pardon"",""type"":""Bourbon""}","{""key"":""20260101""}",2d746839-d5c6-4928-8cc0-895d37d08dec,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""2ceacd0f-43b7-4ffb-adc7-1d3563e130a8"",
+    ""source_timestamp"": ""1773888123018""
+  }
+}"
+603ecf3a-94e3-40ca-bfdd-490f5d305685,b1f70f90-8113-465f-b8ce-4bca8279ffee,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Light Gold"",""rgb"":""rgb(252, 234, 148)"",""value"":93},""finish"":[],""nose"":[""Bonfire"",""Campfire"",""Smoke""],""overall_impression"":"""",""palate"":[""Earthy"",""Earthy Spice"",""bonfire"",""Smokey""]}",2026-04-11 01:51:45.283387 UTC,2026-04-11 01:55:16.418958 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",0a330ed6-ba10-414b-934f-7012e1d8745a,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b9c953f6-ddd2-4917-b6aa-f28e23a238d7"",
+    ""source_timestamp"": ""1775872516419""
+  }
+}"
+493c8555-8c44-413a-88fb-29fa17c1356d,32ae4f27-b53b-44a8-8c5a-e392e1cf3c46,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Pale Straw"",""rgb"":""rgb(253, 243, 194)"",""value"":96},""finish"":[""Peaty"",""Ashy""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Peat"",""Smoke""],""overall_impression"":"""",""palate"":[""Smokey"",""Earthy"",""Earthy Spice""]}",2026-04-11 01:51:09.491002 UTC,2026-04-11 01:57:10.443891 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",1b659d66-be21-4b06-9ac1-b7fabadc604d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""aa9393ce-79da-4b51-9aa8-d8f554088609"",
+    ""source_timestamp"": ""1775872630445""
+  }
+}"
+4c9a5775-48c1-48df-9671-0d121c65e567,00df286a-f333-4c5e-b672-068f97342412,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,0,"{""color"":{""label"":""Deep Gold"",""rgb"":""rgb(246, 192, 55)"",""value"":72},""finish"":[""Smoky"",""Peaty""],""nose"":[""Campfire"",""Bonfire""],""overall_impression"":""DELICIOUS"",""palate"":[""Earthy Spice"",""Smokey""]}",2026-04-11 02:11:22.251131 UTC,2026-04-11 02:11:52.134921 UTC,final,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",8f3f6ac8-2162-496e-9068-b9f80a07ab91,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f3d84b2b-c058-41fe-be72-36e9c76a091c"",
+    ""source_timestamp"": ""1775873512165""
+  }
+}"
+34de4277-a82f-46a4-bdf2-894a4b5fcd99,4caa7bc1-e7ee-449a-9cab-0f1c369784e6,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,,{},2026-04-11 01:51:42.591451 UTC,2026-04-11 01:51:42.591451 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",edd98654-695e-4605-893f-53a024552ca7,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""c8327150-cf21-4b2a-935a-0a1f116cefcc"",
+    ""source_timestamp"": ""1775872302620""
+  }
+}"
+d09b83ea-e6ca-45bf-9bbb-3fe4d3c070b0,8c8a98d7-ab75-472e-a252-d957a45dce61,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,1,"{""finish"":[""Peaty""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Peat"",""Iodine""],""overall_impression"":"""",""palate"":[""Earthy""]}",2026-04-11 01:52:09.082885 UTC,2026-04-11 01:54:42.043517 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",f3850b3a-e432-4114-a577-abde3d770a7d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""04bcd9af-2192-4daa-afdd-864faedb45b6"",
+    ""source_timestamp"": ""1775872482044""
+  }
+}"
+df79523d-48a8-4170-9aaa-5f0d93dc5269,06c36d90-9a15-4009-ad46-836fc3896ab1,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Pale Straw"",""rgb"":""rgb(255, 255, 255)"",""value"":100},""finish"":[""Ashy"",""Peaty"",""Smoky"",""Vanilla""],""nose"":[""Bonfire"",""Peat"",""Sea Salt"",""Smoke""],""overall_impression"":""Smooth, warm finish"",""palate"":[""Smokey"",""Earthy"",""Citrus""]}",2026-04-11 01:56:50.152637 UTC,2026-04-11 02:00:28.635377 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",61b78a06-20ab-48ed-a98d-331ba5f82d34,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fe88d336-a5ee-4119-96f3-b3d2eaec031e"",
+    ""source_timestamp"": ""1776300987765""
+  }
+}"
+03e22920-646b-4b0f-b1d7-170f524bbbef,0f00cc25-cd18-482b-a026-12153815eb56,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,1,"{""color"":{""label"":""Gold"",""rgb"":""rgb(250, 214, 86)"",""value"":84},""finish"":[""Peaty""],""nose"":[""Smoke"",""Peat""],""overall_impression"":""Peat is just too much. Not enjoyable"",""palate"":[""Smokey""]}",2026-04-11 01:52:15.736279 UTC,2026-04-11 03:15:00.732834 UTC,final,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",f2bec3b9-ba08-4ed9-8968-04e00604f376,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a8369a90-7131-49e8-82a0-9e4a67e292f9"",
+    ""source_timestamp"": ""1775877300753""
+  }
+}"
+78d9ddf3-041e-4379-a218-011f348b38a8,a02c9db3-2768-4661-a28a-83e41dbc09b5,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,0,"{""color"":{""label"":""Light Gold"",""rgb"":""rgb(252, 231, 133)"",""value"":92},""finish"":[""Vanilla"",""Ashy"",""Astringent"",""Smoky""],""nose"":[""Iodine"",""Smoke"",""Campfire"",""Bonfire""],""overall_impression"":"""",""palate"":[""Smokey"",""Medicinal"",""bonfire""]}",2026-04-11 01:51:25.434405 UTC,2026-04-11 02:16:54.828478 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",95ed20e3-1b2d-425f-8578-cf7ece73357f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ebcf120c-3246-42ae-b532-a8cd86e6efd1"",
+    ""source_timestamp"": ""1775873814832""
+  }
+}"
+14ff0f70-a24f-4d06-b216-e28750546c79,5dd4d47f-7609-4b03-9b7d-c0cf36253469,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,1,"{""color"":{""label"":""Light Gold"",""rgb"":""rgb(251, 221, 97)"",""value"":88},""finish"":[""Astringent""],""nose"":[""Iodine""],""overall_impression"":"""",""palate"":[""Medicinal"",""Minerality""]}",2026-04-11 01:44:56.000912 UTC,2026-04-11 01:55:05.303997 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",22cdbded-9964-4a53-bcc4-ad3cdb78613e,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4629b8d7-ed67-47f2-be58-1a44b339ff97"",
+    ""source_timestamp"": ""1775872505305""
+  }
+}"
+03ccb75f-4c26-4a40-98d4-9c76d9c307d0,434d06b3-06d3-4ae8-b067-ca01d2c6de87,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,1,"{""color"":{""label"":""Light Gold"",""rgb"":""rgb(250, 217, 91)"",""value"":86},""finish"":[""Smoky"",""Dry"",""Ashy""],""finishLength"":{""label"":""Very Long"",""value"":4},""nose"":[""Bonfire"",""Peat"",""Melon""],""overall_impression"":""Not a big fan of scotch"",""palate"":[""Black Pepper"",""Earthy Spice""]}",2026-04-11 01:52:26.121320 UTC,2026-04-11 02:11:19.688686 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",56db0705-5061-4fc4-a817-b16563a15745,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""34deb58e-7ce6-470c-8ff0-307d75a191e1"",
+    ""source_timestamp"": ""1775873479690""
+  }
+}"
+73d46d7b-d2a6-4945-af7c-90026b0d17e5,bc04a651-fe8d-406f-a142-17be67ab0c3e,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,1,"{""color"":{""label"":""Deep Gold"",""rgb"":""rgb(247, 196, 60)"",""value"":74},""finish"":[""Astringent""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Peat"",""Smoke""],""overall_impression"":"""",""palate"":[""Earthy Spice"",""Smokey""]}",2026-04-11 01:51:20.563903 UTC,2026-04-11 02:41:50.393788 UTC,final,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",d4b45f65-ee5f-472e-8245-648b89939aa3,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a67ad9b6-917f-4647-b080-6846952d1b49"",
+    ""source_timestamp"": ""1775875310424""
+  }
+}"
+773838e0-a582-4458-b1f0-09a2c1f05a35,67e671bc-d557-4add-a278-1f22ce44d864,c9e15857-f712-4ee9-bbcd-8f35153770a5,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Gold"",""rgb"":""rgb(250, 216, 89)"",""value"":85},""finish"":[],""nose"":[""Iodine"",""Peat""],""overall_impression"":"""",""palate"":[""Grilled Lemons"",""Medicinal""]}",2026-04-11 01:52:00.234774 UTC,2026-04-11 02:04:00.027966 UTC,draft,"{""abv"":48,""age_years"":8,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""name"":""Single Malt Scotch Whisky"",""ref"":{""kind"":""linked"",""mashbillId"":""b3ac83bb-4872-4a27-afc8-9f00b36c001e""}},""name"":""Lagavulin 8 Year Old "",""producer"":""Lagavulin"",""type"":""Scotch""}","{""key"":""20260101""}",8b5079ca-ab4d-45d9-9131-ff967c24f185,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""9a2254c9-2746-4109-98e0-9ebfe92335c5"",
+    ""source_timestamp"": ""1775873040031""
+  }
+}"
+1eefdad9-ed5b-4d72-80af-323df7c1e25c,ea734fa1-b9f2-4469-a947-5341bc2965e3,,,,,,,2026-01-01 06:00:00.000000 UTC,3,"{""color"":{""label"":""Light Gold"",""rgb"":""rgb(252, 234, 148)"",""value"":93},""finish"":[""Smoky"",""Dry""],""finishLength"":{""label"":""No Finish"",""value"":0},""nose"":[""Campfire"",""Peat""],""overall_impression"":"""",""palate"":[""Smokey"",""Earthy""]}",2026-01-01 17:18:54.925480 UTC,2026-01-05 04:15:59.356484 UTC,final,"{""abv"":56,""age_years"":10,""name"":""Laphroaig 10 Year"",""producer"":""Laphroaig Diatillery "",""type"":""Scotch""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b79a2029-a12d-4021-8d06-f7375a465e51"",
+    ""source_timestamp"": ""1773888123026""
+  }
+}"
+f1c34856-dc43-4d45-a33d-4eadbf0ae5da,de726ac2-cf33-4e28-9470-597413a0c547,,,,,,,2026-01-09 06:00:00.000000 UTC,0,"{""color"":{""label"":""Deep Gold"",""rgb"":""rgb(244, 187, 46)"",""value"":69},""finish"":[],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Brown Sugar""],""overall_impression"":"""",""palate"":[""Baking Spices""]}",2026-01-10 04:40:57.728229 UTC,2026-01-10 04:40:57.728229 UTC,draft,"{""abv"":45,""age_years"":null,""name"":""Makers Mark Kentucky straight bourbon "",""producer"":""Makers mark"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""e2f7b74f-ac66-4882-9a08-602c3c1819c6"",
+    ""source_timestamp"": ""1773888123032""
+  }
+}"
+8b692b27-29f9-4fe4-8c85-057a15726053,1356b64c-1143-4dd4-988f-1c9fcc95d8a8,,,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""color"":{""label"":""Copper"",""rgb"":""rgb(206, 81, 46)"",""value"":31},""finish"":[""Sweet""],""nose"":[""Cooked Sweet Corn""],""overall_impression"":"""",""palate"":[""Sweet""]}",2026-01-11 01:37:21.979262 UTC,2026-01-11 01:37:21.979262 UTC,final,"{""abv"":102,""age_years"":10,""name"":""Penelope "",""producer"":""Penelope "",""type"":""Corn""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""e1fc3a57-12af-4786-9e6f-ee45d17f2a28"",
+    ""source_timestamp"": ""1773888123030""
+  }
+}"
+312cc48f-80cd-4022-a3c8-dbe9671f1157,431f51b0-fb5d-472f-b462-22ac282640cf,2b2a1b2a-71bd-4a6a-bdff-59035da1aafa,Penelope Architect,,,,,2026-01-10 06:00:00.000000 UTC,3,"{""color"":{""label"":""Amber"",""rgb"":""rgb(237, 178, 20)"",""value"":63},""finish"":[""Warmth"",""Dry"",""Baking Spices""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Brown Sugar""],""overall_impression"":"""",""palate"":[""Baking Spices"",""Spicy""]}",2026-01-11 00:46:12.430161 UTC,2026-01-11 00:46:48.029389 UTC,final,"{""abv"":52,""age_years"":4,""name"":""Penelope Architect"",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",d2537428-2de9-45c4-918a-17bd972bae78,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0210ad61-bca3-4c3c-9a05-1b6c8b70d804"",
+    ""source_timestamp"": ""1773888123028""
+  }
+}"
+4f86a446-5a78-41da-b935-2f75aead4ca9,9db908fb-593a-48aa-8153-1465879b59d6,2b2a1b2a-71bd-4a6a-bdff-59035da1aafa,Penelope Architect,,,,,2026-01-10 06:00:00.000000 UTC,2,"{""color"":{""label"":""Amber"",""rgb"":""rgb(233, 166, 6)"",""value"":57},""finish"":[""Baking Spices"",""Warmth""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Brown Sugar""],""overall_impression"":"""",""palate"":[""Spicy""]}",2026-01-11 00:46:19.145852 UTC,2026-01-11 00:46:52.626982 UTC,final,"{""abv"":52,""age_years"":4,""name"":""Penelope Architect"",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",6af78f60-6304-4345-afa8-839e6bd75017,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ae2dd3df-60eb-456b-a461-ca77c8a9b3d6"",
+    ""source_timestamp"": ""1773888123028""
+  }
+}"
+a5c15c86-b9a4-401b-9594-9fb4d63a102c,354d46e8-a3cc-4222-b068-38f9bc7ac210,2b2a1b2a-71bd-4a6a-bdff-59035da1aafa,Penelope Architect,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:34:22.471256 UTC,2026-01-11 00:34:40.941074 UTC,final,"{""abv"":52,""age_years"":4,""name"":""Penelope Architect"",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",74af819e-ac00-4d1c-825c-0c918a2c84ad,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ba181047-8156-4a08-bd87-5a4cf3b4da93"",
+    ""source_timestamp"": ""1773888123027""
+  }
+}"
+ed3d4e04-4b8f-4103-8ba2-cd9d8b071770,0f00cc25-cd18-482b-a026-12153815eb56,6b276139-bde2-4d81-8b17-4a33ad43dbc0,Penelope Four Grain Straight Bourbon,,,,,2026-03-21 05:00:00.000000 UTC,,{},2026-03-21 18:08:57.457378 UTC,2026-03-21 18:08:57.457378 UTC,draft,"{""abv"":40,""age_years"":4,""name"":""Penelope Four Grain Straight Bourbon"",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",cf2d2ca6-bda9-4641-ac55-9f5c0ed4b33f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""880b25dc-e0e5-4f0b-95f9-d9f93aa82d76"",
+    ""source_timestamp"": ""1774116537510""
+  }
+}"
+744d6b0a-c7ec-4051-bc5e-0f92b3d7b31f,ea734fa1-b9f2-4469-a947-5341bc2965e3,6b276139-bde2-4d81-8b17-4a33ad43dbc0,Penelope Four Grain Straight Bourbon,,,,,2026-03-06 06:00:00.000000 UTC,0,"{""finish"":[],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[],""overall_impression"":""This is for Bo's benefit."",""palate"":[""Citrus Peel"",""Vanilla"",""Spicy"",""Smooth""]}",2026-03-06 19:37:46.143379 UTC,2026-03-06 19:38:45.478090 UTC,final,"{""abv"":40,""age_years"":4,""name"":""Penelope Four Grain Straight Bourbon"",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",ca9c4009-7c7e-446a-b444-4384df348712,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a5289a8e-9d18-4f88-a002-5a7498d48eba"",
+    ""source_timestamp"": ""1773888123044""
+  }
+}"
+28e29ed6-3fa1-402a-8d18-8cd842484810,23ce0d47-4196-4ebb-a090-a3be73806b30,6b276139-bde2-4d81-8b17-4a33ad43dbc0,Penelope Four Grain Straight Bourbon,,,,,2026-03-19 04:00:00.000000 UTC,0,"{""color"":{""label"":""Copper"",""rgb"":""rgb(195, 70, 43)"",""value"":28},""finish"":[""Baking Spices"",""Oaky"",""Warmth""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Baking Spices"",""Fruity"",""Vanilla""],""overall_impression"":""Quite delicious, a little woody."",""palate"":[""Citrus Peel"",""Savory"",""Spicy""]}",2026-03-19 14:43:49.263955 UTC,2026-03-19 14:44:32.097788 UTC,final,"{""abv"":40,""age_years"":4,""name"":""Penelope Four Grain Straight Bourbon"",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",ec3b001b-3e1d-4f51-b10e-3a4b0bdd023d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""57a60e58-b811-4298-9db1-2f518d9cb322"",
+    ""source_timestamp"": ""1773931472126""
+  }
+}"
+e5569265-e91e-4cfd-b39d-3ade2dce7ec1,ea734fa1-b9f2-4469-a947-5341bc2965e3,98da776f-e4b0-4d81-81e1-ee3133c67948,,,,,,2026-03-06 06:00:00.000000 UTC,5,"{""color"":{""label"":""Deep Gold"",""rgb"":""rgb(243, 186, 41)"",""value"":68},""finish"":[""Warmth""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Marshmallow""],""overall_impression"":"""",""palate"":[""Graham Cracker"",""Vanilla""]}",2026-03-06 19:39:07.983350 UTC,2026-04-18 23:55:33.030714 UTC,draft,"{""abv"":50,""age_years"":null,""name"":""Penelope Toasted "",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",268dd2d7-2a57-441f-80f0-2980a76c3673,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ed4c65fb-e09c-496b-9e01-d5d8b07c84e6"",
+    ""source_timestamp"": ""1776556533032""
+  }
+}"
+d1d74574-e964-4640-9d06-1b2a61a0f608,ea734fa1-b9f2-4469-a947-5341bc2965e3,22183f6f-938b-41dc-866a-2ccbcda1009f,Penelope Wheated Bourbon,,,,,2026-03-06 06:00:00.000000 UTC,5,"{""color"":{""label"":""Amber"",""rgb"":""rgb(238, 179, 24)"",""value"":64},""finish"":[],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[],""overall_impression"":"""",""palate"":[""Butterscotch""]}",2026-03-06 19:38:08.368832 UTC,2026-03-06 19:38:18.379600 UTC,final,"{""abv"":47.5,""age_years"":6,""name"":""Penelope Wheated Bourbon"",""producer"":""Penelope"",""type"":""Bourbon""}","{""key"":""20260101""}",da4a1678-31ef-4514-b581-57bd997bb539,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""e37b6a02-679f-49e5-b2d4-e0e2ebeb7ecd"",
+    ""source_timestamp"": ""1773888123044""
+  }
+}"
+d5db2050-f30b-47c0-bb9f-01309395c0f4,9db908fb-593a-48aa-8153-1465879b59d6,74fd7665-71b8-4d57-9aea-70ba477fb408,Port Cask Finished Rye,,,,,2026-01-10 06:00:00.000000 UTC,3,"{""color"":{""label"":""Russet"",""rgb"":""rgb(226, 115, 29)"",""value"":43},""finish"":[""Warm"",""Spicy""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Dark Fruit""],""overall_impression"":"""",""palate"":[""Spicy""]}",2026-01-11 00:51:23.720187 UTC,2026-01-11 00:51:58.561809 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",b8d4a2a8-57ec-44f8-8fa6-2871b01be930,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a79b5cab-64d3-4f7b-8b9c-45041ce8341c"",
+    ""source_timestamp"": ""1773888123016""
+  }
+}"
+d948c159-30c6-41b3-9de8-9dce3f5faeaf,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,74fd7665-71b8-4d57-9aea-70ba477fb408,Port Cask Finished Rye,,,,,2026-01-10 06:00:00.000000 UTC,3,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:43:08.243469 UTC,2026-01-11 00:43:21.685966 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",7328c7f9-cd61-43d3-8d2d-abef3b4277fd,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""1413628e-7d92-4196-81e6-a98b2a95995d"",
+    ""source_timestamp"": ""1773888123024""
+  }
+}"
+ecb7eeed-f3de-4d88-aab0-ece1280cd5ec,ea734fa1-b9f2-4469-a947-5341bc2965e3,74fd7665-71b8-4d57-9aea-70ba477fb408,Port Cask Finished Rye,,,,,2026-01-12 06:00:00.000000 UTC,,{},2026-01-13 00:54:22.505351 UTC,2026-01-13 00:54:22.505351 UTC,draft,"{""abv"":47,""age_years"":null,""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",125d1541-8a5b-47d4-aba2-db2d8439a330,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""6ca992be-a99e-459d-bbaa-84a2189fcb27"",
+    ""source_timestamp"": ""1773888123018""
+  }
+}"
+7705ae3d-a9a1-496a-89aa-4717b665f13f,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,547ec65e-5d28-4a41-b86d-669d55afc374,Provisions Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,4,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:43:31.386788 UTC,2026-01-11 00:43:36.255399 UTC,final,"{""abv"":40,""age_years"":null,""name"":""Provisions Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",0bd8a37b-9040-4cee-98db-623bad63e2ea,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""8e2be94d-5ece-404a-8dda-ea22d4c8b7ad"",
+    ""source_timestamp"": ""1773888123024""
+  }
+}"
+eb3db2a0-61fd-4891-ac2f-b7f4a96cc537,d9a75ae8-44e7-4078-84ca-ed699959160f,547ec65e-5d28-4a41-b86d-669d55afc374,Provisions Bourbon,,,,,2026-01-02 05:00:00.000000 UTC,3,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(177, 53, 36)"",""value"":24},""finish"":[""Caramel""],""nose"":[""Brown Sugar"",""Caramel""],""overall_impression"":"""",""palate"":[]}",2026-01-02 20:37:43.203570 UTC,2026-01-04 16:20:18.971901 UTC,final,"{""abv"":40,""age_years"":null,""name"":""Provisions Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",9b4339b7-b78c-4d2c-9bc8-f0a8aa13dcc7,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""6ea5276d-5c94-4e1b-84c0-8f59c9cf0a9e"",
+    ""source_timestamp"": ""1773888123007""
+  }
+}"
+945e84c2-eeaa-46bd-b8e0-3635e40162cd,431f51b0-fb5d-472f-b462-22ac282640cf,547ec65e-5d28-4a41-b86d-669d55afc374,Provisions Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(229, 143, 6)"",""value"":49},""finish"":[""Burnt Sugar"",""Burnt Toast"",""Dark Cocoa"",""Oak"",""Worn Leather""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Charred Oak"",""Roasted nuts""],""overall_impression"":"""",""palate"":[""Sweetness"",""Toffee""]}",2026-01-11 00:51:00.260378 UTC,2026-01-11 00:51:48.520952 UTC,final,"{""abv"":40,""age_years"":null,""name"":""Provisions Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",6ba55a70-ab41-4384-aa6f-2da7f94dfb50,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""61c0b09b-24b7-4bda-944b-d153054127c3"",
+    ""source_timestamp"": ""1773888123016""
+  }
+}"
+7953fdf1-c4f5-4711-8509-da68fa3edee7,5fcb3cc9-d23e-4b29-a59b-97694ddaf294,547ec65e-5d28-4a41-b86d-669d55afc374,Provisions Bourbon,,,,,2026-01-01 05:00:00.000000 UTC,,{},2026-01-01 21:03:21.772698 UTC,2026-01-01 21:03:21.772698 UTC,draft,"{""abv"":40,""age_years"":null,""id"":""547ec65e-5d28-4a41-b86d-669d55afc374"",""name"":""Provisions Bourbon"",""producer"":""Milam & Greene"",""region"":""Texas / Kentucky"",""type"":""Bourbon""}","{""key"":""20260101""}",ead69c07-5d79-4d5d-a3cc-f58434af4a31,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""968c1075-3119-4410-bbd1-13ac9cfbcafc"",
+    ""source_timestamp"": ""1773888123034""
+  }
+}"
+9e4d9cfd-237f-46dc-b7eb-0ac6588c9724,32f44145-ca46-4831-8bc4-4232dbb9826c,9c1979f0-2809-4552-886f-4b886294abc8,Rebecca Creek Fine Texas Blended Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,,{},2026-01-11 01:17:18.907990 UTC,2026-01-11 01:17:18.907990 UTC,draft,"{""abv"":40,""age_years"":null,""name"":""Rebecca Creek Fine Texas Blended Whiskey"",""producer"":""Rebecca Creek"",""type"":""Blended""}","{""key"":""20260101""}",532b81ac-f680-47c0-9d5e-b7f7f6fdc4c5,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""826cb5ce-7580-4630-998d-cdb05484d920"",
+    ""source_timestamp"": ""1773888123017""
+  }
+}"
+e4bee18d-d991-41ea-9a1e-dafb961e8a6b,994054f9-9e53-4b9f-b5a8-205f50c56332,9201c207-9bab-4669-82a5-93779f3ad24d,Rebecca Creek French Oak Straight Bourbon Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(228, 129, 18)"",""value"":46},""finish"":[""Oaky""],""nose"":[""Vanilla""],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:36:58.943958 UTC,2026-01-11 01:37:17.442078 UTC,final,"{""abv"":51.5,""age_years"":null,""name"":""Rebecca Creek French Oak Straight Bourbon Whiskey"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",ef45a895-6c1c-494c-a703-7281fa478559,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""561c3e51-c8be-4cfe-97eb-7403ca296bd6"",
+    ""source_timestamp"": ""1773888123030""
+  }
+}"
+ad98e777-9f45-4e1a-b1ce-0514d8ddb772,431f51b0-fb5d-472f-b462-22ac282640cf,9201c207-9bab-4669-82a5-93779f3ad24d,Rebecca Creek French Oak Straight Bourbon Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,3,"{""color"":{""label"":""Copper"",""rgb"":""rgb(204, 79, 47)"",""value"":30},""finish"":[""Dry""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Fruity""],""overall_impression"":"""",""palate"":[""Baking Spices"",""Spicy"",""Dark Chocolate""]}",2026-01-11 00:58:36.831596 UTC,2026-01-11 00:59:44.403048 UTC,final,"{""abv"":51.5,""age_years"":null,""name"":""Rebecca Creek French Oak Straight Bourbon Whiskey"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",bf06ba47-28ff-427c-85f0-bcd584f7e2b3,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ad2eb8a3-adf4-4168-b402-f3474c0c6d0a"",
+    ""source_timestamp"": ""1773888123034""
+  }
+}"
+0bb5d9a8-b113-4ee0-a37d-b19bb2bf78be,ea734fa1-b9f2-4469-a947-5341bc2965e3,9201c207-9bab-4669-82a5-93779f3ad24d,Rebecca Creek French Oak Straight Bourbon Whiskey,,,,,2026-02-11 06:00:00.000000 UTC,,{},2026-02-12 03:12:12.831303 UTC,2026-02-12 03:12:12.831303 UTC,draft,"{""abv"":51.5,""age_years"":null,""name"":""Rebecca Creek French Oak Straight Bourbon Whiskey"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",1be74d89-4a68-47be-aff0-297de29a21f4,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""09179599-7bdf-4063-842f-3c3ee62092b2"",
+    ""source_timestamp"": ""1773888123019""
+  }
+}"
+19d64654-7b9e-4167-a5e9-0a7868f1dafa,354d46e8-a3cc-4222-b068-38f9bc7ac210,9201c207-9bab-4669-82a5-93779f3ad24d,Rebecca Creek French Oak Straight Bourbon Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:22:21.778063 UTC,2026-01-11 01:22:24.343792 UTC,final,"{""abv"":51.5,""age_years"":null,""name"":""Rebecca Creek French Oak Straight Bourbon Whiskey"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",e642d0c4-7127-42ff-be4d-6b6d40869db9,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""2a198f4a-25fa-4811-ba5a-cdfd7b989d86"",
+    ""source_timestamp"": ""1773888123040""
+  }
+}"
+d0902f1a-0e2c-478d-ab11-3170713153ce,9db908fb-593a-48aa-8153-1465879b59d6,677c4aab-7462-401d-b689-b487f79c89a6,Rebecca Creek Small Batch Blended Bourbon Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,2,"{""color"":{""label"":""Gold"",""rgb"":""rgb(248, 203, 70)"",""value"":78},""finish"":[""Burnt Toast"",""Spicy"",""Warmth""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Vanilla""],""overall_impression"":"""",""palate"":[""cedar"",""Clove""]}",2026-01-11 00:58:54.386197 UTC,2026-01-11 00:59:40.555112 UTC,final,"{""abv"":43.5,""age_years"":null,""name"":""Rebecca Creek Small Batch Blended Bourbon Whiskey"",""producer"":""Rebecca Creek"",""type"":""Bourbon""}","{""key"":""20260101""}",376bd513-3ccd-459e-82f0-7fdd7d673650,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""690278ff-6f3b-4eef-86ac-84d79fdd0d15"",
+    ""source_timestamp"": ""1773888123033""
+  }
+}"
+b87015ac-4f4d-4b6f-b89e-60bf4f71f755,ea734fa1-b9f2-4469-a947-5341bc2965e3,73e8ad5b-d866-4bb9-85d0-7d017eff377c,Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond,,,,,2026-02-26 06:00:00.000000 UTC,4,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-02-26 12:41:35.663254 UTC,2026-03-06 19:35:08.974157 UTC,draft,"{""abv"":50,""age_years"":null,""name"":""Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",27ba3ab0-64e4-43be-bee6-25d683d5de20,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5362789c-f35a-4740-80a9-39e0132b9af9"",
+    ""source_timestamp"": ""1773888123043""
+  }
+}"
+21751aff-5913-49a4-a570-a1882dedd539,cff4ce69-6ae6-49c1-9629-137c8bcba77a,73e8ad5b-d866-4bb9-85d0-7d017eff377c,Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:53:02.656742 UTC,2026-01-11 01:53:07.516530 UTC,final,"{""abv"":50,""age_years"":null,""name"":""Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",cc55fe06-5e5c-4aef-84fd-dd5ae95fb3bf,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""2ea9a33c-2443-448b-bb22-0e6aa0bc9312"",
+    ""source_timestamp"": ""1773888123018""
+  }
+}"
+89b2bdd9-631d-4e72-a292-439a0aaa9b07,d9a75ae8-44e7-4078-84ca-ed699959160f,73e8ad5b-d866-4bb9-85d0-7d017eff377c,Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond,,,,,2026-02-19 05:00:00.000000 UTC,,{},2026-02-20 03:45:12.573302 UTC,2026-02-20 03:45:12.573302 UTC,draft,"{""abv"":50,""age_years"":null,""name"":""Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",91654494-1a6f-496f-809f-c53f6362e847,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a0a62aee-835c-414a-b81d-14a8d7a28dc6"",
+    ""source_timestamp"": ""1773888123041""
+  }
+}"
+f7943835-de55-4c96-984f-32bd13f36f70,354d46e8-a3cc-4222-b068-38f9bc7ac210,6265b911-77be-4ef8-89fc-02ed08a59269,Single Barrel Straight Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:41:55.394027 UTC,2026-01-11 00:42:20.948694 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Single Barrel Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",cc80aa69-a52f-4139-8aa9-b32b99798733,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f2bfd737-70e1-47bb-a8b9-6979a8f635f9"",
+    ""source_timestamp"": ""1773888123022""
+  }
+}"
+7ef67ac5-299a-4faa-8840-4ab58ca7c0ba,cff4ce69-6ae6-49c1-9629-137c8bcba77a,6265b911-77be-4ef8-89fc-02ed08a59269,Single Barrel Straight Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:18:22.033553 UTC,2026-01-11 01:18:31.720226 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Single Barrel Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",94489048-3b0a-42eb-a16d-285a19025694,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""c5a2d4e1-6ce0-4c22-922c-54aed27d6e74"",
+    ""source_timestamp"": ""1773888123029""
+  }
+}"
+b98f9153-9f00-4947-a502-8b14eab512df,ea734fa1-b9f2-4469-a947-5341bc2965e3,6265b911-77be-4ef8-89fc-02ed08a59269,Single Barrel Straight Bourbon,,,,,2026-03-06 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-03-06 10:51:29.928899 UTC,2026-03-06 10:51:48.673451 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Single Barrel Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",f5f4b29e-cd08-4eca-9dad-4bf3fc73abd2,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""092ea382-dd6a-4140-b995-a3765175de94"",
+    ""source_timestamp"": ""1773888123042""
+  }
+}"
+ee62f152-9529-4eec-a634-1e09965c983b,f4fe0012-7e40-4246-a158-d0e7a4ecf218,6265b911-77be-4ef8-89fc-02ed08a59269,Single Barrel Straight Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,,{},2026-01-11 01:19:10.587094 UTC,2026-01-11 01:19:10.587094 UTC,draft,"{""abv"":47,""age_years"":null,""name"":""Single Barrel Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",1f89b0a9-dcc7-4c2d-afb4-ca22ccdb3864,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""98939824-b0e2-44bc-9fde-2e7a0b125c35"",
+    ""source_timestamp"": ""1773888123035""
+  }
+}"
+e160c795-dfe3-4ac6-93a4-e2a00fa33545,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,6265b911-77be-4ef8-89fc-02ed08a59269,Single Barrel Straight Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,4,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:42:52.501227 UTC,2026-01-11 00:43:05.582964 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Single Barrel Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",6332e5e6-2d32-46f8-b3dc-66d67d1af83f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""95d42440-c336-4f0e-9dc0-d2df509590bb"",
+    ""source_timestamp"": ""1773888123023""
+  }
+}"
+3a53cdc8-3c99-4888-9471-531ee9f293b0,431f51b0-fb5d-472f-b462-22ac282640cf,85e2d235-225b-4927-af46-aaf56e1694a0,Small Batch Recipe #3,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""color"":{""label"":""Russet"",""rgb"":""rgb(222, 99, 42)"",""value"":39},""finish"":[""Oaky"",""Sweet"",""Warmth""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""English Toffee""],""overall_impression"":"""",""palate"":[""Caramel Corn Candy""]}",2026-01-11 01:04:54.511326 UTC,2026-01-11 01:05:26.803175 UTC,final,"{""abv"":71.4,""age_years"":18,""name"":""Small Batch Recipe #3"",""producer"":""Jacob's Pardon"",""type"":""Light""}","{""key"":""20260101""}",0dabca25-3daf-4d8b-82e5-3f2486881639,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a7d0d028-ad20-4cdc-a4bf-8d63492c9675"",
+    ""source_timestamp"": ""1773888123025""
+  }
+}"
+675da141-bec5-4ca4-a18f-322f683d2745,9db908fb-593a-48aa-8153-1465879b59d6,85e2d235-225b-4927-af46-aaf56e1694a0,Small Batch Recipe #3,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""color"":{""label"":""Russet"",""rgb"":""rgb(224, 101, 41)"",""value"":40},""finish"":[""Sweet"",""Warmth"",""Creamy""],""finishLength"":{""label"":""Very Long"",""value"":4},""nose"":[""Caramel""],""overall_impression"":"""",""palate"":[""Caramel Corn Candy"",""Sweetness"",""Smooth""]}",2026-01-11 01:03:51.995785 UTC,2026-01-11 01:04:46.619015 UTC,final,"{""abv"":71.4,""age_years"":18,""name"":""Small Batch Recipe #3"",""producer"":""Jacob's Pardon"",""type"":""Light""}","{""key"":""20260101""}",cc865fe5-601b-4db5-a466-84251130b797,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""1c3fdf01-e767-4a57-a3a7-1e7c7b406981"",
+    ""source_timestamp"": ""1773888123012""
+  }
+}"
+4e01e0d0-e2e2-4db6-b8a8-e5dc63205e45,ea734fa1-b9f2-4469-a947-5341bc2965e3,85e2d235-225b-4927-af46-aaf56e1694a0,Small Batch Recipe #3,,,,,2026-01-12 06:00:00.000000 UTC,,{},2026-01-13 00:52:19.389217 UTC,2026-01-13 00:52:19.389217 UTC,draft,"{""abv"":71.4,""age_years"":18,""name"":""Small Batch Recipe #3"",""producer"":""Jacob's Pardon"",""type"":""Light""}","{""key"":""20260101""}",c7583539-dbf9-47af-9161-37ea98d91139,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0ffec985-6428-4844-b3e7-25d01ce44903"",
+    ""source_timestamp"": ""1773888123037""
+  }
+}"
+bc37426e-af42-42e7-b82d-20c9120aed6d,ea734fa1-b9f2-4469-a947-5341bc2965e3,,Smokey-smoke,Nok Works Distilling ,Scotch,52,12,2025-11-20 06:00:00.000000 UTC,5,"{""configKey"":""20251123"",""finish"":[""Bitter"",""Dry"",""Long"",""Smoky"",""Spicy"",""Warming"",""Sweet""],""nose"":[""Caramelized Sugar"",""Fresh Oak"",""Herbal"",""Smoke"",""Baking Spice""],""overall_impression"":""Smokey good time!👍"",""palate"":[""Spice"",""Oak"",""Leather"",""Toasted Nuts""]}",2025-12-04 02:09:39.396548 UTC,2025-12-04 02:09:39.396548 UTC,final,"{""abv"":52,""ageYears"":12,""name"":""Smokey-smoke"",""producer"":""Nok Works Distilling "",""type"":""Scotch""}","{""key"":""20251123""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""cc733f42-148d-477c-bcb9-f7f4d2cd3f3b"",
+    ""source_timestamp"": ""1773888123033""
+  }
+}"
+764088c4-063c-4619-8a05-138fe9c3729b,994054f9-9e53-4b9f-b5a8-205f50c56332,423b1cbf-a46d-4099-92f0-5fea51821e87,Still Austin Tanager,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:11:02.432992 UTC,2026-01-11 01:11:06.562551 UTC,final,"{""abv"":53.8,""age_years"":6,""name"":""Still Austin Tanager"",""producer"":""Still Austin"",""type"":""Bourbon""}","{""key"":""20260101""}",6916490d-48e2-41c8-b881-d5975f0784a3,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""51761d49-3f15-400f-a874-3a26af93d77e"",
+    ""source_timestamp"": ""1773888123040""
+  }
+}"
+ad957479-a534-40b3-b20f-a08b451b35b1,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,423b1cbf-a46d-4099-92f0-5fea51821e87,Still Austin Tanager,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:34:40.645764 UTC,2026-01-11 00:35:15.273444 UTC,final,"{""abv"":53.8,""age_years"":6,""name"":""Still Austin Tanager"",""producer"":""Still Austin"",""type"":""Bourbon""}","{""key"":""20260101""}",2d182c0f-a227-429b-911f-0be00032c9dd,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0dcb5f40-c5e5-46b2-a423-6798b0de93ce"",
+    ""source_timestamp"": ""1773888123032""
+  }
+}"
+c3fddd27-1f81-49bc-a925-2257ab742eda,354d46e8-a3cc-4222-b068-38f9bc7ac210,423b1cbf-a46d-4099-92f0-5fea51821e87,Still Austin Tanager,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:30:32.610732 UTC,2026-01-11 00:30:59.141651 UTC,final,"{""abv"":53.8,""age_years"":6,""name"":""Still Austin Tanager"",""producer"":""Still Austin"",""type"":""Bourbon""}","{""key"":""20260101""}",e2de38f3-01cd-4ca7-aae5-3705fbc17120,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""8ede940f-b71d-4eac-b59e-6070deefff55"",
+    ""source_timestamp"": ""1773888123008""
+  }
+}"
+cc03cd7c-2651-4bac-93cf-81b34fc4d579,3e5c13d8-a8f5-4c91-b261-3a7ed9da6c24,423b1cbf-a46d-4099-92f0-5fea51821e87,Still Austin Tanager,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:30:24.517114 UTC,2026-01-11 00:31:11.998395 UTC,final,"{""abv"":53.8,""age_years"":6,""name"":""Still Austin Tanager"",""producer"":""Still Austin"",""type"":""Bourbon""}","{""key"":""20260101""}",1c559ad2-691a-4fc8-a246-6d3299c39bd9,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""cd919d3c-2545-4c87-9332-9121403be463"",
+    ""source_timestamp"": ""1773888123008""
+  }
+}"
+36a6815c-fd5a-44ec-9a95-1f8c4b01fb5a,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,2c5b0353-a27b-4b0b-a878-ab1cfc46e6b6,Straight Rye - The Artist,,,,,2026-01-10 06:00:00.000000 UTC,4,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:35:53.117474 UTC,2026-01-11 00:36:02.515940 UTC,final,"{""abv"":49.8,""age_years"":null,""name"":""Straight Rye - The Artist"",""producer"":""Still Austin"",""type"":""Rye""}","{""key"":""20260101""}",fe164177-0ae8-42ec-bce8-7a2072c2c648,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""1b72a180-0885-4f11-a581-66d143ae83c4"",
+    ""source_timestamp"": ""1773888123039""
+  }
+}"
+f78dc38a-9efa-4bd3-b4c5-ea277a0d4a96,354d46e8-a3cc-4222-b068-38f9bc7ac210,797e4584-c4dd-48d7-b325-43e62b7b12dc,Stranahan's Blue Peak,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:04:52.332739 UTC,2026-01-11 01:04:55.065649 UTC,final,"{""abv"":43,""age_years"":4,""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's"",""type"":""Malt""}","{""key"":""20260101""}",ab1bd199-53f3-45df-8bfd-f6122caf2e49,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""93741195-f581-4f3a-80ce-779fc859655e"",
+    ""source_timestamp"": ""1773888123017""
+  }
+}"
+2ee496eb-7015-4499-b511-4cb11e0e581f,832b3f16-ffc5-4fd4-89b6-12e9826277aa,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-04-11 00:47:59.358567 UTC,2026-04-11 01:21:27.361581 UTC,draft,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",77f24f02-8f96-4045-b93c-473d6fbc7869,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f859a7ae-ea97-4423-921f-ba2d15195bde"",
+    ""source_timestamp"": ""1775870487362""
+  }
+}"
+df54cf98-103b-4155-be38-a0c2c9a3e945,67143e67-b836-459e-b573-b9327d1858a1,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""finish"":[],""nose"":[""Malt"",""Tobacco""],""overall_impression"":"""",""palate"":[]}",2026-04-11 00:57:17.057330 UTC,2026-04-11 01:34:20.609957 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",5a88d501-b0ca-401a-b87e-088e00faf3ba,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4eeb4000-c867-4b5f-a154-9736f21eafac"",
+    ""source_timestamp"": ""1775871260637""
+  }
+}"
+e8c283fd-21bc-4327-96c6-6bc64bb596fc,67e671bc-d557-4add-a278-1f22ce44d864,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(229, 143, 6)"",""value"":49},""finish"":[""Baking Spices""],""nose"":[""Leather"",""Malt"",""Baking Spices""],""overall_impression"":"""",""palate"":[]}",2026-04-11 00:57:07.598759 UTC,2026-04-11 02:31:20.015756 UTC,draft,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",53aad6d8-62f0-4ec0-b06c-8b78f955217d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""780a92c8-c026-4177-abba-aaea839c2a1a"",
+    ""source_timestamp"": ""1775874680016""
+  }
+}"
+0248407d-5f3e-4c34-95a8-6157623c011b,8c8a98d7-ab75-472e-a252-d957a45dce61,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Russet"",""rgb"":""rgb(220, 97, 42)"",""value"":38},""finish"":[""Warmth""],""nose"":[""Malt""],""overall_impression"":"""",""palate"":[""Malt""]}",2026-04-11 00:57:33.861010 UTC,2026-04-11 01:08:15.023002 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",50295729-be88-4b72-8a64-73e5bb8f3ecc,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""091dcdf9-7ba1-4b60-83aa-5af288166222"",
+    ""source_timestamp"": ""1775869695043""
+  }
+}"
+7daae6d2-099e-4d46-a4f8-23474a86af37,832b3f16-ffc5-4fd4-89b6-12e9826277aa,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,0,"{""color"":{""label"":""Deep Mahogany"",""rgb"":""rgb(85, 34, 18)"",""value"":4},""finish"":[],""nose"":[""Leather"",""Tobacco""],""overall_impression"":"""",""palate"":[]}",2026-04-10 18:46:40.246870 UTC,2026-04-10 18:49:31.001143 UTC,draft,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",07917b97-a981-4f66-a4b1-432f43c32d04,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""9b5a48c7-b59f-405e-8b23-0a7fda2da836"",
+    ""source_timestamp"": ""1775846971002""
+  }
+}"
+07d617b5-deb8-4335-ab52-e81cfa1581c6,b1f70f90-8113-465f-b8ce-4bca8279ffee,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(229, 143, 6)"",""value"":49},""finish"":[""Baking Spices""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Malt""],""overall_impression"":"""",""palate"":[""Brown Sugar""]}",2026-04-11 00:57:03.347665 UTC,2026-04-11 01:03:52.687592 UTC,draft,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",ffaa049f-e8ab-4ff2-be97-7bd74400d4c8,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fab9da80-6958-429c-8ea3-a72143333e93"",
+    ""source_timestamp"": ""1775869432688""
+  }
+}"
+60fae3a9-7b66-4415-a776-233f05d4eef6,bc04a651-fe8d-406f-a142-17be67ab0c3e,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(154, 37, 29)"",""value"":19},""finish"":[""Dry"",""Grain""],""nose"":[""Nutty"",""Malt""],""overall_impression"":"""",""palate"":[]}",2026-04-11 00:57:06.139355 UTC,2026-04-11 01:06:34.950478 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",ac0ae896-f8e7-4948-94d9-9dc6c314b60d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""89a8bad7-291d-4947-94fe-f430d5bf7e29"",
+    ""source_timestamp"": ""1775869594972""
+  }
+}"
+8c563239-f34b-4c39-8ef4-d00f5c06f41f,b5de7059-47c6-49ca-9944-f54d346309be,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""finish"":[""Malty"",""Warmth""],""nose"":[""Dried Apricot"",""Grain"",""Malt""],""overall_impression"":"""",""palate"":[""Brown Sugar"",""Butterscotch"",""Malt"",""Sweetness""]}",2026-04-11 00:57:05.837934 UTC,2026-04-11 01:07:28.354241 UTC,draft,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",27a1f5b1-2c9f-457b-8e51-8afdacb840f0,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""bbd8626f-9051-4826-a03b-212d597fac26"",
+    ""source_timestamp"": ""1775869648355""
+  }
+}"
+1e3b41f3-612e-46ef-bce7-3a58f597d39c,32ae4f27-b53b-44a8-8c5a-e392e1cf3c46,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(232, 161, 5)"",""value"":55},""finish"":[""Warmth"",""Malty""],""finishLength"":{""label"":""No Finish"",""value"":0},""nose"":[""Dried Apricot""],""overall_impression"":""Short"",""palate"":[""Malt"",""Brown Sugar""]}",2026-04-11 00:57:03.523826 UTC,2026-04-11 01:32:49.554299 UTC,draft,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",2f461f88-1b5b-45a4-a7a8-7d7368f6a9c7,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5e415f49-cc42-41ca-a22d-e68bbf1ef49c"",
+    ""source_timestamp"": ""1775871169555""
+  }
+}"
+74c16aa4-c82f-42cf-8b06-218d42294754,0f00cc25-cd18-482b-a026-12153815eb56,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Amber"",""rgb"":""rgb(233, 168, 6)"",""value"":58},""finish"":[""Malty""],""finishLength"":{""label"":""No Finish"",""value"":0},""nose"":[],""overall_impression"":"""",""palate"":[""Brown Sugar""]}",2026-04-11 00:42:04.789653 UTC,2026-04-11 01:06:36.788398 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",78e8920d-ce7b-4e63-ab3a-b822a4a3798c,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""bb86f87b-07ed-4684-9096-592dc43707ea"",
+    ""source_timestamp"": ""1775869596818""
+  }
+}"
+f76a5b61-4e1f-4f49-a937-6e5176d7316a,00df286a-f333-4c5e-b672-068f97342412,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,5,"{""finish"":[""Malty""],""nose"":[""Malt""],""overall_impression"":"""",""palate"":[""Brown Sugar"",""Malt""]}",2026-04-11 00:57:08.169168 UTC,2026-04-11 00:57:44.658308 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",d64419f3-b199-4353-9e85-03688b756241,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a8358ca7-5230-40f5-8b31-66c63fd1fe09"",
+    ""source_timestamp"": ""1775869064685""
+  }
+}"
+3cdaa6cd-0a9e-4344-8a6d-eb832c314623,06c36d90-9a15-4009-ad46-836fc3896ab1,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Copper"",""rgb"":""rgb(206, 81, 46)"",""value"":31},""finish"":[""Dry""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Malt"",""Baking Spices""],""overall_impression"":""Little bland and lacks finish."",""palate"":[""Malt""]}",2026-04-11 00:57:40.993580 UTC,2026-04-11 01:06:59.054275 UTC,draft,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",9de3b4e3-4116-46aa-b456-3cf681a73dd0,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""782eaa1f-7239-4b0d-960f-53fa6591f0c2"",
+    ""source_timestamp"": ""1775869619055""
+  }
+}"
+256ba3b8-9367-43e1-bb04-e713668f3595,a02c9db3-2768-4661-a28a-83e41dbc09b5,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(173, 49, 34)"",""value"":23},""finish"":[""Baking Spices"",""Malty""],""nose"":[""Malt"",""Grain""],""overall_impression"":""Manhattan’s   Schotchy"",""palate"":[""Malt"",""Baking Spices""]}",2026-04-11 00:57:06.039098 UTC,2026-04-11 01:06:42.448044 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",7e47fa1d-8c5d-471c-9d7d-410cf57951f9,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""d121a22a-cd4f-417c-9023-0296d8480107"",
+    ""source_timestamp"": ""1775869602472""
+  }
+}"
+cd525549-26f8-49dc-9593-e6cbef83ec0f,4caa7bc1-e7ee-449a-9cab-0f1c369784e6,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Russet"",""rgb"":""rgb(227, 125, 22)"",""value"":45},""finish"":[""Warmth"",""Malty""],""finishLength"":{""label"":""Medium"",""value"":2},""nose"":[""Baking Spices"",""Nutty""],""overall_impression"":"""",""palate"":[""Malt""]}",2026-04-11 00:57:15.382697 UTC,2026-04-11 01:06:42.233047 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",7e7e73b7-0fa7-4ceb-967a-6c0aad4fd091,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""674d1b52-fb1f-483f-9bc6-920a6756176e"",
+    ""source_timestamp"": ""1775869602256""
+  }
+}"
+5ed5a3c3-1117-4779-8fbe-01a85735d8a0,434d06b3-06d3-4ae8-b067-ca01d2c6de87,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(231, 153, 3)"",""value"":52},""finish"":[""Dry"",""Earthy""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Baking Spices"",""Malt""],""overall_impression"":"""",""palate"":[""Baking Spices"",""Brown Sugar"",""Sweetness"",""Malt"",""Apple"",""Butterscotch""]}",2026-04-11 00:57:05.173067 UTC,2026-04-11 01:06:52.874877 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",016cea9b-01a3-42ca-a096-c9cbede2448f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0476050b-cdb8-4262-afee-92f2202408fb"",
+    ""source_timestamp"": ""1775869612895""
+  }
+}"
+ffa072b7-15e6-4ed8-82a5-532873ce7997,5dd4d47f-7609-4b03-9b7d-c0cf36253469,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,0,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(232, 161, 5)"",""value"":55},""finish"":[""Dry""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Baking Spices"",""Malt""],""overall_impression"":"""",""palate"":[""Malt"",""Butterscotch""]}",2026-04-11 00:58:07.784357 UTC,2026-04-11 01:06:32.723839 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",44afef1b-fe8c-48ee-a10a-ea612e606d6f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""673fcad3-212c-49d5-84b1-3dfc0b7c8223"",
+    ""source_timestamp"": ""1775869592781""
+  }
+}"
+ff73d6e4-7b92-4f8b-b169-51e6ef83778c,ea734fa1-b9f2-4469-a947-5341bc2965e3,797e4584-c4dd-48d7-b325-43e62b7b12dc,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Gold"",""rgb"":""rgb(250, 216, 89)"",""value"":85},""finish"":[""Dry"",""Malty"",""Warmth"",""Baking Spices""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Baking Spices"",""Leather"",""Tobacco""],""overall_impression"":"""",""palate"":[""Baking Spices"",""Nutty"",""Cereal""]}",2026-04-10 18:46:38.635377 UTC,2026-04-10 18:50:57.411836 UTC,final,"{""abv"":43,""age_years"":4,""mashbill"":{""grains"":{""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":100}},""ref"":{""kind"":""custom""}},""name"":""Stranahan's Blue Peak"",""producer"":""Stranahan's Colorado Whiskey"",""type"":""Malt""}","{""key"":""20260101""}",f4cb1ba0-ab64-48c3-9755-91d7b5bfa421,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""98d7bb5e-317f-482d-aabd-1f303f108c56"",
+    ""source_timestamp"": ""1775847057447""
+  }
+}"
+c63aadb7-595e-4863-b004-56a9642fbe87,354d46e8-a3cc-4222-b068-38f9bc7ac210,0cb0141f-5e2f-4e48-8a18-7c3f2bbfaa21,Stranahan's Colorado Diamond Peak,,,,,2026-01-10 06:00:00.000000 UTC,,{},2026-01-11 01:03:08.602970 UTC,2026-01-11 01:03:08.602970 UTC,draft,"{""abv"":45,""age_years"":6,""name"":""Stranahan's Colorado Diamond Peak"",""producer"":""Stranahan's"",""type"":""Malt""}","{""key"":""20260101""}",1f07d9e8-d060-41ee-89f1-0421bad9b929,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""075f17ae-8967-45d3-850f-8ef18de39105"",
+    ""source_timestamp"": ""1773888123039""
+  }
+}"
+dc8e250f-eb2c-4aa9-8bfd-9eb1f8136bca,431f51b0-fb5d-472f-b462-22ac282640cf,8208bbc9-f3ec-4988-9dc3-a1fbb597c9f3,Stranahan's Colorado Single Malt Whiskey,,,,,2026-01-10 06:00:00.000000 UTC,,{},2026-01-11 00:33:33.263788 UTC,2026-01-11 00:33:33.263788 UTC,draft,"{""abv"":47,""age_years"":6,""name"":""Stranahan's Colorado Single Malt Whiskey"",""producer"":""Stranahan's"",""type"":""Malt""}","{""key"":""20260101""}",668468f6-23ad-4f07-a647-87591a7d5098,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""33e5a9d8-c07c-4b09-a93a-8aa1a464c4db"",
+    ""source_timestamp"": ""1773888123021""
+  }
+}"
+ba23e6b2-1013-42e9-9015-1285f1030927,431f51b0-fb5d-472f-b462-22ac282640cf,0d2d4cff-0080-4ea1-b969-7d47c04ab595,Stranahan's Sherry Cask,,,,,2026-01-10 06:00:00.000000 UTC,3,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(232, 158, 4)"",""value"":54},""finish"":[""Marshmallow"",""Warmth""],""finishLength"":{""label"":""No Finish"",""value"":0},""nose"":[""Grain""],""overall_impression"":"""",""palate"":[""Blackcurrant"",""Sweetness""]}",2026-01-11 00:33:37.458142 UTC,2026-01-11 00:34:29.513209 UTC,final,"{""abv"":45,""age_years"":7,""name"":""Stranahan's Sherry Cask"",""producer"":""Stranahan's"",""type"":""Malt""}","{""key"":""20260101""}",0d15ef29-4ab1-4b97-9946-ff9b684ba9cb,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""05ac8d84-8159-47f1-b0e6-255be07d90c9"",
+    ""source_timestamp"": ""1773888123021""
+  }
+}"
+f0baa3b5-7f63-4de2-bac7-a1912458cff7,9db908fb-593a-48aa-8153-1465879b59d6,0d2d4cff-0080-4ea1-b969-7d47c04ab595,Stranahan's Sherry Cask,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(230, 151, 3)"",""value"":51},""finish"":[""Caramel""],""nose"":[""Nutty""],""overall_impression"":"""",""palate"":[""Sweetness"",""Cherry""]}",2026-01-11 00:33:50.065211 UTC,2026-01-11 00:35:09.195091 UTC,final,"{""abv"":45,""age_years"":7,""name"":""Stranahan's Sherry Cask"",""producer"":""Stranahan's"",""type"":""Malt""}","{""key"":""20260101""}",c17895a5-988e-4044-9278-638fe20d3b5b,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""45da23bb-743e-4ea1-adc1-e22207b4f93b"",
+    ""source_timestamp"": ""1773888123022""
+  }
+}"
+db8179ce-079a-4e8e-ba6d-a72e41a7b26b,cff4ce69-6ae6-49c1-9629-137c8bcba77a,0d2d4cff-0080-4ea1-b969-7d47c04ab595,Stranahan's Sherry Cask,,,,,2026-01-10 06:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 01:55:59.478460 UTC,2026-01-11 01:56:03.654097 UTC,final,"{""abv"":45,""age_years"":7,""name"":""Stranahan's Sherry Cask"",""producer"":""Stranahan's"",""type"":""Malt""}","{""key"":""20260101""}",743cefc8-5feb-402a-8e11-44f43fd8c37e,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""87b94882-4049-4bc3-bffa-23539f9ffdf1"",
+    ""source_timestamp"": ""1773888123030""
+  }
+}"
+40474229-037f-44ed-9371-b9ce9960705f,ea734fa1-b9f2-4469-a947-5341bc2965e3,,Test Dram,Nok Works Distilling ,Rye,42,4,2025-12-03 06:00:00.000000 UTC,4,"{""configKey"":""20251123"",""finish"":[""Dry"",""Long"",""Smoky"",""Sweet"",""Warming""],""nose"":[""Baking Spice"",""Fresh Oak""],""overall_impression"":""So far so good"",""palate"":[""Honey"",""Vanilla"",""Caramel"",""Spice""]}",2025-12-04 02:08:08.680525 UTC,2025-12-04 02:08:08.680525 UTC,final,"{""abv"":42,""ageYears"":4,""name"":""Test Dram"",""producer"":""Nok Works Distilling "",""type"":""Rye""}","{""key"":""20251123""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0aebd67b-a9cf-4350-b8f0-cd8e314b00e9"",
+    ""source_timestamp"": ""1773888123011""
+  }
+}"
+383e843b-1d80-4c05-b775-8f1628dc5bee,13e7f272-ad29-4128-871d-4578d7aa416b,,,,,,,2026-04-19 05:00:00.000000 UTC,0,"{""finish"":[""Warmth"",""Dry"",""Caramel""],""nose"":[""Caramel"",""Vanilla""],""overall_impression"":""Very smooth and tasty."",""palate"":[""Smooth"",""Butterscotch""]}",2026-04-20 02:36:28.581832 UTC,2026-04-20 02:36:28.581832 UTC,final,"{""abv"":45,""age_years"":null,""name"":""Travelers"",""producer"":""Buffalo Trace"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5c82801d-c4cf-4049-8d1e-1b96b88e1106"",
+    ""source_timestamp"": ""1776652588607""
+  }
+}"
+2d9abdb3-3885-4b66-8e47-e9d0725f1847,ed3e6ee1-a19a-4b93-930e-696eb0e6bbd4,559742d6-c212-49f4-b404-6e2bde26981f,Triple Cask Straight Bourbon,,,,,2026-01-10 06:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-11 00:43:25.072581 UTC,2026-01-11 00:43:28.901261 UTC,final,"{""abv"":47,""age_years"":null,""name"":""Triple Cask Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",01d29f05-5a02-4ae0-946c-628987705949,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""8c95ccf0-2d29-482f-b338-b17076870a06"",
+    ""source_timestamp"": ""1773888123024""
+  }
+}"
+c1c990b6-dfa8-4e44-9ada-40b84fafc91a,d9a75ae8-44e7-4078-84ca-ed699959160f,559742d6-c212-49f4-b404-6e2bde26981f,Triple Cask Straight Bourbon,,,,,2026-01-04 05:00:00.000000 UTC,,{},2026-01-04 16:20:28.766301 UTC,2026-01-04 16:20:28.766301 UTC,draft,"{""abv"":47,""age_years"":null,""id"":""559742d6-c212-49f4-b404-6e2bde26981f"",""name"":""Triple Cask Straight Bourbon"",""producer"":""Milam & Greene"",""region"":""Texas / Kentucky"",""type"":""Bourbon""}","{""key"":""20260101""}",700f20ec-4744-4539-90e9-31b7c252368d,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""224f67b4-38c8-49e3-b709-37e31220232f"",
+    ""source_timestamp"": ""1773888123019""
+  }
+}"
+8da6fb3c-a93b-4806-9f12-0a3c9ee9cd38,57e3b985-fc95-4947-95e1-fbcd9d11fa35,,,,,,,2026-03-30 04:00:00.000000 UTC,0,"{""color"":{""label"":""Amber"",""rgb"":""rgb(232, 163, 5)"",""value"":56},""finish"":[""Oak""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-03-31 02:16:37.598486 UTC,2026-03-31 03:09:07.319229 UTC,final,"{""abv"":null,""age_years"":8,""name"":""Willet Pot Still"",""producer"":""Willet Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b4420860-35e3-46bb-a6c8-096a4769e65b"",
+    ""source_timestamp"": ""1774926547329""
+  }
+}"
+f0198b8d-7c63-49df-b180-305456baacda,de726ac2-cf33-4e28-9470-597413a0c547,,,,,,,2026-01-09 06:00:00.000000 UTC,4,"{""color"":{""label"":""Deep Gold"",""rgb"":""rgb(241, 183, 33)"",""value"":66},""finish"":[],""nose"":[""Caramel""],""overall_impression"":"""",""palate"":[""Baking Spices""]}",2026-01-10 04:37:23.593564 UTC,2026-01-10 04:37:23.593564 UTC,final,"{""abv"":45.2,""age_years"":null,""name"":""Woodford Reserve bourbon "",""producer"":""Woodford Reserve"",""type"":""Bourbon""}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""8aa9115c-1ac5-41fa-9998-d217ef79a26f"",
+    ""source_timestamp"": ""1773888123026""
+  }
+}"
+c53fbb0e-e811-43f2-8b38-64050d8905a8,e19f50d6-95e2-41da-af70-71ed0c607c65,,asd,asd,,,,2025-11-24 05:00:00.000000 UTC,4,"{""configKey"":""20251123"",""finish"":[""Warming""],""nose"":[],""overall_impression"":"""",""palate"":[]}",2025-11-25 04:55:48.393007 UTC,2025-11-25 04:55:48.393007 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""asd"",""producer"":""asd"",""type"":null}","{""key"":""20251123""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""1cd2facc-8666-4890-991f-2bcc08e523d1"",
+    ""source_timestamp"": ""1773888123010""
+  }
+}"
+acf97dac-30b2-4b52-a393-95d5ef5374cc,5fcb3cc9-d23e-4b29-a59b-97694ddaf294,,,,,,,2025-12-31 05:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2025-12-31 21:02:30.099077 UTC,2026-01-01 00:38:27.879218 UTC,final,"{""abv"":null,""age_years"":null,""name"":""asd"",""producer"":""asd"",""type"":null}","{""key"":""20260101""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0850c406-8b75-45b5-ae56-29dd6c39a6d5"",
+    ""source_timestamp"": ""1773888123027""
+  }
+}"
+3b5277f4-0870-45bf-97c3-0517a372e91b,6687e7bf-2a3e-4470-a98a-7a84a380d978,,asd,asd,,,,2025-11-24 05:00:00.000000 UTC,0,"{""configKey"":""20251123"",""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2025-11-25 03:35:43.465389 UTC,2025-11-25 03:35:43.465389 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""asd"",""producer"":""asd"",""type"":null}","{""key"":""20251123""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""704c39a4-b7bb-4b7c-84f4-6b2f9b4a6c3f"",
+    ""source_timestamp"": ""1773888123010""
+  }
+}"
+3b8ea3f6-5318-4e31-b5fe-5c5d23c770fe,d9a75ae8-44e7-4078-84ca-ed699959160f,,asdasd,asdasd,,,,2025-11-25 05:00:00.000000 UTC,0,"{""configKey"":""20251123"",""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2025-11-25 05:30:13.589421 UTC,2025-11-25 05:30:13.589421 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""asdasd"",""producer"":""asdasd"",""type"":null}","{""key"":""20251123""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f2dbf18e-5b55-4486-a950-6896cec38d91"",
+    ""source_timestamp"": ""1773888123010""
+  }
+}"
+0cc4d18f-0eec-4d90-a3b3-ca5fd7950f03,6687e7bf-2a3e-4470-a98a-7a84a380d978,,asdasd,asdasd,,,,2025-11-24 05:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2025-11-25 03:33:22.133419 UTC,2025-11-25 03:33:22.133419 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""asdasd"",""producer"":""asdasd"",""type"":null}","{""key"":""""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""1e8c4565-f723-4f61-b080-7f2258612a1a"",
+    ""source_timestamp"": ""1773888123009""
+  }
+}"
+a6927db7-cf9b-434e-9f3a-d2c8e3d1d581,d9a75ae8-44e7-4078-84ca-ed699959160f,,asdfasdf,fff,,,,2025-12-10 05:00:00.000000 UTC,5,"{""configKey"":""20251203"",""finish"":[""Oaky""],""nose"":[""Oak""],""palate"":[""Honey"",""Spicy""]}",2025-12-11 02:36:02.672491 UTC,2025-12-11 02:36:02.672491 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""asdfasdf"",""producer"":""fff"",""type"":null}","{""key"":""20251203""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""6b0be671-5200-4e67-9903-f7091042bedb"",
+    ""source_timestamp"": ""1773888123017""
+  }
+}"
+c355cfd7-51dd-426f-82e9-9370668a533e,d9a75ae8-44e7-4078-84ca-ed699959160f,,asdfasdf,asdfasdf,,,,2025-12-11 05:00:00.000000 UTC,0,"{""configKey"":""20251203"",""finish"":[],""nose"":[""Oak"",""Fruity""],""overall_impression"":""asdfasdf"",""palate"":[]}",2025-12-11 02:03:55.907964 UTC,2025-12-11 02:04:04.353190 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""asdfasdf"",""producer"":""asdfasdf"",""type"":null}","{""key"":""20251203""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""46dfb1f7-06a5-4825-95bf-8194937dd034"",
+    ""source_timestamp"": ""1773888123021""
+  }
+}"
+331c1dac-1ac5-4864-ac98-8477ce72332d,d9a75ae8-44e7-4078-84ca-ed699959160f,,asdfasdff,dsdfsdf,Wheat,,,2025-12-11 05:00:00.000000 UTC,4,"{""configKey"":""20251203"",""finish"":[],""nose"":[""Breadiness""],""overall_impression"":""asDASDasdasD"",""palate"":[""Creamy""]}",2025-12-11 02:14:21.223551 UTC,2025-12-11 02:14:35.804078 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""asdfasdff"",""producer"":""dsdfsdf"",""type"":""Wheat""}","{""key"":""20251203""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5383a0a7-40ae-4942-a999-e1b28eef6af3"",
+    ""source_timestamp"": ""1773888123027""
+  }
+}"
+81feec34-895f-4566-8db9-38a1d77bda17,d9a75ae8-44e7-4078-84ca-ed699959160f,,test,test,,,,2025-12-08 05:00:00.000000 UTC,0,"{""configKey"":""20251203"",""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2025-12-08 01:38:36.506951 UTC,2025-12-08 01:44:41.345557 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""test"",""producer"":""test"",""type"":null}","{""key"":""20251203""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fa1214b3-7a3a-40fa-a0cd-c94b57be50c7"",
+    ""source_timestamp"": ""1773888123043""
+  }
+}"
+61607819-d3e6-4dd5-ba7e-70c6eded62c8,d9a75ae8-44e7-4078-84ca-ed699959160f,,zxcZXCZ,sDasd,,,,2025-12-11 05:00:00.000000 UTC,0,"{""configKey"":""20251203"",""finish"":[],""nose"":[""Vanilla"",""Fruity""],""palate"":[]}",2025-12-11 02:37:05.377607 UTC,2025-12-11 02:37:05.377607 UTC,final,"{""abv"":null,""ageYears"":null,""name"":""zxcZXCZ"",""producer"":""sDasd"",""type"":null}","{""key"":""20251203""}",,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b350e5df-854d-4bbc-9519-029f06417bc4"",
+    ""source_timestamp"": ""1773888123020""
+  }
+}"
+e2e490ed-cffc-4e6b-bae5-98c9714dcb98,b1f70f90-8113-465f-b8ce-4bca8279ffee,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(168, 45, 33)"",""value"":22},""finish"":[""Warmth"",""Spicy""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Charred Oak""],""overall_impression"":"""",""palate"":[""Charred Oak"",""Spice""]}",2026-04-11 01:06:57.613641 UTC,2026-04-11 01:24:07.488303 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",98e986f6-2339-417c-a2d2-29816370bda0,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""99834289-c109-414a-b79b-3aa27ce9eb92"",
+    ""source_timestamp"": ""1775870647489""
+  }
+}"
+d28adfb6-088b-451b-98a6-d15c53b43a19,67143e67-b836-459e-b573-b9327d1858a1,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,,{},2026-04-11 01:21:56.598142 UTC,2026-04-11 01:21:56.598142 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",3aafdbba-60cb-4550-9b40-97a69af1eba5,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""e4d922ba-4dad-40e4-a70e-10c62b8190f4"",
+    ""source_timestamp"": ""1775870516633""
+  }
+}"
+d05e8c24-3333-4b8d-97d3-e8bc8401b496,b5de7059-47c6-49ca-9944-f54d346309be,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""finish"":[""Warmth"",""Spicy"",""Oak"",""Burnt Toast""],""nose"":[""Caramel"",""Brown Sugar"",""Vanilla""],""overall_impression"":"""",""palate"":[""Wood"",""Banana"",""Butterscotch"",""Charred Oak""]}",2026-04-11 01:08:42.604371 UTC,2026-04-11 01:33:48.491354 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",68e0b566-f3cb-4969-97e5-9f9bc28b0efc,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""57f28e7c-8406-46a6-b667-05b009741a8b"",
+    ""source_timestamp"": ""1775871228492""
+  }
+}"
+a0ecc180-522c-40c4-b114-2be19093243a,00df286a-f333-4c5e-b672-068f97342412,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,5,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(177, 53, 36)"",""value"":24},""finish"":[""Citrus""],""nose"":[""Orange Peel""],""overall_impression"":""smells Fruity in a good way"",""palate"":[""Apple"",""Stone Fruit"",""Peaches""]}",2026-04-11 01:06:46.714029 UTC,2026-04-11 01:09:34.344875 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",6100c167-1edd-492f-8878-a02fc2ca54a2,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0091ce90-a856-47e7-9a26-ef58bbc117ba"",
+    ""source_timestamp"": ""1775869774374""
+  }
+}"
+a8a143ed-02e3-4edc-a94d-9baa710884f8,434d06b3-06d3-4ae8-b067-ca01d2c6de87,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Copper"",""rgb"":""rgb(191, 66, 42)"",""value"":27},""finish"":[""Warmth"",""Burnt Toast""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Caramel"",""Cinnamon"",""Charred Oak"",""Baking Spices""],""overall_impression"":"""",""palate"":[""Charred Oak"",""Peaches"",""Spice"",""Wood"",""Butterscotch""]}",2026-04-11 01:07:00.438433 UTC,2026-04-11 01:21:20.659012 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",b5702e86-d9b3-458d-9e0e-a3de919aced1,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fb670e2f-42db-48e4-8111-ec4c10f02a6f"",
+    ""source_timestamp"": ""1775870480659""
+  }
+}"
+db500caf-8587-4752-9b6e-1bf20f3de62e,bc04a651-fe8d-406f-a142-17be67ab0c3e,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Mahogany"",""rgb"":""rgb(122, 42, 29)"",""value"":12},""finish"":[""Spicy"",""Oak""],""nose"":[""Wood""],""overall_impression"":"""",""palate"":[""Wood"",""Spice""]}",2026-04-11 01:07:46.562448 UTC,2026-04-11 02:42:05.892106 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",556c0267-831c-4743-be9a-8df9033238a3,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ba945ed7-c5cb-48e6-9a75-76b7c7992bb2"",
+    ""source_timestamp"": ""1775875325911""
+  }
+}"
+85d3871b-438c-4806-a058-f828c6aca4f1,0f00cc25-cd18-482b-a026-12153815eb56,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Copper"",""rgb"":""rgb(204, 79, 47)"",""value"":30},""finish"":[""Oak"",""Spicy"",""Wood""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Orange Peel""],""overall_impression"":"""",""palate"":[""Spice""]}",2026-04-11 01:06:44.499960 UTC,2026-04-11 03:14:35.950741 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",b399406b-6f24-4f7b-8cfb-8552cdf4af28,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f9183b50-e009-4ed3-ad07-92517d5ad5d3"",
+    ""source_timestamp"": ""1775877275973""
+  }
+}"
+27419429-5b64-4e1d-8461-fabddb91a090,5dd4d47f-7609-4b03-9b7d-c0cf36253469,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(182, 58, 38)"",""value"":25},""finish"":[""Wood"",""Warmth""],""nose"":[""Cedar"",""Wood""],""overall_impression"":"""",""palate"":[""Charred Oak"",""Wood""]}",2026-04-11 01:06:42.594419 UTC,2026-04-11 01:55:23.201483 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",1e9bdbba-7b14-4ee2-9cd2-ad7d65a716b9,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ad88b0a2-554c-4c26-ab85-d8caa06f63e2"",
+    ""source_timestamp"": ""1775872523202""
+  }
+}"
+510f76a7-90de-4484-8e2d-733df950599e,8c8a98d7-ab75-472e-a252-d957a45dce61,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(182, 58, 38)"",""value"":25},""finish"":[""Warmth""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[],""overall_impression"":"""",""palate"":[""Baking Spices"",""Coffee""]}",2026-04-11 01:08:47.828934 UTC,2026-04-11 01:24:16.373636 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",8e541d2d-d570-4a3e-be6a-b14559fe601f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""d93308f8-0a73-4350-b28c-9b3a8b08855c"",
+    ""source_timestamp"": ""1775870656374""
+  }
+}"
+7dcf43e8-9911-4e8e-bdc0-9c7047f7ea26,ea734fa1-b9f2-4469-a947-5341bc2965e3,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-04-10 18:49:52.131499 UTC,2026-04-10 18:50:05.686126 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",5dee518e-b067-40c5-a06b-38d32b562601,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""8fac96aa-1862-49d4-98c8-d3add7529721"",
+    ""source_timestamp"": ""1775847005686""
+  }
+}"
+d07300a2-a3a6-46fd-8708-e41156fa2754,a02c9db3-2768-4661-a28a-83e41dbc09b5,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Mahogany"",""rgb"":""rgb(122, 42, 29)"",""value"":12},""finish"":[""Warmth"",""Wood"",""Banana""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Orange Peel""],""overall_impression"":""Thumbs up 👍🏻 "",""palate"":[""Clove"",""Spice"",""Wood""]}",2026-04-11 01:07:00.217317 UTC,2026-04-11 01:20:48.978883 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",aeb74e4f-db9f-4412-9284-350fd0de1de6,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""10fafa78-026d-42a1-b7e6-f3edce537082"",
+    ""source_timestamp"": ""1775870448979""
+  }
+}"
+54faa70e-7ef9-471a-9e46-c71dd22d1898,32ae4f27-b53b-44a8-8c5a-e392e1cf3c46,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Copper"",""rgb"":""rgb(191, 66, 42)"",""value"":27},""finish"":[""Spicy"",""Warmth"",""Wood"",""Oak""],""nose"":[""Orange Peel"",""Citrus"",""Wood""],""overall_impression"":"""",""palate"":[""Spice"",""Wood""]}",2026-04-11 00:56:43.719517 UTC,2026-04-11 01:18:06.427132 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",f3d168fb-48cc-4dd1-b6bd-63e1854280a1,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""95dd6e1e-bee5-4021-b11e-d2582ee9577f"",
+    ""source_timestamp"": ""1775870286428""
+  }
+}"
+70f18d9e-2e5f-4e30-8645-050b7e2953ff,4caa7bc1-e7ee-449a-9cab-0f1c369784e6,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Copper"",""rgb"":""rgb(210, 86, 45)"",""value"":33},""finish"":[""Wood""],""nose"":[""Caramel"",""Brown Sugar"",""Cinnamon""],""overall_impression"":"""",""palate"":[""Wood"",""Spice"",""Clove""]}",2026-04-11 01:06:47.962531 UTC,2026-04-11 01:24:07.058216 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",16c58a9d-bf9b-4be4-a8e7-b5f2ccdd568a,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""be8c0946-c7b3-4a65-8b84-339b49a00bd3"",
+    ""source_timestamp"": ""1775870647062""
+  }
+}"
+9d20d5e7-cb17-4bba-a666-b11fb0be3f90,67e671bc-d557-4add-a278-1f22ce44d864,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Copper"",""rgb"":""rgb(191, 66, 42)"",""value"":27},""finish"":[""Warmth""],""nose"":[""Vanilla"",""Citrus"",""Cedar""],""overall_impression"":"""",""palate"":[]}",2026-04-11 01:06:56.087697 UTC,2026-04-11 01:20:29.083145 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",e479ac66-c901-45be-a778-e31936af98c3,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""336ed524-c0a7-4dac-a5d7-ce3b74c92240"",
+    ""source_timestamp"": ""1775870429086""
+  }
+}"
+f9dcdc01-61cc-4cb9-a29a-5014329b4daa,832b3f16-ffc5-4fd4-89b6-12e9826277aa,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(141, 39, 29)"",""value"":16},""finish"":[],""finishLength"":{""label"":""Very Long"",""value"":4},""nose"":[""Brown Sugar"",""Caramel"",""Charred Oak""],""overall_impression"":"""",""palate"":[]}",2026-04-10 18:50:02.525500 UTC,2026-04-11 01:21:51.609675 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",892b69d0-6d5d-4612-b12e-d9b8334be1bd,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4cdebd26-1739-4935-af21-1d50dc838eaf"",
+    ""source_timestamp"": ""1775870511610""
+  }
+}"
+ae9792ce-8ae5-44eb-aa22-0191f6f58aca,06c36d90-9a15-4009-ad46-836fc3896ab1,3c241383-2f6a-4096-82aa-e3bfbab7e738,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(154, 37, 29)"",""value"":19},""finish"":[""Wood"",""Spicy"",""Oak""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Cedar"",""Wood"",""Mesquite"",""Orange Peel""],""overall_impression"":""Long after taste, but rough and lacks sophistication. "",""palate"":[""Wood"",""Charred Oak""]}",2026-04-11 01:07:02.449291 UTC,2026-04-11 01:33:27.263850 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":11},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Garrison Brothers 94 Proof Single Barrel"",""producer"":""Garrison Brothers"",""type"":""Bourbon""}","{""key"":""20260101""}",832a75f2-7fd7-4504-83bf-b52afc91cb3f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""37348dc4-7aa4-47d7-8d35-f0b84c3f5632"",
+    ""source_timestamp"": ""1775871207264""
+  }
+}"
+f2d1d455-4766-429e-a606-a8b6dce848e0,8c8a98d7-ab75-472e-a252-d957a45dce61,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Russet"",""rgb"":""rgb(216, 92, 43)"",""value"":36},""finish"":[""Toasted Oak""],""nose"":[""Citrus""],""overall_impression"":"""",""palate"":[""Baking Spices""]}",2026-04-11 01:24:18.163705 UTC,2026-04-11 01:33:12.417184 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",3350766f-a636-4d67-9c0e-1535353bbd35,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5e7085ab-64d0-4ed6-a030-29a083d418cb"",
+    ""source_timestamp"": ""1775871192418""
+  }
+}"
+c8961eed-2bf6-4ee0-9a50-cf4cb6af661b,434d06b3-06d3-4ae8-b067-ca01d2c6de87,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(228, 129, 18)"",""value"":46},""finish"":[""Spicy"",""Warmth""],""finishLength"":{""label"":""Very Long"",""value"":4},""nose"":[""Nutmeg"",""Citrus"",""Smoke""],""overall_impression"":""Stay away from mesquite "",""palate"":[""Mesquite Smoke"",""Vanilla"",""Smoke""]}",2026-04-11 01:21:22.202726 UTC,2026-04-11 01:27:25.930467 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",a273ef82-079b-456c-8db0-7488926b4cee,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""01fff184-9973-4442-95c6-7c2a59f5a0e2"",
+    ""source_timestamp"": ""1775870845934""
+  }
+}"
+5b2ec987-42ab-486e-9155-d69daf858e65,67143e67-b836-459e-b573-b9327d1858a1,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,,{},2026-04-11 01:33:21.271135 UTC,2026-04-11 01:33:21.271135 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",d383dfc3-d306-4b2a-9704-66d7047a3706,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b54ef38f-95ed-4e4d-8536-f0606feff826"",
+    ""source_timestamp"": ""1775871201304""
+  }
+}"
+9a7ca318-9762-4348-81be-eafd9328f792,a02c9db3-2768-4661-a28a-83e41dbc09b5,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Russet"",""rgb"":""rgb(222, 99, 42)"",""value"":39},""finish"":[""Toasted Oak"",""Warmth""],""nose"":[],""overall_impression"":""Good mckaughnahey "",""palate"":[""Citrus"",""Clove"",""Orange""]}",2026-04-11 01:22:59.989702 UTC,2026-04-11 02:17:39.447964 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",be1f1b8f-ea8e-4211-859c-ed8498d333d8,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""56043231-f83a-45d1-91dc-be54f5e3a364"",
+    ""source_timestamp"": ""1775873859452""
+  }
+}"
+e215ee3e-9133-4753-a9e4-db0209364574,32ae4f27-b53b-44a8-8c5a-e392e1cf3c46,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(229, 143, 6)"",""value"":49},""finish"":[""Burnt Toast"",""Toasted Oak""],""nose"":[],""overall_impression"":"""",""palate"":[""Mesquite Smoke""]}",2026-04-11 01:21:56.088920 UTC,2026-04-11 01:32:43.597926 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",272ad0f2-3c44-4469-9147-966b83f7505f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""39d4eda4-65f8-473a-9d5d-105805b92f92"",
+    ""source_timestamp"": ""1775871163599""
+  }
+}"
+6aa75231-0ed0-4797-a90f-5db263a0508e,00df286a-f333-4c5e-b672-068f97342412,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,5,"{""color"":{""label"":""Copper"",""rgb"":""rgb(210, 86, 45)"",""value"":33},""finish"":[""Burnt Toast""],""nose"":[""Maple Syrup""],""overall_impression"":"""",""palate"":[""Butterscotch""]}",2026-04-11 01:25:02.786242 UTC,2026-04-11 01:34:05.791542 UTC,final,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",26f8ac6c-c06b-4edc-8484-f019037f3abb,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fa0f43d2-a71e-4d9f-b1a5-b418e7093201"",
+    ""source_timestamp"": ""1775871245825""
+  }
+}"
+8d45964e-77e1-45a4-97bc-cc7084ae2cc3,b1f70f90-8113-465f-b8ce-4bca8279ffee,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Copper"",""rgb"":""rgb(208, 83, 46)"",""value"":32},""finish"":[],""finishLength"":{""label"":""Very Long"",""value"":4},""nose"":[""Citrus""],""overall_impression"":"""",""palate"":[""Mesquite Smoke"",""Citrus""]}",2026-04-11 01:24:08.605086 UTC,2026-04-11 01:27:54.314775 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",089d1bd2-7c00-406a-ab39-736da1aa1080,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""180347fc-fec8-4997-b9bc-33d637222acb"",
+    ""source_timestamp"": ""1775870874315""
+  }
+}"
+f9091d23-367d-46a9-9d69-5d45efc08476,5dd4d47f-7609-4b03-9b7d-c0cf36253469,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(229, 143, 6)"",""value"":49},""finish"":[""Oak"",""Warmth""],""nose"":[""Citrus""],""overall_impression"":"""",""palate"":[""Baking Spices"",""Mesquite Smoke"",""Minerality""]}",2026-04-11 01:21:48.282988 UTC,2026-04-11 01:55:16.466431 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",01d3978d-ef83-4a69-880a-ca74f108c08f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""1ccba130-5e9a-4aee-b5e0-585be16caf40"",
+    ""source_timestamp"": ""1775872516467""
+  }
+}"
+56dd9d3c-1093-453d-a0f6-b07066502cbc,06c36d90-9a15-4009-ad46-836fc3896ab1,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Russet"",""rgb"":""rgb(227, 125, 22)"",""value"":45},""finish"":[""Oak"",""Spicy""],""nose"":[""Maple Syrup""],""overall_impression"":"""",""palate"":[""Mesquite Smoke"",""Baking Spices""]}",2026-04-11 01:21:55.450168 UTC,2026-04-11 01:33:18.936378 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",659549a2-b7cf-406b-b5e4-af58216babee,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""7c717fd2-0d2b-40ae-b1a2-b6bb29b05cb8"",
+    ""source_timestamp"": ""1775871198937""
+  }
+}"
+31111086-26eb-4b01-92e8-dfe88bcb34c2,0f00cc25-cd18-482b-a026-12153815eb56,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Amber"",""rgb"":""rgb(234, 173, 7)"",""value"":60},""finish"":[],""finishLength"":{""label"":""No Finish"",""value"":0},""nose"":[""Smoke""],""overall_impression"":""To Smokey "",""palate"":[""Mesquite Smoke""]}",2026-04-11 01:22:17.331440 UTC,2026-04-11 03:14:44.476233 UTC,final,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",cdb15ff2-82a1-4d0e-8442-1ebafcacd89f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""a52c3538-05ef-4062-b02d-600c9f8c367f"",
+    ""source_timestamp"": ""1775877284493""
+  }
+}"
+364d0481-23f9-40e0-9652-9e9618d38a6f,832b3f16-ffc5-4fd4-89b6-12e9826277aa,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,,{},2026-04-11 01:32:37.065585 UTC,2026-04-11 01:32:37.065585 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",d68487e6-9adc-476a-b835-8879aa8a83f0,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""7113f537-b192-4b4b-96b5-138de148485f"",
+    ""source_timestamp"": ""1775871157104""
+  }
+}"
+9085f4cd-27a9-40d7-8913-dad96b4c25ed,67e671bc-d557-4add-a278-1f22ce44d864,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Deep Amber"",""rgb"":""rgb(229, 139, 10)"",""value"":48},""finish"":[],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Apple""],""overall_impression"":"""",""palate"":[""Mesquite Smoke"",""Brown Butter""]}",2026-04-11 01:22:34.613297 UTC,2026-04-11 02:31:13.088023 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",8fd3d70a-2975-4860-8dfd-3f76ffb6dc6b,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""fcbb21d1-ebf2-4bc4-9850-f606290b6e90"",
+    ""source_timestamp"": ""1775874673089""
+  }
+}"
+cb1619f2-0bed-4236-9d6f-71aa5dc7904c,4caa7bc1-e7ee-449a-9cab-0f1c369784e6,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Amber"",""rgb"":""rgb(238, 179, 24)"",""value"":64},""finish"":[""Oak""],""nose"":[""Pear"",""Citrus"",""Stone Fruit""],""overall_impression"":""Olive with the whiskey helped tame it a little "",""palate"":[""Clove"",""Oaky"",""Mesquite Smoke""]}",2026-04-11 01:24:15.215625 UTC,2026-04-11 01:32:48.163127 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",8388723e-6f2f-4b15-b372-feb659243252,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""9fa279c8-ec82-4db7-bedc-5dee49b5718d"",
+    ""source_timestamp"": ""1775871168164""
+  }
+}"
+43594284-d1c9-4fb3-86d8-18c969d91f7b,b5de7059-47c6-49ca-9944-f54d346309be,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,0,"{""finish"":[""Caramel"",""Spicy"",""Warmth"",""Toasted Oak""],""nose"":[""Caramel"",""Brown Sugar"",""Vanilla"",""Nutmeg"",""Stone Fruit""],""overall_impression"":"""",""palate"":[""Brown Butter"",""Butterscotch"",""Citrus"",""Honey"",""Vanilla""]}",2026-04-11 01:33:49.491141 UTC,2026-04-11 01:34:38.098027 UTC,draft,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",e861b142-dccc-4ce1-b70d-ef9254804b93,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""7fe3b9c5-ae7b-4bb4-83c1-dd1140c9dee6"",
+    ""source_timestamp"": ""1775871278099""
+  }
+}"
+956a2f6a-d184-47b2-8a4c-5dcc93c28956,bc04a651-fe8d-406f-a142-17be67ab0c3e,e2de4454-fbc1-4459-b291-5b1dfe9d79db,,,,,,2026-04-10 05:00:00.000000 UTC,2,"{""color"":{""label"":""Copper"",""rgb"":""rgb(208, 83, 46)"",""value"":32},""finish"":[""Spicy"",""Warmth"",""Oak""],""nose"":[""Citrus""],""overall_impression"":"""",""palate"":[""Oaky"",""Minerality""]}",2026-04-11 01:23:26.954942 UTC,2026-04-11 02:42:13.559938 UTC,final,"{""abv"":43,""age_years"":8,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":13}},""ref"":{""kind"":""custom""}},""name"":""Longbranch"",""producer"":""Wild Turkey Distillery"",""type"":""Bourbon""}","{""key"":""20260101""}",9dede2a5-269e-44c7-aa73-c9a9dc428b44,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""905c6e84-fef5-402d-a90c-91464ed499c5"",
+    ""source_timestamp"": ""1775875333583""
+  }
+}"
+6d50ec22-db1f-4e55-829f-988b24c6c725,650ae380-8fe2-44d9-8a97-21a7dea2568d,6b276139-bde2-4d81-8b17-4a33ad43dbc0,,,,,,2026-04-18 05:00:00.000000 UTC,5,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-04-18 22:24:02.636912 UTC,2026-04-18 22:24:06.695327 UTC,final,"{""abv"":40,""age_years"":4,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":3},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":7},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":15}},""ref"":{""kind"":""custom""}},""name"":""Penelope Four Grain Straight Bourbon"",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",919f6628-4db1-4252-baea-de080533e0ec,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""6d17598e-7c43-4354-8d91-cfc96cd946e9"",
+    ""source_timestamp"": ""1776551046734""
+  }
+}"
+53e47bc3-0765-424e-95d4-6a7085ebe4dc,650ae380-8fe2-44d9-8a97-21a7dea2568d,98da776f-e4b0-4d81-81e1-ee3133c67948,,,,,,2026-04-18 05:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-04-18 22:24:35.054319 UTC,2026-04-18 22:24:54.829341 UTC,final,"{""abv"":50,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":4},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":21}},""ref"":{""kind"":""custom""}},""name"":""Penelope Toasted "",""producer"":""Penelope"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",dd7e406b-9b20-4d6e-a6b5-f23c5a206a23,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4ff6984d-f44a-4dda-9877-2660f2741c2b"",
+    ""source_timestamp"": ""1776551094859""
+  }
+}"
+dc3d1baa-3180-45fe-9fec-8a8b401ce8fd,650ae380-8fe2-44d9-8a97-21a7dea2568d,22183f6f-938b-41dc-866a-2ccbcda1009f,,,,,,2026-04-18 05:00:00.000000 UTC,0,"{""color"":{""label"":""Gold"",""rgb"":""rgb(249, 206, 75)"",""value"":80},""finish"":[],""nose"":[""Caramel""],""overall_impression"":"""",""palate"":[]}",2026-04-18 22:24:17.833983 UTC,2026-04-18 22:24:26.854302 UTC,draft,"{""abv"":47.5,""age_years"":6,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":74},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":3},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":7},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":16}},""ref"":{""kind"":""custom""}},""name"":""Penelope Wheated Bourbon"",""producer"":""Penelope"",""type"":""Bourbon""}","{""key"":""20260101""}",d7554927-1faf-4240-8bd1-c5e2e272c014,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""23429f4d-d6cd-449a-9af2-0c94825b93f7"",
+    ""source_timestamp"": ""1776551066856""
+  }
+}"
+13c56b3f-b2d3-4a55-8723-00ce3ae9331b,a02c9db3-2768-4661-a28a-83e41dbc09b5,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,5,"{""color"":{""label"":""Mahogany"",""rgb"":""rgb(94, 37, 21)"",""value"":6},""finish"":[""Ground Pepper"",""Warm""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Dried Cherry"",""Chocolate"",""Dark Fruit""],""overall_impression"":""Favorite    Good for manhattan "",""palate"":[""Peppery"",""Berry"",""Spicy"",""Rich"",""Velvety""]}",2026-04-11 01:33:29.056241 UTC,2026-04-11 01:40:48.292511 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",67563369-9456-4909-aa41-e9e8af94a5fc,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""030ea9a0-e6a0-4314-a8fa-0f1d6bb1a927"",
+    ""source_timestamp"": ""1775871648296""
+  }
+}"
+07341def-3103-4cf3-a52d-7edc22aca708,00df286a-f333-4c5e-b672-068f97342412,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,0,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(182, 58, 38)"",""value"":25},""finish"":[""Warm""],""nose"":[""Earthy""],""overall_impression"":"""",""palate"":[""Velvety""]}",2026-04-11 01:34:11.160521 UTC,2026-04-11 01:56:48.506172 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",cb8daa42-e536-4950-a596-7125a83693b6,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b5499f65-b495-4752-b515-5bf30432daee"",
+    ""source_timestamp"": ""1775872608530""
+  }
+}"
+f472da21-8e11-4870-84d1-fac5112d5d2f,67143e67-b836-459e-b573-b9327d1858a1,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""finish"":[""Warm"",""Ground Pepper""],""nose"":[""Earthy"",""Black Currant""],""overall_impression"":"""",""palate"":[""Cinnamon"",""Rye""]}",2026-04-11 01:34:27.675045 UTC,2026-04-11 01:51:53.987476 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",970d32ca-8ee6-4331-acb1-93b347f2157c,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""855db2dd-d6c1-41da-9866-4ccc97b8adbf"",
+    ""source_timestamp"": ""1775872314012""
+  }
+}"
+6b42be6b-77e2-419c-83cc-823675313b45,06c36d90-9a15-4009-ad46-836fc3896ab1,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(177, 53, 36)"",""value"":24},""finish"":[""Dry"",""Tannins""],""nose"":[""Dried Cherry"",""Dark Fruit""],""overall_impression"":"""",""palate"":[""Rye"",""Baking Spices""]}",2026-04-11 01:33:30.203927 UTC,2026-04-11 01:56:48.242045 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",44bd49de-8f0c-451b-a396-8eccfaa46dc1,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""31bc9dc8-665f-4842-8304-398d64358e02"",
+    ""source_timestamp"": ""1775872608246""
+  }
+}"
+9fab0d5f-325a-4baa-9420-537b9107f397,5dd4d47f-7609-4b03-9b7d-c0cf36253469,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Copper"",""rgb"":""rgb(186, 62, 40)"",""value"":26},""finish"":[""Cardamom""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Dried Cherry""],""overall_impression"":"""",""palate"":[""Rye""]}",2026-04-11 01:33:18.205949 UTC,2026-04-11 01:55:11.578790 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",5561aa25-08bc-4e9d-a8cd-da8e646f29d6,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""9181c283-04df-45a8-98ab-cd1d9a69ab25"",
+    ""source_timestamp"": ""1775872511579""
+  }
+}"
+1a144ad6-038b-4817-b8fd-056a52510cf4,4caa7bc1-e7ee-449a-9cab-0f1c369784e6,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Russet"",""rgb"":""rgb(222, 99, 42)"",""value"":39},""finish"":[],""nose"":[""Black Pepper"",""Earthy""],""overall_impression"":""Paired really well with chocolate "",""palate"":[]}",2026-04-11 01:34:01.296238 UTC,2026-04-11 01:51:40.066887 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",b5d695b2-d757-49ac-b4cf-3a99dba82ef6,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""38025871-afd6-4db9-9000-b787bbb4b358"",
+    ""source_timestamp"": ""1775872300067""
+  }
+}"
+83a9e1f1-be6a-4ebc-a1a8-0df0dcc107e9,b5de7059-47c6-49ca-9944-f54d346309be,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,,{},2026-04-11 01:34:39.148439 UTC,2026-04-11 01:34:39.148439 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",d871d3a2-df6d-4dfc-bc00-9d50f987e627,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""4edafa29-9a2a-4067-a3ea-1b6383890888"",
+    ""source_timestamp"": ""1775871279177""
+  }
+}"
+5eede6d8-f063-457d-a2c9-603fc5148643,8c8a98d7-ab75-472e-a252-d957a45dce61,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,3,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(159, 36, 29)"",""value"":20},""finish"":[""Ground Pepper""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Dark Fruit""],""overall_impression"":"""",""palate"":[""Rich""]}",2026-04-11 01:34:28.875920 UTC,2026-04-11 01:44:15.256516 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",95d5d28f-d3e6-4633-a7cb-e74905df36c1,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""8889ad02-bd53-48ca-a99d-ce0e2e14c7b2"",
+    ""source_timestamp"": ""1775871855260""
+  }
+}"
+76d12863-2d05-40a0-a246-48f63ff56a42,0f00cc25-cd18-482b-a026-12153815eb56,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,5,"{""color"":{""label"":""Copper"",""rgb"":""rgb(208, 83, 46)"",""value"":32},""finish"":[],""nose"":[""Dried Cherry""],""overall_impression"":"""",""palate"":[""Rye"",""Spicy""]}",2026-04-11 01:34:04.047415 UTC,2026-04-11 03:14:51.260358 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",96eb533f-916e-4d95-9ae9-854639fbed73,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""925abeb0-741d-4cf5-934a-ce138c6afd09"",
+    ""source_timestamp"": ""1775877291282""
+  }
+}"
+f609ed8e-92d0-41c5-b44c-c72cfe394df4,67e671bc-d557-4add-a278-1f22ce44d864,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(159, 36, 29)"",""value"":20},""finish"":[""Warm"",""Dry""],""nose"":[""Dried Cherry"",""Dark Fruit""],""overall_impression"":"""",""palate"":[""Peppery"",""Rye"",""Berry""]}",2026-04-11 01:34:23.889122 UTC,2026-04-11 01:48:00.220499 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",40e4ddaa-f26a-4754-9fdd-6401e4bfe655,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5b7c952f-8ef9-4a7d-8067-24af20282dde"",
+    ""source_timestamp"": ""1775872080224""
+  }
+}"
+1a44e285-f984-4f19-a2ba-0234723e3dcd,32ae4f27-b53b-44a8-8c5a-e392e1cf3c46,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,5,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(154, 37, 29)"",""value"":19},""finish"":[""Spicy""],""finishLength"":{""label"":""Long"",""value"":3},""nose"":[""Chocolate"",""Dried Cherry""],""overall_impression"":"""",""palate"":[""Rich"",""Rye""]}",2026-04-11 01:33:28.257914 UTC,2026-04-11 01:51:07.712767 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",44ae77be-6487-4979-af4c-7ab7cd19fb06,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""92acfbe5-7232-48ea-8ce8-8643f40a1d5d"",
+    ""source_timestamp"": ""1775872267716""
+  }
+}"
+fb990b3e-029f-40d3-b83a-baa7f71e76b4,bc04a651-fe8d-406f-a142-17be67ab0c3e,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(154, 37, 29)"",""value"":19},""finish"":[""Warm"",""Spicy""],""nose"":[""Black Currant""],""overall_impression"":"""",""palate"":[""Velvety"",""Brown Sugar""]}",2026-04-11 01:33:24.954439 UTC,2026-04-11 02:42:23.305389 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",a15573df-f243-4ee2-96ba-e8a665f19dd1,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""5aca7a05-e1f3-4c2c-a373-de202b4ec0b1"",
+    ""source_timestamp"": ""1775875343331""
+  }
+}"
+b5576983-cd9f-43a5-b78c-5f80f1eed94a,434d06b3-06d3-4ae8-b067-ca01d2c6de87,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(182, 58, 38)"",""value"":25},""finish"":[""Dry"",""Spicy"",""Ground Pepper""],""finishLength"":{""label"":""Medium"",""value"":2},""nose"":[""Dried Cherry"",""Cinnamon""],""overall_impression"":"""",""palate"":[""Rye"",""Velvety"",""Raspberry Jam""]}",2026-04-11 01:33:28.294580 UTC,2026-04-11 01:38:06.590870 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",68484aff-f561-4792-90ef-7703f24c484e,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""3370dba6-148d-42e0-9684-53fa4a374951"",
+    ""source_timestamp"": ""1775871486595""
+  }
+}"
+ef7b145a-4188-4488-a2ee-348a5c08e360,b1f70f90-8113-465f-b8ce-4bca8279ffee,74fd7665-71b8-4d57-9aea-70ba477fb408,,,,,,2026-04-10 05:00:00.000000 UTC,4,"{""color"":{""label"":""Dark Copper"",""rgb"":""rgb(164, 40, 31)"",""value"":21},""finish"":[""Spicy""],""finishLength"":{""label"":""Medium"",""value"":2},""nose"":[""Blackberry"",""Dried Cherry""],""overall_impression"":"""",""palate"":[""Berry""]}",2026-04-11 01:35:11.967025 UTC,2026-04-11 01:38:16.992064 UTC,draft,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":8},""malted_rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":22}},""ref"":{""kind"":""custom""}},""name"":""Port Cask Finished Rye"",""producer"":""Milam & Greene"",""type"":""Rye""}","{""key"":""20260101""}",38801dfc-a4b0-45eb-93a4-dea9a130d45f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""6c4f8d7c-095d-41dd-8c3f-3e8cc82c6203"",
+    ""source_timestamp"": ""1775871496993""
+  }
+}"
+2cee80d8-f57f-4472-9bdb-d05ef19b734b,d9a75ae8-44e7-4078-84ca-ed699959160f,9c1979f0-2809-4552-886f-4b886294abc8,Rebecca Creek Fine Texas Blended Whiskey,,,,,2026-02-19 05:00:00.000000 UTC,,{},2026-02-20 03:46:06.679677 UTC,2026-02-20 03:46:06.679677 UTC,draft,"{""abv"":40,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":4},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":21}}},""name"":""Rebecca Creek Fine Texas Blended Whiskey"",""producer"":""Rebecca Creek"",""type"":""Blended""}","{""key"":""20260101""}",0c8aa7ce-1bf7-4ab0-9714-40589edd96e7,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""526587d1-5fb0-4ac0-ae0d-8ada3664608e"",
+    ""source_timestamp"": ""1773888123041""
+  }
+}"
+cc2ae7ea-0ec0-430a-826a-d9858306dd3e,ea734fa1-b9f2-4469-a947-5341bc2965e3,9201c207-9bab-4669-82a5-93779f3ad24d,,,,,,2026-04-10 05:00:00.000000 UTC,,{},2026-04-10 09:34:40.395145 UTC,2026-04-10 09:34:40.395145 UTC,draft,"{""abv"":51.5,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":4},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":21}},""ref"":{""kind"":""custom""}},""name"":""Rebecca Creek French Oak Straight Bourbon Whiskey"",""producer"":""Rebecca Creek Distillery"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",543fecf1-9999-46a5-a0d9-c2f495f13983,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""9d3acf1f-6491-4c06-9e0b-fef5d1a720e6"",
+    ""source_timestamp"": ""1775813680474""
+  }
+}"
+a3d9881e-d535-4e3c-bbca-364678f51903,d9a75ae8-44e7-4078-84ca-ed699959160f,9201c207-9bab-4669-82a5-93779f3ad24d,Rebecca Creek French Oak Straight Bourbon Whiskey,,,,,2026-02-19 05:00:00.000000 UTC,,{},2026-02-20 01:22:56.007846 UTC,2026-02-20 01:22:56.007846 UTC,draft,"{""abv"":51.5,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":4},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":21}}},""name"":""Rebecca Creek French Oak Straight Bourbon Whiskey"",""producer"":""Rebecca Creek"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",906a3be5-6699-478f-9f20-d95998972335,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""82a76628-3c90-4f51-8c3f-46653ff9bee7"",
+    ""source_timestamp"": ""1773888123031""
+  }
+}"
+f9aba7ef-406c-446c-8578-db9922ecb842,d9a75ae8-44e7-4078-84ca-ed699959160f,677c4aab-7462-401d-b689-b487f79c89a6,Rebecca Creek Small Batch Blended Bourbon Whiskey,,,,,2026-02-21 05:00:00.000000 UTC,,{},2026-02-21 17:20:59.988537 UTC,2026-02-21 17:20:59.988537 UTC,draft,"{""abv"":43.5,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":75},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":4},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":21}},""ref"":{""kind"":""custom""}},""name"":""Rebecca Creek Small Batch Blended Bourbon Whiskey"",""producer"":""Rebecca Creek"",""type"":""Bourbon""}","{""key"":""20260101""}",6730dad4-2524-4fdb-a522-a7a70959d8b4,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""731e365a-cd66-4a4b-9fba-01513191836a"",
+    ""source_timestamp"": ""1773888123042""
+  }
+}"
+faa69b6a-163e-42a0-a492-ac986c2449ba,ea734fa1-b9f2-4469-a947-5341bc2965e3,73e8ad5b-d866-4bb9-85d0-7d017eff377c,,,,,,2026-04-24 05:00:00.000000 UTC,3,"{""finish"":[""Dry"",""Oaky"",""Warmth"",""Black Pepper""],""nose"":[""Oak"",""Vanilla""],""overall_impression"":"""",""palate"":[""Honey"",""Spicy"",""Sweetness""]}",2026-04-24 15:43:54.031144 UTC,2026-04-24 15:44:12.745709 UTC,final,"{""abv"":50,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":60},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":36},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":4}},""ref"":{""kind"":""custom""}},""name"":""Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond"",""producer"":""Rebecca Creek Distillery"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",06a4ce7d-0af1-4bcc-a98f-c0ab6d0ab74c,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""9c6c5076-9448-4e13-bf5a-ac14c198a138"",
+    ""source_timestamp"": ""1777045452768""
+  }
+}"
+cf0e9398-00fc-4511-a3ae-f834dc173301,ea734fa1-b9f2-4469-a947-5341bc2965e3,73e8ad5b-d866-4bb9-85d0-7d017eff377c,,,,,,2026-04-24 05:00:00.000000 UTC,3,"{""color"":{""label"":""Russet"",""rgb"":""rgb(224, 101, 41)"",""value"":40},""finish"":[""Sweet"",""Black Pepper""],""finishLength"":{""label"":""Short"",""value"":1},""nose"":[""Vanilla"",""Oak""],""overall_impression"":"""",""palate"":[""Honey"",""Smooth""]}",2026-04-24 15:38:35.785594 UTC,2026-04-24 15:38:53.399946 UTC,final,"{""abv"":50,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":60},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":36},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":4}},""ref"":{""kind"":""custom""}},""name"":""Rebecca Creek Texas Straight Bourbon Whiskey Bottled in Bond"",""producer"":""Rebecca Creek Distillery"",""type"":""Straight Bourbon""}","{""key"":""20260101""}",c21a5d80-842d-4ec2-b793-ecf78e57c16f,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""0ee081ca-43b1-49a4-bd52-ec24cb809cca"",
+    ""source_timestamp"": ""1777045133426""
+  }
+}"
+72e4f11e-1377-4cf9-8e12-35424f0715a3,d9a75ae8-44e7-4078-84ca-ed699959160f,6265b911-77be-4ef8-89fc-02ed08a59269,Single Barrel Straight Bourbon,,,,,2025-12-31 05:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-01 00:47:33.549932 UTC,2026-01-01 00:47:35.915960 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":80},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":10},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":10}}},""name"":""Single Barrel Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",3167da8f-ed1f-4a8b-9b19-9edce7d784a0,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""f7cfe450-a5a0-4ae5-8660-aa171615bb5e"",
+    ""source_timestamp"": ""1773888123022""
+  }
+}"
+a9ca1a6e-7ea1-44c4-9b0c-7559550069ee,5fcb3cc9-d23e-4b29-a59b-97694ddaf294,6265b911-77be-4ef8-89fc-02ed08a59269,Single Barrel Straight Bourbon,,,,,2025-12-31 05:00:00.000000 UTC,0,"{""finish"":[],""nose"":[],""overall_impression"":"""",""palate"":[]}",2026-01-01 00:30:15.136622 UTC,2026-01-01 00:36:11.499916 UTC,final,"{""abv"":47,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":80},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":10},""rye"":{""certainty"":""exact"",""unit"":""percent"",""value"":10}}},""name"":""Single Barrel Straight Bourbon"",""producer"":""Milam & Greene"",""type"":""Bourbon""}","{""key"":""20260101""}",a43bfc9f-9893-4c8b-9ccd-80d61598055c,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""b2f7ab8b-a978-45e5-b793-231722243154"",
+    ""source_timestamp"": ""1773888123014""
+  }
+}"
+ef23b919-03c9-4014-ba84-35e7c89d8443,23ce0d47-4196-4ebb-a090-a3be73806b30,f11bad66-b2c9-430d-9301-d3df03eb653a,,,,,,2026-04-07 04:00:00.000000 UTC,,{},2026-04-07 14:28:45.360828 UTC,2026-04-07 14:28:45.360828 UTC,draft,"{""abv"":53.5,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":3.5},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":76.5},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":20}},""name"":""Pappy Van Winkle Mash Bill"",""ref"":{""kind"":""linked"",""mashbillId"":""7b6daf4e-29a8-42b1-ab71-203295a27391""}},""name"":""W.L. Weller Antique 107"",""producer"":""W.L. Weller"",""type"":""Wheated Straight Bourbon""}","{""key"":""20260101""}",a8d100ab-6cc7-4eb5-8a5b-9b976df80cf4,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""10c178ee-84c8-4b16-bf9d-3e9e0c0470d8"",
+    ""source_timestamp"": ""1775572125415""
+  }
+}"
+05d6be22-e3f5-4930-8680-d2db1230cfce,ea734fa1-b9f2-4469-a947-5341bc2965e3,f11bad66-b2c9-430d-9301-d3df03eb653a,W.L. Weller Antique 107,,,,,2026-03-07 06:00:00.000000 UTC,,{},2026-03-07 12:47:34.778178 UTC,2026-03-07 12:47:34.778178 UTC,draft,"{""abv"":53.5,""age_years"":null,""mashbill"":{""grains"":{""barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":3.5},""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":76.5},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":20}},""name"":""Pappy Van Winkle Mash Bill"",""ref"":{""kind"":""linked"",""mashbillId"":""7b6daf4e-29a8-42b1-ab71-203295a27391""}},""name"":""W.L. Weller Antique 107"",""producer"":""W.L. Weller"",""type"":""Wheated Straight Bourbon""}","{""key"":""20260101""}",431eb290-8d63-48a7-ab36-5e4333f1eab9,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""aabca5fb-9d6f-49be-a21d-a29eff7d95ed"",
+    ""source_timestamp"": ""1773888123045""
+  }
+}"
+aaf15c93-180a-4518-bfbf-df1a3efa4a8b,ea734fa1-b9f2-4469-a947-5341bc2965e3,d5362de9-fad6-409d-81a7-4323294c35b3,W.L. Weller Single Barrel,,,,,2026-03-07 06:00:00.000000 UTC,,{},2026-03-07 12:46:35.879284 UTC,2026-03-07 12:46:35.879284 UTC,draft,"{""abv"":48.5,""age_years"":null,""mashbill"":{""grains"":{""corn"":{""certainty"":""exact"",""unit"":""percent"",""value"":70},""malted_barley"":{""certainty"":""exact"",""unit"":""percent"",""value"":12},""wheat"":{""certainty"":""exact"",""unit"":""percent"",""value"":18}},""name"":""Weller Wheated Mash"",""ref"":{""kind"":""linked"",""mashbillId"":""57ffad20-5d3c-4690-8b58-673e3d516db7""}},""name"":""W.L. Weller Single Barrel"",""producer"":""W.L. Weller"",""type"":""Wheated Bourbon""}","{""key"":""20260101""}",3a725b71-89de-414a-9a28-8ce0cde29533,"{
+  ""datastream_metadata"": {
+    ""uuid"": ""ffe5a34b-a2a5-46a9-8920-0c1fd741d6bb"",
+    ""source_timestamp"": ""1773888123045""
+  }
+}"
