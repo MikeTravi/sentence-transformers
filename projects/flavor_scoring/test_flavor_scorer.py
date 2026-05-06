@@ -72,7 +72,8 @@ class MyTestCase(unittest.TestCase):
 
     def test_calculate_tasting_note(self):
         tasting_note = self.tasting_note_df.iloc[1]
-        expected = np.array([38.4, 14.4, 0, 47.6, 16.8, 0])
+        # "Oranges" and "Roasted" are absent from the flavor table; only Oak, Cigar Box, Wood, Thyme match
+        expected = np.array([0.0, 0.0, 0.0, 32.4, 7.2, 0.0])
         result = self.scorer.calculate_tasting_score(tasting_note, self.flavor_df)
         np.testing.assert_allclose(result, expected)
 

@@ -1,30 +1,623 @@
-ID,name,sweet,sour,salt,bitter,umami,oleo
-09fc2959-459d-4152-a88f-85aabb1cb6b6,Apple,150,50,0,10,0,0
-d971c94a-d9d8-476c-8c81-c7904f127a01,Basil,0,0,0,20,0,0
-c7661c90-8a96-4203-bc73-cfda44cbc21d,Chocolate,120,10,0,80,20,50
-a9366451-ee28-4c91-957d-a653ce24735d,Cigar Box,0,0,0,80,40,0
-819db92e-1ffc-4e0c-b603-ca369d291d83,Cinnamon,100,0,0,40,0,0
-718ff575-16e0-41ec-903e-cfa1bd9ce316,Coffee,20,10,0,150,40,10
-846d11bf-5b40-484b-a5ae-ae1b68c2e709,Cooked maize,80,0,0,5,10,0
-4258e538-69fa-408d-a82f-3c0e07ba82f9,Cream,100,0,0,0,10,200
-2e05cd6c-9df4-4132-a27d-1c00ac4cf553,Grapefruit,50,150,0,80,0,0
-31e0dc3a-bb2b-4829-8bf6-72972f2d9d68,Hazelnut,90,0,0,30,0,100
-7e5ee8cc-f4ea-434d-9399-9b0048925689,Jalapeno,0,0,0,80,0,0
-1850ea5f-b22d-482c-9638-1e33fa91a81c,Lime,10,190,0,15,0,0
-98510f7f-242b-4e98-a361-23ee57b1ae99,Milky,100,0,0,0,10,50
-7e477006-f3a9-4c3a-8069-fc05d970a01d,Mint,0,0,0,30,0,0
-fe6f5b84-926d-4952-b00e-12ad0d58af36,Moss,0,0,0,40,0,0
-65c3082e-3f0b-4b2d-b183-d921bb714096,Oak,0,0,0,50,0,0
-8b505dc5-0388-41f6-b67b-3947f0ec91b5,Olive,0,0,50,100,20,80
-a84d83d6-7f4e-43e7-b0d3-5259b31c883c,Oranges,160,60,0,10,0,0
-12551d36-76be-4404-816f-a1d7eed194c0,Peanut,50,0,10,30,50,150
-487696d9-b004-43a3-a337-f03681c6bc22,Raspberry,130,70,0,10,0,0
-95a75370-5433-4299-81dd-c3c546ac6075,Roasted,0,0,0,80,60,0
-96bde5bb-1540-49ac-9ee9-6a7f58e7866f,Sage,0,0,0,40,0,0
-6b39b60d-6352-4c2c-9e5d-deea331dda28,Smoke,0,0,0,100,50,0
-3f2a343b-b6c3-40d6-985d-581e18c9c457,Spicy,0,0,0,50,0,0
-9ba19833-a11c-4c23-8e5d-fe9763f85dba,Thyme,0,0,0,30,0,0
-3940ebb2-f838-4606-86df-7fe441ad8732,Vanilla,180,0,0,5,0,5
-6b7bed1d-363a-44ca-aa37-2e2ee0f9f22f,Wood,0,0,0,30,0,0
-26f27992-6530-4597-9875-cd9faf90e521,Yeast,0,20,0,40,50,0
-2ebaa3b4-a4af-4e9c-95d8-bff0d7e6df6b,Zest,0,150,0,80,0,0
+ID,name,sweet,sour,salt,bitter,umami,oleo,mouthfeel
+5eccc9ab-0d2a-43ea-a3c5-261f9065cc87,Oaky,0,0,0,0,0,0,false
+a82f675e-1ba8-499a-ae63-c3164a14d2ea,suntan oil,0,0,0,0,0,0,false
+73cf3fc7-ff4f-40c4-8d32-28af30acc61c,Volcanic,0,0,0,50,0,0,false
+d0bc5b13-e75a-44eb-b19c-fa3a95ec55d5,Pungent,0,0,0,60,0,0,false
+50d5cb96-b514-4c25-9fbd-37ed1d27884f,Zest,0,150,0,80,0,0,false
+f06e2310-9cd2-4d9d-bd5f-de6e24b301df,Rose,80,0,0,0,0,0,false
+6518d36b-e0c9-47ea-816b-f1e98de83b1b,Nutmeg,80,0,0,30,0,0,false
+eedb738a-3e20-4d93-a59b-8843e43847a3,Black Cardamom,80,0,0,40,0,0,false
+c38a14b4-2a8f-4103-8d2a-8cdd6b75a06a,Lilac,90,0,0,0,0,0,false
+7cbd8b54-c5d5-4e4b-9472-b2c8fda8029b,Banana,180,10,0,5,0,0,false
+c27c29cf-e853-4dfd-8637-23de34cb1666,Nougat,0,0,0,0,0,0,false
+323aaa23-1a81-4350-8832-6e85c54760dd,Smokey,0,0,0,0,0,0,false
+6a6e0658-2ed0-4afe-ab47-084eb52bc469,Cinnamon Sugar,0,0,0,0,0,0,false
+7db80f75-6a01-4146-8d76-db42bc3924d2,Sweet Peppers,0,0,0,0,0,0,false
+dcfeee3f-24a9-4069-bf24-f816f9bbf628,Rosemary,0,0,0,0,0,0,false
+a74c88fb-0f76-406d-a348-c5b9b6393668,Oloroso,0,0,0,0,0,0,false
+a19c8b46-e1be-47fb-b996-f045fdbb9226,Candied Fruit,0,0,0,0,0,0,false
+2e31b3e0-5d50-4028-8835-3fe8bddde07c,Boiled Eggs,0,0,0,0,50,0,false
+bfbce71f-8d64-4f7e-b077-313237c45d78,Floral,0,0,0,0,0,0,false
+c7b959e1-3dfb-474e-8b5a-70050105dea7,sandy beach,0,0,0,0,0,0,false
+c9621a51-9c00-4572-b27e-85c58e7befb5,Earthy,0,0,0,60,40,0,false
+7b6c11c7-e82a-4ee8-ba22-1bfb4294234d,Tangerine,170,50,0,5,0,0,false
+1a036d02-5b12-4ff6-b422-bc2ed11d168f,Nectarine,180,30,0,5,0,0,false
+8842fc1f-070c-4571-8fd4-79de993ff699,paint,0,0,0,0,0,0,false
+3f19f3df-6446-4030-a17f-42304362a41e,Pencil Rubber,0,0,0,0,0,0,false
+54fd743c-751d-4558-b2ba-7444e72e7a5b,Umami,0,0,0,0,255,0,false
+caf97376-13b2-4b81-9ba6-c25379845e2d,Mealy,0,0,0,0,0,0,true
+91d71dce-6231-420e-b6ff-50c886c5228a,pork sausages,0,0,80,0,180,150,false
+4ab1fd94-a74b-4767-b8e2-26106cdb50e9,lint,0,0,0,0,0,0,false
+fa7664a4-6cda-42ed-92b0-9985b1f3b25c,Bean sprouts,0,0,0,10,10,0,false
+8ad025fa-ca45-422e-9fc1-fe8f2cb66eb3,Cabbage,0,0,0,20,40,0,false
+e33f54be-1b47-4797-ba9f-1c4aa4660fd8,Basil,0,0,0,20,0,0,false
+bb7ae818-6587-4b9b-b654-e31d6aa7ca86,Cut Grass,0,0,0,30,0,0,false
+bcb11324-9a26-4191-9b33-0ba72c34393a,Thyme,0,0,0,30,0,0,false
+4734d567-43a2-4d46-b3a7-0f85001497d9,spent fireworks,0,0,0,50,0,0,false
+d5976e79-3cc1-4cd5-81f0-7fc79357c266,Clove,50,0,0,100,0,0,false
+f04fc9d1-6057-4272-8d40-f8b74e2a8925,kiwi,130,100,0,10,0,0,false
+c035ebb6-08fb-4ccd-a16e-4204f8e2c081,Cinnamon Roll Dough,0,0,0,0,0,0,false
+f5c43734-b17f-4b87-99d0-dacb02886be9,Coffee Cake,0,0,0,0,0,0,false
+2dcc8755-fb55-40ad-882a-a68e92d8cb72,Cracked Pepper,0,0,0,0,0,0,false
+b8950ea2-87e3-4c83-9f81-d05586b0453e,perfume,0,0,0,0,0,0,false
+217a65cc-a676-4be1-a85d-c3d2e107c586,Dried Shellfish,0,0,150,0,200,0,false
+f3ee011d-e001-4c56-aace-6424b734fa05,dry hay,0,0,0,15,0,0,false
+940a0eb3-c0ad-4558-8c7c-0f653b885ac5,Pepper,0,0,0,50,0,0,false
+6908cf35-2ae6-4add-9515-de4d15fd3472,Sweaty Leather Saddle,0,0,0,80,0,0,false
+3a1a6d29-2a5c-4a93-914d-68eeac5494d5,Butternut,10,0,0,5,20,0,false
+9b623a84-ed73-4809-9a83-7f4c1cb27c8b,Walnut,10,0,0,80,0,50,false
+d125f3ab-5eda-4730-a87c-47150488f4ad,Biscuits,80,0,0,0,0,10,false
+6bf70216-2b4c-4d33-8ec6-c4932e852d05,Berry,140,60,0,10,0,0,false
+415298ae-e34b-4dba-91e8-ddcea47b0129,Syrupy,0,0,0,0,0,0,true
+1fbd9e59-95a5-404e-92ce-bc8b9eb950b8,Moldy,0,0,0,0,0,0,false
+25a79aef-a91e-40fc-97d3-0815bb5edaf7,Crème Brulee,0,0,0,0,0,0,false
+55b66d69-b503-4676-8c97-4f228457e7c3,Bright Fruit,0,0,0,0,0,0,false
+62d71367-a731-4226-a466-263e1129c13a,Rye Bread Crust,0,0,0,0,0,0,false
+89b59c90-82ce-4ce8-94c0-d0e9342bbea2,Granite,0,0,0,10,0,0,false
+d3834d45-ca32-414c-b0ed-5c07a9f1fea5,Sawdust,0,0,0,10,0,0,false
+45142f42-4749-48fc-bf96-37fbc30f3377,Bran,0,0,0,20,0,0,false
+75006e7d-853e-4a7d-8a85-1b15352ac5c4,resinous,0,0,0,50,0,0,false
+9cd3c7a3-9b81-41ad-bb23-8f6aa8a62261,Mahogany,0,0,0,60,0,0,false
+fc97fbc7-9397-42df-a617-d512aa88ceaf,Fresh butter,50,0,0,0,10,220,false
+08a5e8d3-5bcf-433a-8723-001a223f1a28,Garenia,90,0,0,0,0,0,false
+0daac742-a556-44c8-b895-8042cbd7763a,Dried Figs,190,10,0,5,0,0,false
+dd8c7713-5ca8-4d48-a035-411d512d8bc4,Sweet Spice,0,0,0,0,0,0,false
+29a72b59-b733-498f-b5d4-a191b1ebde53,Almond Cookie,0,0,0,0,0,0,false
+4bb48e4e-c11b-47ff-84c0-3304b332a8bb,Hydrogen Sulfide,0,0,0,0,0,0,false
+1d960eb3-82d6-4f9d-98f6-f7674f68bf77,Gassy,0,0,0,0,0,0,false
+d7fc528c-bef5-47be-b869-07502e70e54e,Caramel Apple,0,0,0,0,0,0,false
+3f429e4d-929a-42ed-abfd-764408b7913a,Thick,0,0,0,0,0,100,true
+22b095b6-28b0-4d09-a55b-09ee938459b9,Phenylethanol,0,0,0,0,0,0,false
+0375d08f-17ed-41e4-91a1-b9b1754298fb,Potpouri,0,0,0,10,0,0,false
+ac024f59-7f35-422e-80ec-52ae95d00314,Bell Pepper,0,0,0,20,0,0,false
+48b1ee1a-75f6-4ee2-aba0-5613943b00d7,Wood,0,0,0,30,0,0,false
+bc146f26-26e4-47d0-ac52-2a8cdb6c7a9a,Pipe Tabacco,0,0,0,100,40,0,false
+3202a0df-7622-4e3e-86e2-5f89063239c1,Pine Nuts,30,0,0,10,0,80,false
+945ae035-daf4-4434-872b-e8b505f7d8ed,Stewed Fruit,150,40,0,5,0,0,false
+bf4886a0-8c67-4897-a9ec-094cbb1862ed,Malt,150,0,0,10,20,0,false
+860d8033-ae7c-42e9-9ea7-52508fe1bc98,port,180,20,0,30,0,0,false
+dd904bad-e6f4-4dab-9ab9-dc30be323811,Bubblegum,220,0,0,0,0,0,false
+4b9cbc2b-696d-42a2-9243-4730a5f776e0,Oversweet,255,0,0,0,0,0,false
+8f1270b7-80ff-4747-a506-603d1693cf5a,Mocha,0,0,0,0,0,0,false
+582231ed-dd0c-4a8f-a3ec-851987031b4a,Pastry,0,0,0,0,0,0,false
+15ccf934-8d35-4af1-8c40-5c7616d1bca3,Spice,0,0,0,0,0,0,false
+c6723b05-a2bd-4437-a5f8-ed910a3d4c48,Charred Oak,0,0,0,0,0,0,false
+63fe168d-7150-4e3e-9e84-5895bbe48f6f,Mint,0,0,0,30,0,0,false
+e1e3cd58-8204-4386-903c-408757d65cec,Dark Chocolate,50,10,0,180,30,70,false
+6f77d478-ef42-4be2-80a6-1df3d6387da9,Syrup,220,0,0,0,0,10,false
+ee912ba2-ddf2-4ab7-94d7-41d9646205cd,Corn,0,0,0,0,0,0,false
+f37f70df-e574-495b-bcf6-395d40c4f37c,Cold Cuts,0,0,0,0,0,0,false
+ef7bce72-30f5-42e6-8d85-601409e595c6,French Toast,0,0,0,0,0,0,false
+b9cfe38a-052d-4ac6-bac9-43fab29202a6,Candied Apple,0,0,0,0,0,0,false
+cd4ef1db-8ae7-4eec-9dc1-97f678f8a751,Shortbread,0,0,0,0,0,0,false
+46023c46-053f-4d98-b8dc-c851126bb8a4,Piquant,0,0,0,0,0,0,true
+6c5fb203-f699-4044-95ff-66f4b8ceeb4d,Dark Fruit,0,0,0,0,0,0,false
+1e2fa419-56dd-432a-9b97-f04e81b9509b,Sweat,0,50,50,0,0,0,false
+21a6d553-298a-4ed5-a4c7-50b080e914b6,fino,0,20,50,80,0,0,false
+032dff87-0769-4857-aaf2-b528e1732eaf,Butter,50,0,0,0,10,220,false
+272be45b-52ec-4e70-bbc4-4d8926821636,Jasmine,80,0,0,0,0,0,false
+cba74a04-ff34-4d97-a371-2f6351fc9f83,brownie,180,0,0,30,0,50,false
+d98d2b62-447e-4528-8591-55ac4a6254c9,Date,210,0,0,0,0,0,false
+19e40d62-310d-4a95-ad84-d3f6f6d89eaa,Sweet,255,0,0,0,0,0,false
+7dd5f374-ba8b-45f8-9276-c7dff5d6ddbe,Chai Spice,0,0,0,0,0,0,false
+5264a07a-2b29-4bd0-b7c7-4eff2d67344d,Fresh,0,0,0,0,0,0,false
+cd766b70-7e7c-4fd5-a19a-de78cdc64089,Brothy,0,0,10,0,180,0,false
+04d4248b-0f5d-4e41-b2ed-85fd305d0849,fresh laundry,0,0,0,0,0,0,false
+9cb0762c-eef9-4aa9-b228-bea9a0b5b201,Seaweed,0,0,100,0,180,0,false
+cbf524ed-c325-4a7b-9134-43904f2cf8bf,Volcanic Rocks,0,0,0,0,0,0,false
+5e7a88d2-b228-4077-a61d-3dbe725fea66,Herbal,0,0,0,40,0,0,false
+c2015d35-25db-4688-8e53-e70437fbdbae,Rancid,0,50,0,80,0,150,false
+1dcf4121-bf35-46c4-a1b4-7f4a9cc2ff0a,marmite,0,0,150,100,250,0,false
+dae45456-654c-41d2-946b-3e604fdb8483,Molasses,200,0,0,50,0,0,false
+1e9187e8-3313-4970-a9b1-07ea0dfe5c89,Maple Syrup,220,0,0,10,0,0,false
+b274fea9-3c16-4b8f-a93b-43d4a0d618e9,Campfire,0,0,0,0,0,0,false
+eaa9bacf-662f-45ad-9a8a-b79d21b0720e,Barrel Char,0,0,0,0,0,0,false
+c14b5c00-e342-4405-a5e0-ef9521aea261,Balsa Wood,0,0,0,0,0,0,false
+f873d6c2-5528-4646-b2b5-d2bea11afa4e,Breadiness,0,0,0,0,0,0,false
+521df338-cd07-4d71-aa25-471fba8c46ac,Vegetable Oil,0,0,0,0,0,200,false
+7dfe5f26-39e5-423a-9a66-9c6c58f23656,Cured Meat,0,0,100,0,200,0,false
+912f308c-697b-4137-b130-bec5ab827334,polish,0,0,0,0,0,0,false
+85f11afe-d0ee-402d-887a-f6ab07bfadc1,Soapy,0,0,0,50,0,50,true
+264809ec-a2b3-42da-bd6a-27fbf7a86598,Spicy,0,0,0,50,0,0,false
+9eeca9aa-1621-4621-817a-dbf4eaec1897,Almond,80,0,0,40,0,60,false
+d400fd69-7dc2-4abe-9563-07190d429ae5,Pomegranate,120,80,0,30,0,0,false
+931afb71-cfe7-43d1-a54d-411a707efb87,Cocoa Powder,0,0,0,0,0,0,false
+972c5d3f-2ada-4f74-b2c5-47d221a39074,Spearmint,0,0,0,0,0,0,false
+76e71b69-62c6-48cb-a8aa-c0b111215112,Pine Essence,0,0,0,50,0,0,false
+6526540f-623e-4828-81be-7a3bd2421320,Cigar Box,0,0,0,80,40,0,false
+9a4c918d-ebcb-4337-aebc-1ba0aea760a8,Smoke,0,0,0,100,50,0,false
+a6608abb-6ee1-40a9-a7ca-7df78310d6c2,Tomato,50,30,0,10,80,0,false
+234c9fcc-25da-40b3-ab0a-aa2d85c42584,Sour Cherry,80,170,0,20,0,0,false
+79379c91-87fb-4b8a-b137-18f0f97e71a6,Winey,80,100,0,20,0,0,false
+dcc22e5d-4c0f-4225-8539-dc3654e94823,Mango,190,30,0,5,0,0,false
+963470b8-631d-4c0f-b7f8-4f32ba67080f,heather honey,220,10,0,10,10,10,false
+8428681e-aea2-4836-815f-1e3ec4bca8ad,Unctuous,0,0,0,0,0,0,false
+02a76f15-0aa9-4c97-be83-3d863077939c,Sea Salt,0,0,0,0,0,0,false
+70096018-3ad7-478d-9e95-df1671037952,Caramelized Honey,0,0,0,0,0,0,false
+6334b188-b883-4a4b-914a-320eda4811d7,Dry Spice,0,0,0,0,0,0,false
+35088f6a-d818-4b25-8c25-485d17937f41,sickly,0,0,0,0,0,0,false
+5306ef56-6d3f-46e1-ad72-27c5ca5dd6ee,Vinegar,0,200,0,0,0,0,false
+ac5a48aa-066d-417f-b021-2e1e12b1f8de,Celery,0,0,0,0,0,0,false
+06e24e59-df47-4f29-ab42-c986af9f84d8,pea pods,0,0,0,20,10,0,false
+35aac4ea-5ccb-421c-a463-92b819a77f8b,Alfalfa,0,0,0,20,0,0,false
+6fd59c0d-c01e-44ed-80ea-9b6b558d00db,olive oil,0,0,0,20,0,200,false
+a9662dc5-a386-4d3d-9ebd-069def9b99bf,Stable,0,0,0,50,0,0,false
+9cc6cf9c-9094-4176-9dff-444c1c64055f,dried tea,0,0,0,100,0,0,false
+096dfdcc-3cab-4b00-92e2-42bff603e0e3,Ashy,0,0,0,180,0,0,false
+1e0dc44f-59d5-4635-b7d2-53507c80211a,Honeysuckle,120,0,0,0,0,0,false
+0c883380-40ac-4276-b6e5-27bb4343f2d3,Lychee,180,20,0,5,0,0,false
+2557f5a5-168a-4a02-8813-3add0e72405c,Plum Jam,0,0,0,0,0,0,false
+ca28aae2-535c-42d5-a6f9-8c337c08e60f,Sugar Cookie,0,0,0,0,0,0,false
+f1189014-1c38-4a8a-b103-e0b1a4b14476,Graham Cracker,0,0,0,0,0,0,false
+43a21aa8-3298-4917-b9b5-3a2a7ba0f03e,Ethyl acetate,0,0,0,0,0,0,false
+eb625622-244c-46cb-bb7a-40fb9a688027,Shrimp-like,0,0,80,0,180,0,false
+30e3a175-c820-4090-a43c-c2c27a124497,new cowhide,0,0,0,40,20,0,false
+d1f4ad68-b692-4a14-a9eb-145d14c8d77f,Pine,0,0,0,50,0,0,false
+e9eda053-020c-442d-9961-6adf40ef2471,Chestnut,80,0,0,20,0,30,false
+4ac42d10-8a20-4be9-b74d-62a55c8e0cab,Elderflower,100,0,0,5,0,0,false
+5b9b14a4-b5a8-419f-a096-a79ac83e99b8,Anise,100,0,0,20,0,0,false
+09962764-6038-4a62-a4c1-de01c975b3a2,Gooseberry,100,120,0,30,0,0,false
+11f6b3df-953b-4fc0-af5f-60a5c82ba194,Malted Milk,150,0,0,5,10,0,false
+1e98f73c-11c4-4aa6-991a-915cc9f8d23a,Barley Sugar,200,0,0,0,0,0,false
+b5dec858-d81b-4480-a340-d301cee3d101,Rock Candy,0,0,0,0,0,0,false
+cf8cefba-5faa-4a7c-a731-02e9fb5b10d7,Wildflower Honey,0,0,0,0,0,0,false
+b5259d67-8bb4-497c-9c45-325ac8659a40,Baked Apples,0,0,0,0,0,0,false
+89761b83-8ff3-483b-ae11-eb2814c755e0,Ethyl hexanoate,0,0,0,0,0,0,false
+830b5792-ee09-4511-b8f5-dfea6329d15c,Dried Cherry,0,0,0,0,0,0,false
+801f72f5-85f0-4f64-b540-2eae790b0f3a,Grapefruit Zest,0,0,0,0,0,0,false
+f8eed21a-2937-422c-816f-ffcdc6eac3d5,Acid,0,200,0,0,0,0,false
+7bdef9a3-1a38-4bbf-b589-c75079b4fcea,Malic Acid,0,190,0,0,0,0,false
+bb505322-050c-430b-83c8-eb52c81c410a,Alcoholic,0,0,0,0,0,0,false
+53004a75-e8ca-43ed-9ef4-95961786722f,Hay,0,0,0,20,0,0,false
+d9d1de71-c52a-4c6c-8d71-b2abcfe1a112,Tomato Leaf,0,0,0,20,0,0,false
+d24d2863-59ae-4280-9ff7-368fc4c3b799,Fresh cut grass,0,0,0,30,0,0,false
+4f450f09-c88a-4a05-9539-de1eaf9a340c,Moss,0,0,0,40,0,0,false
+6177bbf0-6b7c-4717-b9bc-9e6570918a1f,Buttery,50,0,0,0,0,200,false
+d843fe67-ef7a-4d9e-9e4e-2aeaade82d9e,custard,150,0,0,0,0,80,false
+9dfe88f8-0250-44b0-bc95-f101c1979789,Marmalade,180,80,0,20,0,0,false
+02010bb2-a8f0-4800-bfac-9d1ef7d666a0,Licorice,180,0,0,70,0,0,false
+4c9f8aad-9483-4ccf-820f-da91e3bf4e86,Heat,0,0,0,0,0,0,true
+92d304e6-bcba-4d44-969c-3e995ec93820,Chili Pepper,0,0,0,0,0,0,false
+1c2d5306-3621-4787-bb71-743e4f429572,Can-liner,0,0,0,0,0,0,false
+4fb4252c-4829-46de-80bd-9dd60769c60b,tar,0,0,0,0,0,0,false
+f24b5125-6992-470b-957f-bb47f672a95f,Toasted Oak,0,0,0,0,0,0,false
+762985f1-6170-4db1-b77d-32d23b95e812,Wet leaves,0,0,0,50,0,0,false
+0dc678fc-5820-4bd1-b7c5-358581d9b9ff,Band-Aid,0,0,0,100,0,0,false
+6092389e-9317-45aa-ba19-1fbd2de399ad,Damp Embers,0,0,0,120,0,0,false
+4fbb896e-a2fb-4eb9-a4df-ce88a2f61f6e,Lemon,20,200,0,10,0,0,false
+77227bf6-4edb-422e-8bd7-6f64f2b99318,Fig,190,10,0,5,0,0,false
+e9cd7cf0-1db1-4253-8fdd-8f80e33528c6,mead,200,30,0,5,0,0,false
+852f18d3-6c72-47ff-bc99-adf1f468d476,Peat,0,0,0,0,0,0,false
+1c99a4f1-a18b-44ac-8cf7-bdb223d0f3e9,Library,0,0,0,0,0,0,false
+1ef83fed-368e-4b07-be66-9c5d53fa9735,Brown Butter,0,0,0,0,0,0,false
+863984e6-87a9-4342-9990-ea5b2a9cb1b5,Cola,0,0,0,0,0,0,false
+bf41d4d1-38af-4d6a-8916-ae01495c48b9,Citrus Zest,0,0,0,0,0,0,false
+5b5d756f-2399-407f-ad55-08a0d74d1d91,Armagnac,50,20,0,40,0,0,false
+fd338d9c-8321-4023-8546-565defb258b7,Cherry,150,70,0,10,0,0,false
+7b9b41a0-09d9-4210-90c0-cab7c6c597f8,Fruit Cake,200,0,0,10,0,10,false
+1df0fa52-854e-41ce-ac15-9ac477f2b9bf,Chicken Feed,0,0,0,0,0,0,false
+5eb78343-2d93-4a0a-a978-2df0a821560c,Dried Strawberries,0,0,0,0,0,0,false
+2d495d7f-4c30-4064-96f8-ec8a340e91ba,Menthol,0,0,0,0,0,0,false
+87eb5718-e5aa-44c7-94ba-8354407bacfa,Wet Gravel,0,0,0,0,0,0,false
+7ce18dea-c215-421b-be2d-f9a191f0654c,chaff-like,0,0,0,20,0,0,false
+54ab0791-0536-4c16-b49c-dd0db64289ec,Truffle,0,0,0,50,180,0,false
+bddde681-eeb0-40a4-8d17-1a7a7f488b1f,Horse Manure,0,0,0,100,0,0,false
+8cdf9298-151a-4f91-bc92-9a936de6e0cb,buttermilk,30,100,0,0,10,20,false
+78d6f664-c6e6-46cb-8426-31426f45f03d,Cocoa,50,0,0,100,20,30,false
+cf627eb0-113b-4446-865c-bb150ededbe3,geraniums,80,0,0,10,0,0,false
+af18329e-2373-4c9b-8e2c-25a1eb0dd4fb,Mandarine,170,50,0,5,0,0,false
+501856ce-51b2-4789-9ccd-43d9c1ef4d42,Popcorn,0,0,0,0,0,0,false
+ef72d63d-d1a1-4301-bc3e-1a30f18a0d48,Cherry Pie,0,0,0,0,0,0,false
+f79157c1-946b-4d3f-8527-6663e1fc880c,Soft,0,0,0,0,0,0,true
+55b3e9ea-945c-4325-af31-8fd100fc54fa,Lemon Zest,0,0,0,0,0,0,false
+03c5491c-212a-4373-8a5a-148dbbf58de2,cellar,0,0,0,20,0,0,false
+a5422396-db1b-40a8-a8b4-17756c0048fe,Grass,0,0,0,30,0,0,false
+3a20eb33-ef94-4ff1-85c5-a13ca2739add,Black Tea,0,20,0,100,0,0,false
+23c4ab01-95b0-47eb-84c1-084b01f05483,Weetabix,30,0,0,5,0,0,false
+5c61c794-6e88-4b48-ba39-dcc6f5267c78,Toast,50,0,0,20,10,0,false
+1464d278-38bd-4ca0-8ccf-4d819f9e1b69,Grapefruit,50,150,0,80,0,0,false
+d0540d57-4a02-44d2-be08-f9cdeaca8cc5,dried apricots,170,40,0,5,0,0,false
+d001ec5c-2adc-4473-ac1f-53ffb4afd73f,Dried Fruit,180,20,0,5,0,0,false
+22b4662e-ad48-4453-94b6-e165ee965414,praline,200,0,0,10,0,120,false
+d58d275c-db6e-45cb-a5ce-7a13845e13f8,Nori,0,0,0,0,0,0,false
+babb4344-c011-46c2-8df9-492ee99e7376,S'mores,0,0,0,0,0,0,false
+ecc9a5b2-1a58-4ad9-8c4c-628278bb3295,Wax,0,0,0,0,0,100,false
+4cf78d92-7310-4d0b-bfca-ca4dc401eb96,oysters,0,0,80,0,180,0,false
+e0109595-2ecf-49b2-823e-99bf9cf22715,Gravy,0,0,80,0,180,50,false
+fc8fa2c7-1ed1-411d-84cb-a3c6cebbd1da,hemp rope,0,0,0,10,0,0,false
+5080952f-502d-4cad-b8fe-c1e2b450d40f,Ale,50,30,0,60,0,0,false
+4724aabe-e40c-451c-bf98-d1214e30821e,Clover,80,0,0,0,0,0,false
+f068d1de-66ae-4664-b3e9-8e1f2f20c94a,Milky,100,0,0,0,10,50,false
+cf559317-ff5e-4c40-a1e4-e089ca711500,Baking Spices,100,0,0,30,0,0,false
+26617579-c436-4ef9-a542-dc3d60e8e2ba,Green Grape,0,0,0,0,0,0,false
+8211c64f-c01b-4892-bf16-58f34c13570d,Sweetness,0,0,0,0,0,0,false
+a0afbeb1-d999-4011-8255-1ad8919c29d2,Oily,0,0,0,0,0,0,true
+5a3a0014-f325-42f7-82f2-c283188a217d,Thin,0,0,0,0,0,0,true
+6ee17760-9f4d-4159-84b1-403eb4ba1f08,Vegetal,0,0,0,0,0,0,false
+5f5048f6-a9d3-45f2-8e79-83a334a08360,Watery,0,0,0,0,0,0,true
+4a2f4591-8b62-43ac-9759-6c05b80d64ec,diesel oil,0,0,0,0,0,0,false
+d9992ce8-5532-4839-9fb9-16bbcbd08940,Dimethyl sulfide,0,0,0,0,0,0,false
+c913433a-934e-4ce7-b1c4-216fd58fabc1,Smooth,0,0,0,0,0,0,true
+2c27a72a-c66f-4424-8f12-73bd179300d0,marsh gas,0,0,0,0,0,0,false
+4a90332c-8a4e-4e8b-992a-46723ecb9775,Butterscotch,0,0,0,0,0,0,false
+4a7bb483-da73-43b1-93ad-0ea1abab5896,green leaves,0,0,0,20,0,0,false
+4aef642c-75ff-4a09-b19c-0c24fb79d9ac,Chalk,0,0,0,20,0,0,false
+d53e5a9a-1f64-4858-9bcd-0f67a14c70a1,Metallic,0,0,50,50,0,0,true
+28f3f9c5-9709-4ecc-92cd-39bc63be2d37,fresh tobacco,0,0,0,100,50,0,false
+81c9c20c-fee2-42bb-8375-7c73b2b05fe2,Medicinal,0,0,0,100,0,0,false
+2a778acf-3fce-4b46-b165-773e8867010d,Burnt,0,0,0,150,0,0,false
+50a11aa6-9a6d-4376-ab5a-b5af7484066b,burnt sticks,0,0,0,150,0,0,false
+916cfa85-d66f-449b-a508-b3a9e3806cde,Hazelnut,90,0,0,30,0,100,false
+4585aaed-e6fa-46ce-a492-30d84658d188,jam,200,30,0,5,0,10,false
+6e626b29-9710-4b99-8768-1283e71ba740,Barnyard,0,0,0,0,0,0,false
+32977d22-6214-43ec-8350-397a5cf4e902,Fruit,0,0,0,0,0,0,false
+d0c78e2b-6f66-4bea-a7ca-385f4608fc9e,Corn Husk,0,0,0,0,0,0,false
+d0d4dcc1-140f-4322-8b6a-d69d71343c33,Characterless,0,0,0,0,0,0,false
+8a7c4c3b-48f6-4b16-9885-073f422b6fd0,Fishing Nets,0,0,0,0,0,0,false
+30825c2a-c88d-432e-8f3e-f3125a92ab3f,Sea Shells,0,0,100,0,50,0,false
+43c444ef-5bcd-4d48-a907-d7e684288efe,Match Box,0,0,0,0,0,0,false
+24d4e6e7-e94e-442a-90ff-d73157b7d6bb,Citric Acid,0,210,0,0,0,0,false
+fd12982d-68fc-41de-8dab-4706ffcef982,Garlic,0,0,0,10,50,0,false
+5128fd15-6175-43ec-9a66-1c69d6af265f,Yeasty,0,20,0,40,50,0,false
+76dcdc88-e94d-490c-8388-4f7823dfd69b,Alkaline,0,0,0,50,0,0,false
+b36bff8a-f604-4c0b-9995-5b399da9f3fe,Musty,0,0,0,70,0,0,false
+d5225ca2-1267-4cc8-a78c-32ff52d7c03d,Eucalyptus,0,0,0,70,0,0,false
+a01cbae8-9cab-4290-a494-e760b15a200a,Bitter Almond,0,0,0,150,0,50,false
+2b1c591d-ea7a-4568-849c-18677c6780e3,Blueberry,150,50,0,5,0,0,false
+ba4dd4b6-6d47-4ce3-8c16-fe381b4be3cc,rice pudding,180,0,0,0,0,50,false
+dbb315e0-2d67-4417-88c4-3d2729f5076a,Prune,180,30,0,10,0,0,false
+bc854f73-b577-4f33-8bb0-72428d65a87a,Caramel,200,0,0,20,0,10,false
+aac7a98a-e891-4582-b9b8-6967f506439a,Smoked Meat,0,0,0,0,0,0,false
+5c3b2494-9d12-4817-bb86-e12481ed6bf9,Toasted Cereal,0,0,0,0,0,0,false
+14f55234-df38-4bb7-a497-e2be80392fc4,starch,0,0,0,0,0,0,false
+9651e296-a339-4be4-a1b1-2a6cb73f2700,Floral Sweetness,0,0,0,0,0,0,false
+a211b5da-50c2-4cf8-941e-e6585467ed0b,Asparagus,0,0,0,40,60,0,false
+d25777a3-1ddd-47a4-9461-d879ec13dc57,Oak,0,0,0,50,0,0,false
+243b98cf-8658-460e-b8e1-f73963f2481e,Leather,0,0,0,50,30,0,false
+27ae7989-7798-4b2f-be77-ee53adf886a0,Autolysed,0,0,0,60,80,0,false
+d489c8ad-380d-4f65-808e-551ead6aa6d2,Burn,0,0,0,100,0,0,true
+37603527-25e1-4ca5-a8a7-744eaef60906,tobacco ash,0,0,0,150,0,0,false
+0b12c7a7-4b3e-4c1f-a203-261f5ba3b207,Sweet Aromatic,200,0,0,0,0,0,false
+14cca5e0-13d5-4a7c-a2b3-690284997874,Berry Cobbler,0,0,0,0,0,0,false
+f5a51b9a-8580-49b5-a1f0-0aaa1c2b6302,Lavender,0,0,0,0,0,0,false
+0b749ffd-2222-4c81-bf45-37f5a177b21b,Sweetened Malt,0,0,0,0,0,0,false
+f4f46d8d-27a6-43b5-9f26-82e2442db906,Bread,0,0,0,0,0,0,false
+970fff5d-5f23-4a99-a4de-9ef9ff164da8,Rich,0,0,0,0,0,0,false
+c5c68075-3a82-4fba-a167-6d5b251a30fd,burnt rubber,0,0,0,0,0,0,false
+ae8f4a8c-dab2-4644-a878-05d0db8516eb,Clean,0,0,0,0,0,0,false
+afccecf7-aa68-48aa-a865-f10c009b2a69,cardboard,0,0,0,30,0,0,false
+6a9e6469-35ad-4b88-8d1f-b89b1bc0ec4a,Spinach,0,0,0,30,20,0,false
+6346ef8f-3b66-46a3-a4bc-e00855eb0af3,Compost,0,0,0,80,0,0,false
+85d8dca3-3d0b-40ed-af33-f9f77470c751,turnips,10,0,0,20,10,0,false
+28a20a38-1a4f-4996-9099-b2534f52c39a,Aniseed,100,0,0,20,0,0,false
+ac8a2d74-e1e8-41fb-9a05-e07c464269ba,Pear,140,30,0,5,0,0,false
+0297c139-fdb1-4fcb-aa29-5dabc4e0df39,Apricot,170,40,0,5,0,0,false
+944933be-24a0-4b48-abdc-757a6a10e317,Creamy,0,0,0,0,0,0,true
+f7c6a779-284f-4fa2-b29c-041074b2e1f4,Vanilla Custard,0,0,0,0,0,0,false
+22422ada-1dfa-471c-9852-cc87093e4cf8,Salt,0,0,255,0,0,0,false
+c1847e28-c077-47dc-a446-c7dc6b01a8b0,Geraniol,0,0,0,0,0,0,false
+266b7240-d812-4b80-ace8-948ec6c0c7d4,bung cloth,0,0,0,0,0,0,false
+6325d87e-20ed-4833-9caa-64bf916ff9da,Yogurt,0,0,0,0,0,0,false
+7b7d4bb8-95a9-46ea-998c-6c4379060ce5,Mushroom,0,0,0,10,150,0,false
+af9ca954-96fb-4a5d-8ce7-467e9e30de4d,Puckering,0,180,0,100,0,0,false
+d54925b8-bec7-41f7-90a1-2db750eede2b,Chamomile,80,0,0,10,0,0,false
+312461fa-ff58-4a91-8d59-b4be6b491cfc,parma violets,100,0,0,0,0,0,false
+517e3534-7a45-4a6d-91f2-ca3648f58dd7,Plum,150,40,0,10,0,0,false
+ed30e7a0-7618-4cba-b3dc-450b45a3139c,Green Apple,0,0,0,0,0,0,false
+ec7bba4c-e2ab-430e-9526-60899d4c80d7,Plantain,0,0,0,0,0,0,false
+19e9d09b-b9fa-4793-9db5-bc81daa8d712,Vanilla Cream,0,0,0,0,0,0,false
+28401e27-fc0e-4ee1-9350-729b5815cc14,Cereal,0,0,0,0,0,0,false
+8ed83c18-eb85-4c1e-8ac2-33ef938cba51,Pipe Tobacco,0,0,0,0,0,0,false
+498614aa-2835-478e-8611-fbf21e1c73fe,Flan,0,0,0,0,0,0,false
+ef60d320-55a8-4e19-8d68-78db85a6ff09,Buttered Toffee,0,0,0,0,0,0,false
+7eff69d2-ba3a-44f0-b4d9-b51972993c0c,Tobacco Leaf,0,0,0,0,0,0,false
+b6830c02-83d2-4a93-8841-c4fe26c4072a,tea pots,0,0,0,0,0,0,false
+3a6fe5cc-e898-44e7-bcd5-b62017e2d41e,Dark Green,0,0,0,30,0,0,false
+0c9e9258-58d5-481a-9589-d7a38774adfd,Wet Dog,0,0,0,50,0,0,false
+7bfc0981-6232-4163-9fcf-0e522023442f,Peas,50,0,0,10,30,0,false
+beaa1369-a007-4718-9219-334186353bc1,Toffee,210,0,0,5,0,20,false
+f2bc382d-999c-4245-9f11-a666c9bd5ef7,Clover Honey,230,10,0,5,10,10,false
+8c549068-abd8-48ad-be0c-5083f9902594,Straw,0,0,0,0,0,0,false
+8823dc0e-51f5-4307-9dd8-58a6b794cce1,Gingerbread,0,0,0,0,0,0,false
+06911415-dbb1-4437-820b-1823c8eeecfe,Stone Fruit,0,0,0,0,0,0,false
+530c8e6e-6554-4a89-8ef4-1e18dd8379e2,carbolic,0,0,0,0,0,0,false
+7abbbcf7-7606-47da-a145-e578ab92c107,Isoamyl acetate,0,0,0,0,0,0,false
+8e840324-09fd-4901-af9f-fbf14fe45108,bonfire,0,0,0,100,0,0,false
+d7fa6277-1f2e-4a85-bc65-27ee4e1f237b,Apple,150,50,0,10,0,0,false
+a86008f2-0256-46bf-a8f9-9deaf35826d4,Creme Caramel,200,0,0,10,0,50,false
+43770b37-9351-4073-ad24-4d2447446d6e,Velvety,0,0,0,0,0,0,true
+95033dfd-2f00-4413-982d-f58cdae58ad8,Candy Corn,0,0,0,0,0,0,false
+65ae7c9a-25e3-491c-bf3b-a110db32a8c3,Banana Candy,0,0,0,0,0,0,false
+6664b2fc-a406-4e17-9168-1ffa36f11937,Minerality,0,0,0,0,0,0,false
+4e412abd-92b4-4d02-8a6a-278e223905b9,carbide,0,0,0,0,0,0,false
+ef27136c-b5dc-4953-8bce-d2f73072ed63,Sour,0,220,0,0,0,0,false
+21c19ab8-f8f9-4557-8286-3a2fad943f8c,ink,0,0,0,0,0,0,false
+afcff1eb-02a9-454b-9ef8-1c57c00ab782,mown hay,0,0,0,20,0,0,false
+2059c63e-0619-462b-a310-19f489a6ba7a,Sandalwood,0,0,0,40,0,0,false
+f81785c7-5c01-4b09-8215-1691eb96ddae,cedar,0,0,0,40,0,0,false
+4acc3e4e-c8a8-4664-8dbe-fa5c2ee1e295,Allspice,80,0,0,30,0,0,false
+b7dbb78d-0160-4df3-9360-0a578dd3365b,Cream,100,0,0,0,10,200,false
+f4be6cbc-b54d-491d-b0d3-1556ae0cd033,Acaccia,120,0,0,0,0,0,false
+501f5387-910c-4914-be73-a89702f42337,stewed apple,130,40,0,5,0,0,false
+567df5a9-1c25-4a09-befa-937f19b50ed9,Cherry Cordial,0,0,0,0,0,0,false
+78269e64-14b2-4039-98a5-391a7be3a811,old gym shoes,0,0,0,50,0,0,false
+c690039d-fd42-4395-bab0-bf1118778a25,Astringent,0,0,0,80,0,0,true
+f6b2007c-298e-471b-bccc-329a2d1ebd06,burnt matches,0,0,0,80,0,0,false
+91bdf53e-8d88-4eec-8b3b-11df2b97fc2b,Baked Potato,20,0,0,0,40,0,false
+5b00194c-a99d-4028-9188-15ba5be36671,Lager,50,20,0,40,0,0,false
+e05960b0-296a-4c9a-bfef-7748e925ff7d,Peach,180,30,0,5,0,0,false
+fdcc098d-917b-4d0d-b090-bef21c40cb0f,Brine,0,0,0,0,0,0,false
+6fe87ff5-90f7-469c-8445-628be07412c3,Buttercream Frosting,0,0,0,0,0,0,false
+b3b7950b-bfa0-44c9-8286-2d6a9c36edea,Pencil Shavings,0,0,0,0,0,0,false
+f1d02dad-5b76-45b5-9696-d0e3c866a7fd,Earthy Grain,0,0,0,0,0,0,false
+f27a2794-70ab-4d66-bff1-ee30e0c01627,Full-Bodied,0,0,0,0,0,0,true
+685cebb7-43c6-4c7b-915e-252fd8986877,Plastic,0,0,0,0,0,0,false
+e7cefc9b-4d8e-40db-9992-60e7de236df4,Strawberry Shortcake,0,0,0,0,0,0,false
+229e7771-141a-478d-b5fa-f6e595a28c5f,Cherry Syrup,0,0,0,0,0,0,false
+a6f42941-1f3b-449b-84ff-ae3780ba772a,Vanilla Taffy,0,0,0,0,0,0,false
+0a0f0127-3340-44b1-97e9-fc7544a27a81,Vanilla Frosting,0,0,0,0,0,0,false
+77f3c869-243b-4248-be2d-727d8b455cb0,Cinnamon Spice,0,0,0,0,0,0,false
+5874cf40-c33c-4590-afed-f5e81de4759d,Powdery,0,0,0,0,0,0,true
+09dec21e-0442-470c-9318-d97b7efbbe62,Savory,0,0,0,0,0,0,false
+86af3a89-476d-4d2b-b916-87e0caa34ef1,Rye,0,0,0,0,0,0,false
+35a74c99-45d0-475c-a2a6-a19fc4ea87c0,Orange Zest,0,0,0,0,0,0,false
+077ff5ef-af66-4ba0-a0a8-a7f16caac031,bog myrtle,0,0,0,40,0,0,false
+c1c72ed8-3c66-4436-895d-b3074cdde400,Yeast,0,20,0,40,50,0,false
+4e364609-a59c-4c14-b388-61726374174f,leather upholstery,0,0,0,50,30,0,false
+9a348003-bc3b-4242-a23b-869eda8f246b,Red Pepper,0,0,0,70,0,0,false
+f1fe9685-d8a2-495c-9a86-411ba9146ba8,Olive,0,0,50,100,20,80,false
+eaa90f58-704b-4c0a-ba9e-174484d4a9f2,Grain,20,0,0,20,10,0,false
+9a18f4dc-a18a-4feb-9d13-8686825ea613,Fennel,50,0,0,20,0,0,false
+5f5c1962-c205-428e-b79b-75d4f6730179,sponge,100,0,0,0,0,30,false
+dada34ab-c3e0-4da2-8f16-70af74b01d91,Cinnamon,100,0,0,40,0,0,false
+8311c794-7b5c-499b-bea6-4d8d6ef8bb65,Melon,160,20,0,5,0,0,false
+2a00bd2d-4e35-49c3-92be-0dfc3606102e,Peanut Butter,0,0,0,0,0,0,false
+0775d814-30fd-415a-9c39-d79c9f0547ee,Chocolate Covered Raisins,0,0,0,0,0,0,false
+6f545d2b-e0f2-48e6-bf5c-b6cb1af67053,Charcoal,0,0,0,0,0,0,false
+8012185e-1ffc-4619-9acb-e7ed9ad4ee22,Chewy,0,0,0,0,0,0,true
+6d8fdfa8-7c22-43cd-83ac-64afd101564b,Slate,0,0,0,0,0,0,false
+b34037b9-b7bd-4e47-908d-6e7c4076f7e6,cordite,0,0,0,0,0,0,false
+c72b822b-a788-45e0-9f58-8862e0fc4fda,Butyric,0,0,0,0,0,0,false
+4ddbd0e8-a8ca-4e66-816c-f2fe03f160de,candlewax,0,0,0,0,0,0,false
+5098490a-3199-4a88-b536-11f6b3f3964a,mulch,0,0,0,30,0,0,false
+3bf1f0d0-73e1-41d4-a9a3-00638d07480e,Corn grits,10,0,0,5,10,0,false
+c6ce77e2-3271-455e-9160-7951254df5e1,Diacetyl,50,0,0,0,0,120,false
+8e53edcb-7ed4-4e27-86d6-802fd0f3eb7a,Guava,160,40,0,10,0,0,false
+80a15157-f9ed-4578-a2d3-8319e2053c2c,Cream Soda,180,0,0,0,0,0,false
+a7d99951-277a-4517-a227-673d95a1eeff,Milk Chocolate,180,0,0,20,10,80,false
+93c9aef9-29ad-4ac0-8a71-71c2f92dff1f,Raisin,200,20,0,5,0,0,false
+91813a49-79d1-4141-9678-3bea3a0e0189,Grilled Lemons,0,0,0,0,0,0,false
+fd681bb5-cd78-42a1-8dc6-3d2d41fc0945,Salty,0,0,0,0,0,0,false
+13e78195-9ef8-4571-afa0-1135c381bf7e,Citrus Peel,0,0,0,0,0,0,false
+2207c94b-fea4-4678-bbfc-327cd6346afb,Tannins,0,0,0,0,0,0,true
+3c7d41ac-ea4b-4c96-8268-463e05b3c362,Dill,0,0,0,20,0,0,false
+6dca097b-0ac6-4549-97a9-f823fe68c90c,Forest floor,0,0,0,60,40,0,false
+e5acc72f-da1f-4321-bd3d-1ef447d5ad30,Mashed Potato,10,0,0,0,30,10,false
+fd5b8cdc-7f46-48d7-9ed6-4757f6fbe8be,porridge,50,0,0,0,10,0,false
+823f449b-1da8-49b2-869f-611e266757cf,heather flowers,50,0,0,10,0,0,false
+809f18c7-f792-4eee-903f-6e14fff2b683,Bitter Chocolate,50,10,0,180,30,70,false
+551f2d77-e908-45c6-8cc5-5acfb2bcc32b,Coconut,100,0,0,5,0,80,false
+4d5b29a6-1486-4f39-8915-38eb0f837e38,Sweet Cream,0,0,0,0,0,0,false
+b84f6eab-eadc-4003-b2d4-fa3f1d4b2fad,Vanilla Bean,0,0,0,0,0,0,false
+71164d66-962a-48f3-bf2d-16b1a7775859,Sulfur,0,0,0,0,0,0,false
+8207943d-0b35-4b07-b07d-7c9a5e50f207,Maraschino Cherry,0,0,0,0,0,0,false
+123a2a9c-d0b0-4c96-945a-dac5d79da130,Ground Pepper,0,0,0,0,0,0,false
+4834e2ea-154f-440b-9507-4b25cf9c20b4,Caramel Corn,0,0,0,0,0,0,false
+3f4661ec-8af4-4be9-8cc7-d0a1ffe67e38,Cured Leather,0,0,0,0,0,0,false
+55553f50-c7d1-45fe-93ba-053bc42005f0,Clay Pot,0,0,0,0,0,0,false
+ec9a3538-672a-462d-a6b9-2bc8e455c99a,Orange Peel,0,0,0,0,0,0,false
+10acf7e8-20c2-41f8-b236-386a64d7e822,brackish,0,0,80,0,0,0,false
+a44ea319-ab41-4596-bf4a-e150d0e0b447,Sage,0,0,0,40,0,0,false
+58be39d0-7176-482e-8341-2b63059a14f8,Raspberry,130,70,0,10,0,0,false
+edf2d7ff-3e09-4908-b703-feeed9d99b77,Treacle,220,0,0,30,0,0,false
+7d9c4b9f-5f84-4214-bc21-19fe24c2b2a8,Candied Apricot,0,0,0,0,0,0,false
+4178fd7c-853b-4d6b-a6b3-55be594f82e5,Vibrant,0,0,0,0,0,0,false
+dad2e157-5d4c-482a-aff5-fce39762b92d,Warm,0,0,0,0,0,0,true
+a4af3717-3520-477d-be75-de209acd9c29,Plastic Bucket,0,0,0,0,0,0,false
+4dc6323c-f1ef-4f11-b84c-1db3575dba52,Cooking Oil,0,0,0,0,0,200,false
+d863382c-8bd7-4af3-9c4a-09fddb981d7e,Black Cherry,140,60,0,15,0,0,false
+36d26b0c-68f5-44c7-9747-859222383121,Red Plum,150,50,0,10,0,0,false
+02f95012-d3f8-4375-a872-8eb1c5780180,Vanilla,180,0,0,5,0,5,false
+5cc54246-380d-40cd-86e7-4d5275952a92,Sugar,0,0,0,0,0,0,false
+8fee066b-ca7b-4bc7-9b07-301ab1fd0c7a,Bittersweet,0,0,0,0,0,0,false
+0ff4efba-5d69-4423-a879-ac64d375132b,shoe polish,0,0,0,0,0,0,false
+38b3c6de-0d83-4910-81b8-b65294fb7f0f,new tires,0,0,0,0,0,0,false
+be2a79b6-521d-45c6-b7ee-915ba8688106,Creosote,0,0,0,0,0,0,false
+3e3b655b-22b5-4223-8295-2b1d518df5a6,Chlorophenol,0,0,0,0,0,0,false
+f910e201-5a6e-4628-8585-7b37112b7f83,Resin,0,0,0,50,0,0,false
+297f984c-b753-4527-8f34-36af1ed06f67,Drying,0,0,0,80,0,0,true
+bc9ef70c-4871-40f3-9876-2d2dc3a419c7,Lapsang Souchong,0,0,0,120,0,0,false
+32257816-0e56-4a51-895e-24bfaa68665c,Skunky,0,0,0,150,0,0,false
+18c5da3a-881a-43d8-bc52-c046457a8990,Iris,80,0,0,0,0,0,false
+ba65a7a6-24a9-451a-8fd9-598e4cabbffa,Tropical Fruit,160,40,0,5,0,0,false
+b40b6f6e-5092-4673-ab50-e31afffad215,Maple,220,0,0,10,0,0,false
+11dfbcac-12b8-4b8f-ac6d-df908ec8fef1,Honey,230,10,0,5,10,10,false
+176b1f7e-a57a-4da5-be9a-4b71b5be8cb3,Ham,0,0,0,0,0,0,false
+661feb42-8137-4dce-98b6-e9b380e5e1ca,Raspberry Jam,0,0,0,0,0,0,false
+08fef5f0-b85f-4f5f-a2dc-6599ac522de9,Hen Mash,0,0,0,0,0,0,false
+a5a6ae92-0c2d-41be-83c7-c05de8f16aaf,Golden Raisin,0,0,0,0,0,0,false
+c87422ae-7252-42f9-a868-77cccf77a555,green tomatoes,0,80,0,20,0,0,false
+00df4e69-706a-488f-b1f3-f4af4c8a65e3,Tart,0,150,0,30,0,0,false
+f37d7d82-a316-4275-a8b1-43bc451c4d84,birchy,0,0,0,30,0,0,false
+1034a888-ce25-4421-b7a0-22aa07f38cdd,Under-Ripe,0,80,0,40,0,0,false
+7e285cdf-c7e8-4be8-adae-ba48bf763c10,burnt toast,0,0,0,100,20,0,false
+e0655918-fab8-4aa3-bbba-c59c84eeb89e,dried hops,0,0,0,200,0,0,false
+9c4c3efa-d5fe-436f-837d-b55d4b9ba830,Bitter,0,0,0,255,0,0,false
+ac48c759-1480-4941-8ec0-44cbc1c5ec30,Buttered Rum,0,0,0,0,0,0,false
+8ca937ba-aa0c-45f3-accc-f475e6fe762f,Light Oak,0,0,0,0,0,0,false
+47ca120f-1b32-4054-a34a-f5609e158bdf,Gorse,50,0,0,10,0,0,false
+74988b46-8914-412a-b221-d3e892784077,Sun Dried Tomato,100,40,0,20,150,0,false
+427faea9-f188-414d-af5e-3952e6e9d9b7,Five Spice,100,0,0,50,0,0,false
+355eaca0-deae-4c9a-bf59-c7b298236ebe,Pineapple,170,90,0,5,0,0,false
+1dae26b5-b3bd-42b7-ab1c-ff25fef238db,Strawberry,190,40,0,5,0,0,false
+2eab5a9d-cb71-40c7-92ca-2a55ae05093b,Salinity,0,0,0,0,0,0,false
+9508430c-065f-45bd-8be7-bdfe3c561c67,Toasted Almonds,0,0,0,0,0,0,false
+0248ebc7-8f92-47c1-a18a-c7ea2cc506fe,Apricot Jam,0,0,0,0,0,0,false
+f76a0c14-a7e1-4b57-9bc5-0c1e34ae900e,Mouthcoating,0,0,0,0,0,150,true
+e05492d3-889a-40fd-ae9f-a19c180534d5,Iodine,0,0,0,0,0,0,false
+d5301d7a-99f2-45bc-a4a1-ce8252a5a00b,Petroleum,0,0,0,0,0,0,false
+6d40c4be-2369-4136-8d07-dac52d0ed993,Meaty,0,0,50,0,150,80,false
+3fe86238-7793-424d-b1be-15fc00bf7b3f,Parsley,0,0,0,10,0,0,false
+7e2af7d2-7a0b-4e34-9c75-8fd7a498d16a,Hibiscus,100,50,0,20,0,0,false
+dcc8c2f6-6eff-408f-aa8c-fe1f3cc5b604,Vanillin,180,0,0,5,0,5,false
+cbdd0881-1c06-4c64-be58-5d183f1f83cd,Fudge,220,0,0,0,0,80,false
+b0878db6-26ef-4d93-9caf-3160a2cebb58,Oatmeal,0,0,0,0,0,0,false
+2fe3b555-99c4-4973-b8fd-72c73dce19be,Red Berries,0,0,0,0,0,0,false
+bdbd9f02-04cb-43ae-99ae-725e64e3c27c,Tea,0,0,0,0,0,0,false
+646e9771-fc05-4a9e-8dbb-c4ed3dfc2fe3,Turpentine,0,0,0,0,0,0,false
+f58f7d06-a5e6-4099-89f4-1bc22095121a,Granny Smith Apples,0,0,0,0,0,0,false
+67621725-bef0-482a-8463-bcf017d0d270,Mineral Oil,0,0,0,0,0,0,false
+5e94fd11-ddb1-4d4f-8ea7-0c99b9099256,Coffee,20,10,0,150,40,10,false
+5f7885ac-a862-457b-ba69-539422be015c,Bergamot,80,100,0,40,0,0,false
+87aeafdc-9ec6-4835-ad09-9fbf7255d481,Overripe,100,80,0,0,0,0,false
+909fdecf-d0ae-410e-87a3-329cd2e6cee9,soft fruit,150,40,0,5,0,0,false
+ce651093-462d-4849-bd78-064e25667953,Orange,160,60,0,10,0,0,false
+b397e151-24e9-4641-9daa-39c08c7a5371,Muscatel,200,10,0,5,0,0,false
+7ca0c9a5-0858-4261-b06d-8cc54f33331d,Florist Shop,0,0,0,0,0,0,false
+3ca95f7f-a733-4957-aaf5-a6e14413b53b,Raw Dough,0,0,0,0,0,0,false
+a5d3dedc-5a34-47e1-a2c1-86426e065532,Mesquite Smoke,0,0,0,0,0,0,false
+4886fda6-fd2e-4c06-b204-34f32e9d46b4,Dark Cocoa,0,0,0,0,0,0,false
+3c24c131-50bd-4089-86e0-d3dbc3b6f508,Carbolic Soap,0,0,0,0,0,0,false
+ec0c5c9c-1c8a-41b6-8373-6bb22115e75e,turf,0,0,0,50,0,0,false
+e2e13dcc-9a7a-4539-8301-7214b2ad10c4,Hop Oil,0,0,0,200,0,0,false
+ad712b8f-7eb1-4af2-ba13-14976783d5e7,Osmanthus,100,0,0,5,0,0,false
+429d3e4b-44f9-4c5a-945c-6dc69b78ab98,Simple Syrup,0,0,0,0,0,0,false
+6822b9fe-9908-423d-9177-b11f6fa20ec4,Parsnip,0,0,0,0,0,0,false
+d027e50a-5dd5-419e-91cc-6275aac8f77f,Pie Crust,0,0,0,0,0,0,false
+f63efbdf-acde-4f20-97c0-bbfcb12bd316,Smoked Fish,0,0,0,0,0,0,false
+1138aa55-01d6-4e3b-a35f-f0f944cfa32f,Candied Pecan,0,0,0,0,0,0,false
+4862246a-246d-485d-bc9b-15bda4a697fd,Mellow Spice,0,0,0,0,0,0,false
+79d8ee4a-24bd-4f53-aa66-948ffe173a20,Striking match,0,0,0,0,0,0,false
+8528a4a2-5042-4af7-b6d4-cee3b9547d6d,linen,0,0,0,0,0,0,false
+deb05828-2046-4417-a6b1-2ada5f9499b8,Peppercorn,0,0,0,0,0,0,false
+d12671d8-d24d-41f8-be00-58ec01565a56,Fresh Peat,0,0,0,100,0,0,false
+32e10641-05d0-49c2-80d1-273e7010d789,coffee grounds,0,0,0,200,50,0,false
+61c33115-f116-4f19-9ed9-80d9197e57a8,Lime,10,190,0,15,0,0,false
+2ae76de2-5a5a-4983-9454-26cc50cc1656,Chrysantemum,50,0,0,20,0,0,false
+20b768eb-7edd-43f0-b9c6-45e823d4bef6,Lavendar,100,0,0,10,0,0,false
+4c4ae008-09e2-4fec-941b-9fce2432ab1e,Coconut Oil,0,0,0,0,0,0,false
+40022cdf-ccf5-4c25-90e5-16816ea28ac4,Candied Almond,0,0,0,0,0,0,false
+ece0bdcf-920b-4a2f-80e7-f2b91656d2f1,Dark Cherry,0,0,0,0,0,0,false
+f0b7c889-7c15-4f98-b0d0-c41489721774,Peppery,0,0,0,0,0,0,false
+dac452d0-05ea-4f10-a942-f799a6f91576,Baked Bread,0,0,0,0,0,0,false
+d651df5b-3b6d-4ebf-8c39-2e49fad0c539,Isovaleric,0,0,0,0,0,0,false
+851a7d57-5f3a-4da6-87b4-7365574d1e3d,Dry,0,0,0,0,0,0,true
+d08d9e65-1b0f-478d-a5b0-65a5e69862b0,Oak Tannins,0,0,0,0,0,0,false
+111d39b1-775f-4239-82bd-3e7aa157a5aa,Black Pepper,0,0,0,80,0,0,false
+96fe9aba-73ba-4590-8521-7fcbbb9329d5,Peony,70,0,0,0,0,0,false
+fa64233c-3f1c-438c-906b-293184288cfa,Blackcurrant,100,80,0,30,0,0,false
+e3f1ffe9-23df-417b-a39f-094baff41fac,Star Anise,120,0,0,40,0,0,false
+06463773-6007-428d-aa23-5675166242ad,Chocolate,120,10,0,80,20,50,false
+ff14771b-9436-4a75-9b4b-63aa29ce8ffd,fruit salad,180,30,0,5,0,0,false
+97f99c3d-26d3-4915-a073-1b42af23a527,liquorice,180,0,0,70,0,0,false
+0ded0d12-8a20-4c67-a539-47ecbe33f1a0,Peanut Brittle,0,0,0,0,0,0,false
+d9f8a7f9-4009-49db-8950-b81691dcbefe,Pecan Pie,0,0,0,0,0,0,false
+4fc73fdd-fd7b-426e-89c2-82477c742d9a,Sherry,0,0,0,0,0,0,false
+ea1a1a7d-bd11-4c14-9d61-8e89333a66b0,Nutty,0,0,0,0,0,0,false
+f7b9025b-0c8e-44ef-8162-a4c89fc4fca1,Green Tea,0,0,0,0,0,0,false
+7f57acf3-0ea7-4458-a4a8-6d6b190709cd,cork,0,0,0,10,0,0,false
+ccdbbec9-08e6-467e-97ce-537cc9ba6264,Cattle Cake,0,0,0,10,0,0,false
+ab87082f-9c87-4135-9417-7b574cbbe6ec,fir tree,0,0,0,40,0,0,false
+ef163a4f-eef1-48f7-865f-46fc60633b42,Peat Reek,0,0,0,180,0,0,false
+e9f23943-5ad1-4364-bcd1-76af22d84e8b,Onion,30,0,0,10,60,0,false
+7ae3722f-464c-4fbe-8b29-7eaec796f17a,Ginger,30,0,0,60,0,0,false
+d25b610d-8b2a-4f91-addf-83dec7a40fab,red wine,50,60,0,40,0,0,false
+e730ee5e-21a4-4189-a543-dcbf376b84fd,Cardamom,80,0,0,30,0,0,false
+88f6e3c8-90f7-4601-9f51-317816c03cd9,Grape,180,20,0,5,0,0,false
+2d76cc39-d80c-4963-8ac0-e9cafac8f654,Iron,0,0,0,0,0,0,false
+b2dea0a7-9639-4b13-8470-a5f5c63ad6f6,Buttered Croissant,0,0,0,0,0,0,false
+9c29a499-9635-433a-83ec-03db782a537b,Candied Corn,0,0,0,0,0,0,false
+f8177ef0-aa3d-4546-83c5-d305ebf9842d,Red Grape,0,0,0,0,0,0,false
+a79940a7-bad1-4d6f-b3ca-094f4c77de7a,Melony,0,0,0,0,0,0,false
+2648c448-2d42-491a-bd01-c677098ea6a0,Cayenne,0,0,0,0,0,0,false
+008d9278-2ff8-4ba9-b93c-67bd5e24f482,mousey,0,50,0,0,0,0,false
+ef442afe-cf21-4811-be37-5040f3335fcc,Isodoform,0,0,0,0,0,0,false
+b1938922-325e-4a44-b737-9e406cac992f,Sourdough,0,100,0,0,0,0,false
+7de915fc-d40f-4c6c-a8ed-2750024ec974,Bamboo,0,0,0,10,0,0,false
+8768172f-8e78-44f7-bf18-83f3257f4614,Musty Cardboard,0,0,0,30,0,0,false
+e4acd1f7-6748-424c-b357-2b1adb44cfa8,"Brown, Roast",0,0,0,80,60,0,false
+7211d1a6-7b77-4105-92b4-77ab5b1a40af,Dry-hop,0,0,0,180,0,0,false
+a09226ad-875e-4278-bf22-cb9f80a79413,soda,50,50,0,0,0,0,false
+02d50c03-9aa9-4d3f-8931-ca3062bc7fbd,Peanut,50,0,10,30,50,150,false
+ff36c753-0091-418b-8812-08aa9d4c1f37,Red Beet,80,0,0,10,10,0,false
+693ec97d-3625-4915-9ee4-5ff737c23d0a,Blackberry,140,60,0,10,0,0,false
+0db66d0f-4090-41e7-a9dc-e1717fdca17e,Candied Orange,0,0,0,0,0,0,false
+372cd391-7063-466c-94ae-4d829723e263,Damp Wood,0,0,0,0,0,0,false
+104438b0-ac53-4427-842e-b2668d0cd7b9,Toasted Marshmallow,0,0,0,0,0,0,false
+046bb7cc-e7f7-40ac-98d4-ba20f5570ba4,Tarragon,0,0,0,0,0,0,false
+341a6565-6f18-43f5-8381-3a09f16dcd9b,Marshmallow,0,0,0,0,0,0,false
+6b01a18d-732b-440a-b77d-cbcdd9305e5e,Smoked Salmon,0,0,120,0,180,100,false
+56a69bf0-b00c-42a2-a7c8-e94c73756239,Acetic Acid,0,200,0,0,0,0,false
+ca291399-0003-4eff-827d-ee5c551f65f5,nail varnish remover,0,0,0,0,0,0,false
+dcf610ad-c482-4919-8d2c-45fcb71fcf64,Cooked,0,0,0,0,50,0,false
+8cb16c68-9dfd-4eb3-aa59-cd2b101498ef,White Pepper,0,0,0,60,0,0,false
+bd5b13aa-77e6-40a0-ab62-da52af6dafb6,Jalapeno,0,0,0,80,0,0,false
+e903f576-0f15-4c6a-ab41-0a9109b2afe8,Bread crust,50,0,0,30,20,0,false
+1fca0ca8-2c39-46c1-bfd0-4101ecf77278,Tropical,160,40,0,5,0,0,false
+b15904af-8098-40cc-acd8-99f9035b6a7a,Fruit Preserve,220,20,0,5,0,0,false
+be852cb4-e36a-4510-8a72-b699f3d06f30,Fruit Tea,0,0,0,0,0,0,false
+0c04abcf-34b3-49b7-8a6f-3ff6d79327b2,Burnt Sugar,0,0,0,0,0,0,false
+1a4d1aa8-26e5-4663-9362-b454d893c248,Madeira,0,0,0,0,0,0,false
+0eb6cb31-34c3-48ce-b4fd-543d174a62f7,Stale,0,0,0,50,0,0,false
+9966970b-283f-470d-8681-7e3df8f49f43,boiled corn,80,0,0,0,10,0,false
+4df6cfee-c987-4610-81cb-95de77f66aa1,Quince,120,60,0,10,0,0,false
+b3d338f6-49d8-4ff1-833c-e273a2be4a81,Sugary,255,0,0,0,0,0,false
+4a758259-62a6-4e22-8357-71e1dabf9077,Meringue,0,0,0,0,0,0,false
+134c755b-6557-4b83-ad83-5ca0a7ad2dd6,pencils,0,0,0,0,0,0,false
+b7dea31c-6011-41a9-a1c6-9639b881139d,Earthy Spice,0,0,0,0,0,0,false
+555254fc-5a52-45e8-bf39-2cf982c8f76e,Goaty,0,0,0,0,50,90,false
+a346c063-3a5e-4bf4-9f9c-f4e1f2b45db8,camphor,0,0,0,80,0,0,false
+cdc88b98-9b8f-4023-8a34-b29a4eb935a9,Acrid,0,0,0,200,0,0,false
+02704296-98f7-469f-82d8-655511507b7e,Sweet Corn,100,0,0,5,20,0,false
+31569a90-d93b-4ff8-a937-16c32990af42,Balsamic,100,150,0,10,0,0,false
+5dd5b459-5520-4937-9399-0a6558bc608f,Worty,120,0,0,20,10,0,false
+804201d5-bf97-4f08-817b-7e488282e521,Red Fruits,0,0,0,0,0,0,false
+d063e26b-cebb-48bb-9c94-28099aeb53a9,Toasted Nuts,0,0,0,0,0,0,false
+213cf976-cdc3-4c34-bc43-ea273bc33e3f,Anchovies,0,0,200,0,220,50,false
+c3749874-3873-45be-a874-fcc7dcf35fe0,Flat,0,0,0,0,0,0,false
+589a5dba-653c-4a4d-acc5-f11ad729e653,Linseed,0,0,0,0,0,0,false
+1689400c-68c6-404a-8e4a-c7bfe8e0b80e,lawn clippings,0,0,0,30,0,0,false
+7abb0f24-1c8e-4170-a7a1-b79362c22467,Beany,0,0,0,60,30,0,false
+dd2af110-63b2-49d0-8a02-083f4a8249f9,Phenolic,0,0,0,100,0,0,false
+7d8777e4-7455-46aa-82a4-9e24a4990a61,Beeswax,50,0,0,0,0,50,false
+268f68d5-562e-44a6-9834-eab6f28ae960,Dried Apricot,0,0,0,0,0,0,false
+3f91c1e4-85d5-40c7-ba7f-537bbbf4c471,Sea Spray,0,0,0,0,0,0,false
+e7dbce6e-bd09-43aa-bac4-8d3d5e33ca0f,Mince Pie,0,0,0,0,0,0,false
+fd72ff32-e6c0-4534-b7fe-56f4728faaf2,Pecan,0,0,0,0,0,0,false
+4c47166c-bbd4-4264-9f5b-dffde6268818,Acetaldehyde,0,0,0,0,0,0,false
+3f45a0dd-f136-432c-94a0-3277a3a47899,Papery,0,0,0,20,0,0,false
+ee2dfc15-3aa7-4d89-968e-78399e0f476d,Peapod,0,0,0,20,10,0,false
+ad370dae-0330-46d8-81ab-cedb5cda66b3,Spent Matches,0,0,0,50,0,0,false
+4da5a668-18a1-49ff-96f6-89eae03b0481,Cheese,20,30,30,10,80,100,false
+b99bae60-5d6f-4708-a2d9-4af6c6904d6e,marzipan,200,0,0,0,0,10,false
+e1cb6b6b-0bd4-476f-a751-b04c6979b23b,Cornbread,0,0,0,0,0,0,false
+22e1281b-2fd8-4970-9aa4-659babb61fc0,Amaro,0,0,0,0,0,0,false
+6fc75c30-97fb-487f-b00f-3f4fdd9f48c6,Apple Pie,0,0,0,0,0,0,false
+cf3e656d-e1f7-45b3-b703-33d1e9302db2,Wintergreen,0,0,0,0,0,0,false
+bcaae12e-5d7a-4649-b6a1-441b597e90ad,Vanilla Essence,0,0,0,0,0,0,false
+089b35d4-8d01-4b51-812b-e2ec2ac09d0e,Caprylic,0,0,0,0,0,0,false
+d3fe5905-4d2a-4fb5-abd6-d529bbb467d6,Fruity,0,0,0,0,0,0,false
+3c79cedc-a13c-472c-b719-d3b335ce83d7,Cat Pee,0,100,0,0,0,0,false
+d24ea986-9aeb-4c04-8d32-dd303592f03f,Scorched Plastic,0,0,0,0,0,0,false
+8bd3114f-075b-43e2-977d-4ab3bebc5c83,Potting Soil,0,0,0,20,0,0,false
+dc8ede81-5037-4b83-a894-5cf488155a57,Wet wood,0,0,0,30,0,0,false
+8c64a433-94ca-4473-87a9-b43ff78dc41e,Bovril,0,0,150,100,250,0,false
+26d1c531-03e1-4877-9156-9810a72e29ac,Tobacco,0,0,0,120,50,0,false
+13b3e8ff-eb2a-4344-8d3d-dacc5c643e7f,Roasted Nuts,50,0,10,60,40,100,false
+bd59bbdb-3413-4bf2-82da-a02c069d92cd,Violet,100,0,0,0,0,0,false
+3146399d-76f6-44b8-a1c0-1f84840767b2,Boysenberry,130,70,0,15,0,0,false
+e525447b-a52d-464c-a71a-84bb33f5a19e,Brown Sugar,220,0,0,0,0,0,false
+44aa5c4d-443c-4224-8a87-2b22a9ba1e15,Laquer,0,0,0,0,0,0,false
+775cedb1-c2c2-4751-901f-93581379847a,Red Apple,0,0,0,0,0,0,false
+2d48d3e0-ec64-4bde-80d4-6a866e852625,Young Oak,0,0,0,0,0,0,false
+80823e50-6aa5-4fa7-8f62-b663725289bc,Light,0,0,0,0,0,0,true
+2b886bd6-83f1-42fc-a733-8692ea3dbffc,oilskin,0,0,0,0,0,0,false
+e23e962b-51f7-4baa-8591-ecf448986cfd,gralloch,0,0,0,0,0,0,false
+d499c675-ae48-4ab7-b872-dd82b30190c7,boiled pork,0,0,50,0,180,80,false
+8edc1c9c-517b-407b-9764-e8786d0b82c8,Almond Oil,0,0,0,5,0,180,false
+3996b8ed-8672-4a8e-84a0-64d7e77540a9,Green beans,0,0,0,20,20,0,false
+1962ae9d-8ece-4833-a6de-2d220d5943b6,Animalic,0,0,0,50,80,0,false
+6f49cbea-fd5d-4a93-9732-9c74e74179d3,incense,0,0,0,80,0,0,false
+1ecbee4b-90a6-482f-9574-e80aa1cfd14c,Vinous,50,50,0,20,0,0,false
+dc995a35-d5ca-4f4a-a4c3-21d8c163c701,Citrus,80,180,0,20,0,0,false
+f53935db-b4bf-45f2-a03e-682982889910,Cranberry,80,180,0,50,0,0,false

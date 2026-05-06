@@ -1,0 +1,904 @@
+ID,data_source_id,source_type,member_id,member_user_id,event_id,event_name,whiskey_id,whiskey_name,datetime,color,rating,nose,palate,finish_length,finish,notes
+1,2,MBR,164,169,1,Heaven Hill TEST,32,Pikesville Rye,2025-10-14 02:12:39.000000 UTC,inherit,0,,,0,,
+2,2,MBR,164,169,1,Heaven Hill TEST,53,Elijah Craig Toasted Barrel,2025-10-14 02:12:39.000000 UTC,inherit,0,,,0,,
+3,2,MBR,164,169,1,Heaven Hill TEST,15,Henry McKenna 10 Year,2025-10-14 02:12:39.000000 UTC,inherit,0,,,0,,
+4,2,MBR,164,169,1,Heaven Hill TEST,23,Parker's Heritage 14 Year,2025-10-14 02:12:39.000000 UTC,inherit,0,,,0,,
+5,2,MBR,164,169,1,Heaven Hill TEST,49,Old Fitzgerald 9 Year,2025-10-14 02:12:39.000000 UTC,inherit,0,,,0,,
+6,2,MBR,165,171,1,Heaven Hill TEST,32,Pikesville Rye,2025-10-17 20:04:05.000000 UTC,inherit,0,,,0,,
+7,2,MBR,165,171,1,Heaven Hill TEST,53,Elijah Craig Toasted Barrel,2025-10-17 20:04:05.000000 UTC,inherit,0,,,0,,
+8,2,MBR,165,171,1,Heaven Hill TEST,15,Henry McKenna 10 Year,2025-10-17 20:04:05.000000 UTC,inherit,0,,,0,,
+9,2,MBR,165,171,1,Heaven Hill TEST,23,Parker's Heritage 14 Year,2025-10-17 20:04:05.000000 UTC,inherit,0,,,0,,
+10,2,MBR,165,171,1,Heaven Hill TEST,49,Old Fitzgerald 9 Year,2025-10-17 20:04:05.000000 UTC,inherit,0,,,0,,
+11,2,MBR,166,173,1,Heaven Hill TEST,32,Pikesville Rye,2025-10-12 00:30:28.000000 UTC,inherit,0,,,0,,
+12,2,MBR,166,173,1,Heaven Hill TEST,53,Elijah Craig Toasted Barrel,2025-10-12 00:30:28.000000 UTC,inherit,0,,,0,,
+13,2,MBR,166,173,1,Heaven Hill TEST,15,Henry McKenna 10 Year,2025-10-12 00:30:28.000000 UTC,inherit,0,,,0,,
+14,2,MBR,166,173,1,Heaven Hill TEST,23,Parker's Heritage 14 Year,2025-10-12 00:30:28.000000 UTC,inherit,0,,,0,,
+15,2,MBR,166,173,1,Heaven Hill TEST,49,Old Fitzgerald 9 Year,2025-10-12 00:30:28.000000 UTC,inherit,0,,,0,,
+16,2,MBR,167,175,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 05:58:10.000000 UTC,#fad44a,5,"Honey, Lemon Zest, Oak","Cinnamon, Ginger, Orange",3,"Baking Spices, Honey, Oak, Sherry, Warm",Has a tingling effect on the tongue.
+17,2,MBR,167,175,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 05:58:10.000000 UTC,#fad74b,5,"Apple, Peat","Apple, Dried Fruit, Honey, Oak, Raisin, Smoke, Sweet",2,"Pepper, Warm",Mouth tingle is less than the prior. Overall taste is great.
+18,2,MBR,167,175,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 05:58:10.000000 UTC,#dd701b,5,Grass,"Caramel, Malty, Vanilla",2,"Malty, Pepper, Vanilla",
+19,2,MBR,167,175,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 05:58:10.000000 UTC,#e9a90b,5,Smoke,"Butter, Ham, Sweet",2,"Salty, Smoke, Spice",So smooth.
+20,2,MBR,168,177,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 05:59:15.000000 UTC,inherit,2,"Honey, Lemon Zest","Ginger, Orange",2,Warm,
+21,2,MBR,168,177,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 05:59:15.000000 UTC,inherit,3,Apple,"Dried Fruit, Pepper",2,"Apricot, Warm",
+22,2,MBR,168,177,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 05:59:15.000000 UTC,#c0412c,3,Walnut,Malty,1,Malty,
+23,2,MBR,168,177,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 05:59:15.000000 UTC,#f9cf4b,4,Smoke,Ham,1,Spice,
+24,2,MBR,169,179,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 05:59:52.000000 UTC,#f7cb4c,4,Oak,Orange,3,Warm,
+25,2,MBR,169,179,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 05:59:52.000000 UTC,#fadd5a,4,Apple,Pepper,3,Warm,
+26,2,MBR,169,179,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 05:59:52.000000 UTC,#f9d950,4,,,3,,
+27,2,MBR,169,179,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 05:59:52.000000 UTC,#e0810e,4,Smoke,,3,Spice,
+28,2,MBR,170,181,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 05:56:37.000000 UTC,#f6bf36,1,Oak,Toffee,2,Warm,Smooth but warm and slight linger
+29,2,MBR,170,181,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 05:56:37.000000 UTC,#f6ca4c,2,Honey,Pepper,2,Vanilla,Very good
+30,2,MBR,170,181,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 05:56:37.000000 UTC,#e79e14,3,Walnut,Caramel,3,Malty,
+31,2,MBR,170,181,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 05:56:37.000000 UTC,inherit,0,,,0,,
+32,2,MBR,171,183,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 06:09:28.000000 UTC,#f9d14b,3,"Coconut Oil, Oak",Cinnamon,2,"Oak, Warm",
+33,2,MBR,171,183,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 06:09:28.000000 UTC,inherit,3,,,2,,
+34,2,MBR,171,183,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 06:09:28.000000 UTC,inherit,4,,,2,,
+35,2,MBR,171,183,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 06:09:28.000000 UTC,#f9dc59,4,"Apple, Smoke","Ham, Sweet",2,"Salty, Smoke, Spice","Best one, lots of flavor"
+36,2,MBR,172,185,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 05:01:16.000000 UTC,#f9d950,0,,,2,,
+37,2,MBR,172,185,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 05:01:16.000000 UTC,inherit,0,,,0,,
+38,2,MBR,172,185,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 05:01:16.000000 UTC,inherit,0,,,0,,
+39,2,MBR,172,185,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 05:01:16.000000 UTC,inherit,0,,,0,,
+40,2,MBR,173,187,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 06:01:39.000000 UTC,#f7cb4c,4,"Honey, Lemon Zest","Apple, Cinnamon, Orange",3,"Baking Spices, Honey, Oak",
+41,2,MBR,173,187,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 06:01:39.000000 UTC,#fad54a,4,"Apple, Honey, Peat","Oak, Pepper, Smoke",2,"Apricot, Vanilla, Warm","Additional fruit notes, berry, mild peat."
+42,2,MBR,173,187,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 06:01:39.000000 UTC,#e48f05,4,"Breadiness, Grass",Vanilla,2,Pepper,
+43,2,MBR,173,187,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 06:01:39.000000 UTC,#f9ce4b,5,Smoke,Ham,3,"Salty, Smoke, Spice","Big and bold, everything I love about Ardbeg."
+44,2,MBR,174,189,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 06:06:20.000000 UTC,#e9aa0a,4,"Honey, Oak",Ginger,2,"Sherry, Warm",Glengoyne 
+45,2,MBR,174,189,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 06:06:20.000000 UTC,#e8a111,5,"Apple, Salty","Dried Fruit, Pepper, Smoke, Sweet",2,"Apricot, Sweet, Vanilla, Warm",I really like this one. It’s a softer finish 
+46,2,MBR,174,189,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 06:06:20.000000 UTC,#d4582c,5,"Fig, Walnut","Caramel, Malty",3,Vanilla,So far my favorite. Maybe because it’s more like a bourbon 
+47,2,MBR,174,189,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 06:06:20.000000 UTC,#e8a50e,4,"Apple, Salty, Smoke","Ham, Sweet",2,"Smoke, Spice",A different finish but I liked it
+48,2,MBR,175,191,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 06:01:34.000000 UTC,#f6bf37,5,Oak,Orange,3,Sherry,
+49,2,MBR,175,191,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 06:01:34.000000 UTC,#e2870a,5,Peat,"Oak, Pepper, Smoke",2,Warm,
+50,2,MBR,175,191,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 06:01:34.000000 UTC,#e9a70c,5,Walnut,Malty,2,Malty,
+51,2,MBR,175,191,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 06:01:34.000000 UTC,#f7c13c,5,Smoke,Ham,3,Smoke,
+52,2,MBR,176,193,2,Scotch with Kith and Kinfolk,54,12 Year Old,2025-07-31 06:05:54.000000 UTC,#fffef8,3,"Coconut Oil, Honey","Ginger, Orange",2,"Sherry, Warm",
+53,2,MBR,176,193,2,Scotch with Kith and Kinfolk,27,Single Malt 10 Year,2025-07-31 06:05:54.000000 UTC,#f2b825,4,Honey,"Dried Fruit, Honey, Oak, Smoke",2,"Apricot, Sweet, Warm",
+54,2,MBR,176,193,2,Scotch with Kith and Kinfolk,38,Gordon & Macphail Connoisseurs Choice ,2025-07-31 06:05:54.000000 UTC,#dd701b,4,"Breadiness, Walnut","Caramel, Malty",3,Malty,
+55,2,MBR,176,193,2,Scotch with Kith and Kinfolk,40,Wee Beastie,2025-07-31 06:05:54.000000 UTC,inherit,3,"Salty, Smoke",Ham,2,"Smoke, Spice",
+56,2,MBR,177,195,23,First flight,8,10 Year Old Bourbon,2025-05-21 09:24:25.000000 UTC,inherit,0,,,0,,
+57,2,MBR,177,195,23,First flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-21 09:24:25.000000 UTC,inherit,0,,,0,,
+58,2,MBR,177,195,23,First flight,10,PiggyBack 100% Rye,2025-05-21 09:24:25.000000 UTC,inherit,0,,,0,,
+59,2,MBR,177,195,23,First flight,31,"Straight Rye: ""The Artist""",2025-05-21 09:24:25.000000 UTC,inherit,0,,,0,,
+60,2,MBR,178,197,23,First flight,8,10 Year Old Bourbon,2025-05-22 04:07:25.000000 UTC,inherit,0,,,0,,
+61,2,MBR,178,197,23,First flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-22 04:07:25.000000 UTC,inherit,0,,,0,,
+62,2,MBR,178,197,23,First flight,10,PiggyBack 100% Rye,2025-05-22 04:07:25.000000 UTC,inherit,0,,,0,,
+63,2,MBR,178,197,23,First flight,31,"Straight Rye: ""The Artist""",2025-05-22 04:07:25.000000 UTC,inherit,0,,,0,,
+64,2,MBR,164,169,23,First flight,8,10 Year Old Bourbon,2025-06-09 04:27:27.000000 UTC,inherit,0,,,0,,
+65,2,MBR,164,169,23,First flight,37,Wheated Four Grain Bourbon Whiskey,2025-06-09 04:27:27.000000 UTC,inherit,0,,,0,,
+66,2,MBR,164,169,23,First flight,10,PiggyBack 100% Rye,2025-06-09 04:27:27.000000 UTC,inherit,0,,,0,,
+67,2,MBR,164,169,23,First flight,31,"Straight Rye: ""The Artist""",2025-06-09 04:27:27.000000 UTC,inherit,0,,,0,,
+68,2,MBR,179,199,23,First flight,8,10 Year Old Bourbon,2025-05-28 22:43:53.000000 UTC,inherit,0,,,0,,
+69,2,MBR,179,199,23,First flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-28 22:43:53.000000 UTC,inherit,0,,,0,,
+70,2,MBR,179,199,23,First flight,10,PiggyBack 100% Rye,2025-05-28 22:43:53.000000 UTC,inherit,0,,,0,,
+71,2,MBR,179,199,23,First flight,31,"Straight Rye: ""The Artist""",2025-05-28 22:43:53.000000 UTC,inherit,0,,,0,,
+72,2,MBR,180,201,23,First flight,8,10 Year Old Bourbon,2025-05-22 00:17:50.000000 UTC,inherit,0,,,0,,
+73,2,MBR,180,201,23,First flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-22 00:17:50.000000 UTC,inherit,0,,,0,,
+74,2,MBR,180,201,23,First flight,10,PiggyBack 100% Rye,2025-05-22 00:17:50.000000 UTC,inherit,0,,,0,,
+75,2,MBR,180,201,23,First flight,31,"Straight Rye: ""The Artist""",2025-05-22 00:17:50.000000 UTC,inherit,0,,,0,,
+76,2,MBR,181,203,3,Flight-Preview-6-23-25,7,Tullamore D.E.W.,2025-06-24 10:36:36.000000 UTC,inherit,0,,,0,,
+77,2,MBR,181,203,3,Flight-Preview-6-23-25,44,Monkey Shoulder,2025-06-24 10:36:36.000000 UTC,inherit,0,,,0,,
+78,2,MBR,181,203,3,Flight-Preview-6-23-25,24,Longbranch,2025-06-24 10:36:36.000000 UTC,inherit,0,,,0,,
+79,2,MBR,165,171,3,Flight-Preview-6-23-25,7,Tullamore D.E.W.,2025-06-23 22:56:08.000000 UTC,#fbe165,3,Orange Peel,"Baking Spices, Bitter, burnt toast, Honey",4,"Dry, Earthy",
+80,2,MBR,165,171,3,Flight-Preview-6-23-25,44,Monkey Shoulder,2025-06-23 22:56:08.000000 UTC,#e9aa09,4,"Banana, Chocolate, Cinnamon, Maple","Clove, Sugary, Vanilla, Wood",3,"Black Pepper, Oak, Sweet, Tannins",
+81,2,MBR,165,171,3,Flight-Preview-6-23-25,24,Longbranch,2025-06-23 22:56:08.000000 UTC,#e79b0f,4,"Caramel, Sweet, Toffee, Vanilla","Charred Oak, Cinnamon, Clove, Orange Zest",1,"Charred Oak, Dry, Earthy Spice, Warm",
+82,2,MBR,172,185,24,M&G,33,Provisions Bourbon,2025-10-21 18:22:06.000000 UTC,inherit,0,,,0,,
+83,2,MBR,172,185,24,M&G,2,Single Barrel Straight Bourbon,2025-10-21 18:22:06.000000 UTC,inherit,0,,,0,,
+84,2,MBR,172,185,24,M&G,39,Triple Cask Straight Bourbon,2025-10-21 18:22:06.000000 UTC,inherit,0,,,0,,
+85,2,MBR,172,185,24,M&G,21,Bottled in Bond Straight Bourbon,2025-10-21 18:22:06.000000 UTC,inherit,0,,,0,,
+86,2,MBR,172,185,24,M&G,34,Guadalupe Bass Straight Bourbon,2025-10-21 18:22:06.000000 UTC,inherit,0,,,0,,
+87,2,MBR,172,185,24,M&G,13,Very Small Batch Straight Bourbon,2025-10-21 18:22:06.000000 UTC,inherit,0,,,0,,
+88,2,MBR,172,185,25,Milam & Greene,33,Provisions Bourbon,2025-10-21 13:14:54.236000 UTC,inherit,0,,,0,,
+89,2,MBR,172,185,25,Milam & Greene,2,Single Barrel Straight Bourbon,2025-10-21 13:14:54.236000 UTC,inherit,0,,,0,,
+90,2,MBR,172,185,25,Milam & Greene,39,Triple Cask Straight Bourbon,2025-10-21 13:14:54.236000 UTC,inherit,0,,,0,,
+91,2,MBR,172,185,25,Milam & Greene,21,Bottled in Bond Straight Bourbon,2025-10-21 13:14:54.236000 UTC,inherit,0,,,0,,
+92,2,MBR,172,185,25,Milam & Greene,13,Very Small Batch Straight Bourbon,2025-10-21 13:14:54.236000 UTC,inherit,0,,,0,,
+93,2,MBR,172,185,25,Milam & Greene,34,Guadalupe Bass Straight Bourbon,2025-10-21 13:14:54.236000 UTC,inherit,0,,,0,,
+94,2,MBR,182,205,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 04:28:02.000000 UTC,inherit,0,,,0,,
+95,2,MBR,182,205,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 04:28:02.000000 UTC,inherit,0,,,0,,
+96,2,MBR,182,205,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 04:28:02.000000 UTC,inherit,0,,,0,,
+97,2,MBR,182,205,5,Journey with Bourbon,52,Double Oak,2025-07-10 04:28:02.000000 UTC,inherit,0,,,0,,
+98,2,MBR,167,175,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:01:14.000000 UTC,#f9cf4b,5,"Butterscotch, Herbal, Honey, Oak, Orange Peel, Sweet","Caramel, Dry, Oak, Sweet, Vanilla",2,"Dry, Leather, Oak","Prefer a longer finish for sipping, and enjoy this one still."
+99,2,MBR,167,175,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:01:14.000000 UTC,inherit,5,"Caramel, Grain, Marshmallow, Oak, Peanut Butter, Sweet, Toasted Nuts, Vanilla","Caramel, Flan, Ground Pepper, Nuts, Rich, Sweet, Wood",2,"Nuts, Oak, Tobacco Leaf, Vanilla, Warm",Yum
+100,2,MBR,167,175,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:01:14.000000 UTC,inherit,5,"Baking Spices, Butter, Cinnamon, Sweet","Citrus, Ginger, Oak, Orange Peel, Root, Sweet",3,"Almond, Bitter, Salty, Toasted Oak, White Pepper",Be still my heart.
+101,2,MBR,167,175,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:01:14.000000 UTC,#de6d1f,5,"Caramel, Chocolate, Dark Fruit, Honey, Toasted Oak, Vanilla","Caramel, Charred Oak, Dark Fruit, Spice, Vanilla",3,"Creamy, Dark Chocolate, Dry, Honey, Spicy",
+102,2,MBR,168,177,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:02:36.000000 UTC,#f9db54,4,Herbal,"Oak, Sweet",2,Oak,
+103,2,MBR,168,177,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:02:36.000000 UTC,#f7cb4c,2,Sweet,"Ground Pepper, Rich",3,Warm,
+104,2,MBR,168,177,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:02:36.000000 UTC,inherit,2,Sweet,Ginger,2,"Toasted Oak, White Pepper",
+105,2,MBR,168,177,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:02:36.000000 UTC,inherit,4,Dark Fruit,Charred Oak,2,Cherry,Table to move the color selection on any but the first whiskey
+106,2,MBR,183,207,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:05:20.000000 UTC,#fceb7f,4,,,2,,
+107,2,MBR,183,207,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:05:20.000000 UTC,inherit,3,,Sweet,2,,
+108,2,MBR,183,207,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:05:20.000000 UTC,#e79d13,3,Sweet,"Orange Peel, Sweet",2,,Has a bite to it
+109,2,MBR,183,207,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:05:20.000000 UTC,#e8a50e,4,Toasted Oak,Spice,2,,Smooth
+110,2,MBR,184,209,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-09-02 00:23:26.000000 UTC,inherit,0,,,0,,
+111,2,MBR,184,209,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-09-02 00:23:26.000000 UTC,inherit,0,,,0,,
+112,2,MBR,184,209,5,Journey with Bourbon,1,1870 Original Batch,2025-09-02 00:23:26.000000 UTC,inherit,0,,,0,,
+113,2,MBR,184,209,5,Journey with Bourbon,52,Double Oak,2025-09-02 00:23:26.000000 UTC,inherit,0,,,0,,
+114,2,MBR,185,211,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:13:59.000000 UTC,#f7c33f,5,"Butterscotch, Oak, Sweet",Sweet,2,Toffee,Pretty good. Tastes good with or without food. Almost feels like a dessert. 
+115,2,MBR,185,211,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:13:59.000000 UTC,#f9cf4b,5,"Marshmallow, Peanut Butter","Nuts, Rich, Wood",2,Warm,I enjoy the warmth. Doesn't taste good after food. Better to drink some after light fasting. 
+116,2,MBR,185,211,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:13:59.000000 UTC,inherit,5,"Butter, Sweet","Citrus, Grapefruit, Orange Peel",1,Almond,"Tastes ""cooler"" and it pairs well with cheese and horseradish"
+117,2,MBR,185,211,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:13:59.000000 UTC,#e0820e,5,"marzipan, Toasted Oak","Apple, Hazelnut",3,Spicy,This tastes smoother. Better on its own without snacks. 
+118,2,MBR,171,183,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:21:59.000000 UTC,#f7c23d,3,"Leather, Oak","Dry, Oak, Vanilla",2,Oak,"Traditional bourbon, has some mass appeal."
+119,2,MBR,171,183,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:21:59.000000 UTC,inherit,3,"Marshmallow, Oak, Peanut Butter, Toasted Nuts",Wood,2,"Oak, Tobacco Leaf, Warm",
+120,2,MBR,171,183,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:21:59.000000 UTC,#e8a310,4,"Butter, Sweet","Bitter, Oak, Orange Peel",1,"Bitter, Toasted Oak",
+121,2,MBR,171,183,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:21:59.000000 UTC,#e7a012,5,"Caramel, Vanilla","Charred Oak, Spice",3,Spicy,Nose differs from palate
+122,2,MBR,172,185,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 04:53:03.000000 UTC,#fbe975,0,,,2,,
+123,2,MBR,172,185,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 04:53:03.000000 UTC,inherit,0,,,2,,
+124,2,MBR,172,185,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 04:53:03.000000 UTC,inherit,0,,,2,,
+125,2,MBR,172,185,5,Journey with Bourbon,52,Double Oak,2025-07-10 04:53:03.000000 UTC,inherit,0,,,0,,
+126,2,MBR,186,213,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:22:32.000000 UTC,#f8cd4b,4,"Butterscotch, Sweet, Toffee","Caramel, Dry",1,Toffee,
+127,2,MBR,186,213,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:22:32.000000 UTC,#f6bf37,3,Peanut Butter,"Nuts, Sweet",2,Baking Spices,"Herbal, spices"
+128,2,MBR,186,213,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:22:32.000000 UTC,#e8a210,4,"Baking Spices, Clove","Citrus, Grapefruit, Orange Peel",2,White Pepper,"Spice. Citrus. Tastes like Christmas. 
+Much lighter on second round. Became my fav"
+129,2,MBR,186,213,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:22:32.000000 UTC,#ac2c26,3,Honey,Spice,1,"Creamy, Dry",
+130,2,MBR,187,215,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 04:36:29.000000 UTC,#fbe36a,3,Honey,Vanilla,2,"Dry, Oak",Vanilla. Light on the nose 
+131,2,MBR,187,215,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 04:36:29.000000 UTC,inherit,4,"Marshmallow, Toasted Nuts","Dry, Wood",2,"Baking Spices, Tobacco Leaf, Warm",A little bitter on the finish
+132,2,MBR,187,215,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 04:36:29.000000 UTC,inherit,3,Sweet,"Orange Peel, Sweet",1,"Bitter, Toasted Oak","Caramel on the nose
+Nutty on the palate 
+"
+133,2,MBR,187,215,5,Journey with Bourbon,52,Double Oak,2025-07-10 04:36:29.000000 UTC,#de6c20,4,marzipan,"Caramel, Hazelnut",3,"Cherry, Dark Chocolate",Funky barn grains on the nose 
+134,2,MBR,188,217,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 04:59:10.000000 UTC,#f8cc4b,4,"Butterscotch, Orange Peel","Sweet, Vanilla",2,,Good example of a classic bourbon. 
+135,2,MBR,188,217,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 04:59:10.000000 UTC,#e8a50e,2,,Baking Spices,2,Baking Spices,Spicier but less enjoyable. 
+136,2,MBR,188,217,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 04:59:10.000000 UTC,#e69708,1,Cinnamon,Ginger,1,,"Very light and not as enjoyable. Spicy, ginery. "
+137,2,MBR,188,217,5,Journey with Bourbon,52,Double Oak,2025-07-10 04:59:10.000000 UTC,#db602a,4,,"Caramel, Spice, Vanilla",2,Dark Chocolate,Some falnt tobacco notes on the nose. Some tobacco on palate. Finish goes on longer and goes to chocolate. 
+138,2,MBR,174,189,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:04:51.000000 UTC,#f6c038,4,"Butterscotch, Honey, Oak, Sweet","Caramel, Sweet, Vanilla",2,"Honey, Toffee",This one has an enhanced sweet aroma after swirling. After 2-3 sips it gets softer 
+139,2,MBR,174,189,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:04:51.000000 UTC,#e1820d,4,"Caramel, Sweet, Toasted Nuts","Caramel, Rich, Sweet",2,"Oak, Vanilla, Warm","A deeper finish, very soft."
+140,2,MBR,174,189,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:04:51.000000 UTC,#dc7218,4,"Baking Spices, Cinnamon, Sweet","Citrus, Orange Peel, Sweet",2,"Bitter, Toasted Oak",This one is forceful. A stronger body in my opinion. After a few sips it calms down. Still a bite at the end. 
+141,2,MBR,174,189,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:04:51.000000 UTC,#bc3c2c,4,"Dark Fruit, Honey, Vanilla","Dark Fruit, Fruity, Hazelnut, Spice",2,"Cherry, Dark Chocolate",A world of change from start to finish for me. Warm holiday type of flavor
+142,2,MBR,176,193,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:05:52.000000 UTC,#fbe56e,5,"Butterscotch, Oak","Caramel, Oak, Sweet",2,"Dry, Oak, Toffee",Excellent selection. Easy on palate.
+143,2,MBR,176,193,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:05:52.000000 UTC,#f4bb2d,5,"Caramel, Grain, Marshmallow","Baking Spices, Caramel, Nuts, Rich",3,"Baking Spices, Nuts, Tobacco Leaf",Wonderful 
+144,2,MBR,176,193,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:05:52.000000 UTC,#df7e10,2,"Cinnamon, Clove","Bitter, Ginger",3,"Bitter, White Pepper",Too spicy for me.
+145,2,MBR,176,193,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:05:52.000000 UTC,#df6924,5,"Caramel, Chocolate, Toasted Oak","Caramel, Charred Oak, Chocolate",2,"Apple, Creamy",Great!
+146,2,MBR,189,219,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:14:13.000000 UTC,inherit,4,"Butterscotch, Leather, Oak","Oak, Sweet",2,"Leather, Oak","Strong on the palate, might add a splash of water, or ice.  "
+147,2,MBR,189,219,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:14:13.000000 UTC,inherit,0,"Sweet, Toasted Nuts","Ground Pepper, Rich, Wood",3,"Oak, Warm",
+148,2,MBR,189,219,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:14:13.000000 UTC,inherit,4,Sweet,"Ginger, Oak",3,"Toasted Oak, White Pepper",
+149,2,MBR,189,219,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:14:13.000000 UTC,inherit,5,"Toasted Oak, Vanilla","Caramel, Charred Oak, Fruity, Spice",3,"Dry, Spicy",Excellent 
+150,2,MBR,190,221,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 04:59:29.000000 UTC,#f9d04b,3,"Leather, Orange Peel",Dry,1,Dry,"Surprisingly unpretentious for a small-batch whiskey. I tend to desire richer mouthfeel, so I am underwhelmed. It strikes me as a whiskey intended for a broad audience or special occasions."
+151,2,MBR,190,221,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 04:59:29.000000 UTC,#f1b722,4,Oak,Wood,2,"Baking Spices, Tobacco Leaf","I have familiarity with other vintages of Knob Creek, and this draught is clearly related."
+152,2,MBR,190,221,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 04:59:29.000000 UTC,#e79a0e,4,"Cinnamon, Sweet","Ginger, Sweet",2,Bitter,A wonderful whiskey that I'm sure will play well with other flavorants.
+153,2,MBR,190,221,5,Journey with Bourbon,52,Double Oak,2025-07-10 04:59:29.000000 UTC,#dc7218,5,"Caramel, Vanilla","Charred Oak, Dark Fruit",3,Spicy,"Bold without being cloying. My opinion, as typically a rye whiskey drinker, is that a spicier whiskey may be more controversial than a neutral flavor, but distinct flavors inspire loyalty."
+154,2,MBR,191,223,5,Journey with Bourbon,6,Straight Bourbon Whiskey,2025-07-10 05:17:43.000000 UTC,#f6ca4c,2,"Butterscotch, Sweet",Dry,2,Dry,"Very strong, not smooth. Butter finish"
+155,2,MBR,191,223,5,Journey with Bourbon,20,9 Year Old Bourbon Whiskey,2025-07-10 05:17:43.000000 UTC,#f0b51d,4,"Sweet, Vanilla","Nuts, Rich",2,Warm,"Smooth finish, warm ending. Sharp beginning."
+156,2,MBR,191,223,5,Journey with Bourbon,1,1870 Original Batch,2025-07-10 05:17:43.000000 UTC,#f0b620,4,"Baking Spices, Butter, Cinnamon",Citrus,1,Bitter,Spicy and short lived. Slightly bitter ending.
+157,2,MBR,191,223,5,Journey with Bourbon,52,Double Oak,2025-07-10 05:17:43.000000 UTC,#e38a08,4,"Caramel, Toasted Oak, Vanilla",Spice,3,"Creamy, Dry, Spicy","Sharp beginning, cool sweet smooth finish"
+158,2,MBR,192,225,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:30:33.000000 UTC,inherit,4,"Brown Sugar, Vanilla","Earthy, Spice",1,Almond,
+159,2,MBR,192,225,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:30:33.000000 UTC,#f5c84a,4,Caramel,Sweet,1,Smoke,
+160,2,MBR,192,225,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:30:33.000000 UTC,#e69606,4,"Apricot, Dried Fruit, Honey","Baking Spices, Black Pepper, Oak",2,"Dried Fruit, Honey",
+161,2,MBR,192,225,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:30:33.000000 UTC,#f6c543,3,"Mesquite Smoke, Peat","Allspice, Smoke, Wood",3,"Charred Oak, Earthy, Leather",
+162,2,MBR,167,175,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:21:25.000000 UTC,#f9ce4b,5,"Brown Sugar, Honey, Lemon Zest, liquorice, Vanilla","Citrus, Earthy, Spice, Toffee, Vanilla, Wood",2,"Almond, Baking Spices, Dry, Pepper, Toasted Oak",Sweet and bitter finish. Fun on the palate.
+163,2,MBR,167,175,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:21:25.000000 UTC,#f7c13b,5,"Caramel, Dried Fruit, Floral, Herbal, Lemon","Cigar Box, Malty, Sweet, Toffee",2,"Malty, Smoke, Toasted Oak, Vanilla",Smooth overall. Aftertaste goes from smooth to peppery.
+164,2,MBR,167,175,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:21:25.000000 UTC,#f6c441,5,"Apricot, Cinnamon, Dried Fruit, Earthy, Honey, Leather","Baking Spices, Black Pepper, Butterscotch, Cream, Oak, Tannins, Vanilla",3,"Bitter, Dried Fruit, Grain, Honey, Sweet, Warm, Zest","Complicated finish, love it"
+165,2,MBR,167,175,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:21:25.000000 UTC,#fbe670,5,"Butterscotch, Clove, Mesquite Smoke, Orange Peel, Peat","Allspice, Citrus, Honey, Pear, Smoke, Wood",3,"Caramel, Charred Oak, Earthy, Leather, Spice",Smokey flavor doesn't overpower the other flavors. Good balance.
+166,2,MBR,193,227,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:30:16.000000 UTC,#e8a30f,3,"Lemon Zest, liquorice",Mint,2,"Pepper, Toasted Oak", Body on the tongue is quite light with a bit of zest. Finished clean on the palate.
+167,2,MBR,193,227,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:30:16.000000 UTC,#e48d07,3,"Dried Fruit, Floral, Grain","Cigar Box, Mint",2,Malty,
+168,2,MBR,193,227,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:30:16.000000 UTC,#f8cd4b,4,Apricot,"Butterscotch, Cream",2,Warm,Smooth body on the pallet.
+169,2,MBR,193,227,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:30:16.000000 UTC,#fdec8b,3,Peat,Smoke,3,Earthy,The peat lingers on the tongue. Nice.
+170,2,MBR,194,229,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:21:54.000000 UTC,#df6825,5,"Honey, Vanilla","Spice, Toffee, Vanilla, Wood",2,"Dry, Toasted Oak","Natterjack “The Mistake” is a lovely complex light, sweetish whiskey with a finish of corn that is appealing to American whiskey drinkers. "
+171,2,MBR,194,229,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:21:54.000000 UTC,#e2880a,5,"Caramel, Dried Fruit, Floral, Lemon","Cigar Box, Cinnamon, Malty, Mint, Sweet",2,"Cinnamon, Malty, Salty, Toasted Oak","Big cinnamon spice, malt finish, saline finish in a scotch style. Great choice for a seasoned whiskey drinker."
+172,2,MBR,194,229,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:21:54.000000 UTC,#e69504,4,"Apricot, Dried Fruit","Baking Spices, Butterscotch, Cream, Tannins, Vanilla",3,"Dried Fruit, Warm",Moderate whiskey for a beginner/intermediate whiskey drinker. Approachable for cocktails or an easy neat sipper. An easy recommendation for a Jameson drinker who needs to be converted to something more interesting!
+173,2,MBR,194,229,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:21:54.000000 UTC,#f7c13a,4,"Clove, Mesquite Smoke","Allspice, Smoke, Wood",2,"Charred Oak, Leather, Spice","Nose: initial funky musk - apple that’s been exposed to air 
+If you wanted to introduce an Irish whiskey drinker to scotch - this would be the way to go. Yummy peatiness but nothing too crazy. Sweet, balanced finish. 
+"
+174,2,MBR,195,231,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:20:24.000000 UTC,#f6ca4c,2,"Honey, Lemon Zest","Earthy, Toffee, Vanilla, Wood",2,Toasted Oak,
+175,2,MBR,195,231,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:20:24.000000 UTC,#e79b0f,5,"Dried Fruit, Grain, Lemon","Cinnamon, Sweet, Toffee",2,"Malty, Salty",
+176,2,MBR,195,231,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:20:24.000000 UTC,#e79b0f,3,Leather,"Butterscotch, Cream",2,Warm,
+177,2,MBR,195,231,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:20:24.000000 UTC,#de7814,4,"Clove, Mesquite Smoke, Peat","Honey, Pineapple, Smoke",3,"Caramel, Charred Oak",
+178,2,MBR,196,233,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:24:19.000000 UTC,#e79f13,3,"liquorice, Mesquite Smoke","Citrus, Spice, Wood",2,"Baking Spices, Bitter, Toasted Oak",
+179,2,MBR,196,233,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:24:19.000000 UTC,#e69707,3,"Dried Fruit, Grain, Lemon","Cigar Box, Malty, Sweet, Toffee",2,"Malty, Toasted Oak",+.5
+180,2,MBR,196,233,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:24:19.000000 UTC,#f5be34,3,"Apricot, Toffee","Black Pepper, Cream, Oak",2,"Bitter, Warm",
+181,2,MBR,196,233,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:24:19.000000 UTC,#f9ce4b,3,"Clove, Orange Peel, Peat","Allspice, Smoke, Wood",3,"Earthy, Spice",
+182,2,MBR,172,185,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 01:01:18.000000 UTC,inherit,0,,,0,,
+183,2,MBR,172,185,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 01:01:18.000000 UTC,inherit,0,,,0,,
+184,2,MBR,172,185,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 01:01:18.000000 UTC,inherit,0,,,0,,
+185,2,MBR,172,185,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 01:01:18.000000 UTC,inherit,0,,,0,,
+186,2,MBR,197,235,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:20:23.000000 UTC,#e0800f,4,"Brown Sugar, Mesquite Smoke","Earthy, Spice, Wood",2,"Baking Spices, Toasted Oak",
+187,2,MBR,197,235,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:20:23.000000 UTC,#e69402,1,"Floral, Herbal","Cigar Box, Malty",2,"Malty, Smoke",
+188,2,MBR,197,235,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:20:23.000000 UTC,#f7cc4b,2,"Apricot, Leather, Smoke",Baking Spices,2,"Warm, Zest",
+189,2,MBR,197,235,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:20:23.000000 UTC,inherit,3,"Clove, Mesquite Smoke, Peat","Citrus, Smoke, Wood",4,"Charred Oak, Earthy",
+190,2,MBR,164,169,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-07 10:21:09.000000 UTC,inherit,0,,,0,,
+191,2,MBR,164,169,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-07 10:21:09.000000 UTC,inherit,0,,,0,,
+192,2,MBR,164,169,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-07 10:21:09.000000 UTC,inherit,0,,,0,,
+193,2,MBR,164,169,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-07 10:21:09.000000 UTC,inherit,0,,,0,,
+194,2,MBR,165,171,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:54:52.000000 UTC,#f5c94b,0,,,2,,
+195,2,MBR,165,171,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:54:52.000000 UTC,inherit,0,,,2,,
+196,2,MBR,165,171,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:54:52.000000 UTC,inherit,0,,,0,,
+197,2,MBR,165,171,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:54:52.000000 UTC,inherit,0,,,0,,
+198,2,MBR,198,237,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:20:04.000000 UTC,#eeb318,2,"Brown Sugar, Honey, Vanilla","Spice, Vanilla, Wood",2,Bitter,80% corn 20% barley 
+199,2,MBR,198,237,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:20:04.000000 UTC,inherit,3,"Caramel, Dried Fruit",Mint,1,"Cinnamon, Salty",Barley 
+200,2,MBR,198,237,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:20:04.000000 UTC,#f7c039,3,"Apricot, Cinnamon","Baking Spices, Tannins",3,"Bitter, Grain",
+201,2,MBR,198,237,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:20:04.000000 UTC,#f9da53,3,"Clove, Mesquite Smoke, Peat",,1,"Caramel, Earthy",
+202,2,MBR,199,239,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-11 21:01:01.000000 UTC,inherit,0,,,0,,
+203,2,MBR,199,239,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-11 21:01:01.000000 UTC,inherit,0,,,0,,
+204,2,MBR,199,239,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-11 21:01:01.000000 UTC,inherit,0,,,0,,
+205,2,MBR,199,239,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-11 21:01:01.000000 UTC,inherit,0,,,0,,
+206,2,MBR,200,241,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 22:07:22.000000 UTC,#e59104,5,"Brown Sugar, Mesquite Smoke","Spice, Vanilla",3,Bitter,
+207,2,MBR,200,241,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 22:07:22.000000 UTC,#f7c33e,2,"Dried Fruit, Grain",Cigar Box,1,Smoke,
+208,2,MBR,200,241,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 22:07:22.000000 UTC,#f6c441,4,"Leather, Smoke","Black Pepper, Tannins",3,"Bitter, Sweet",
+209,2,MBR,200,241,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 22:07:22.000000 UTC,#fded90,2,Mesquite Smoke,"Honey, Smoke",3,"Bitter, Spice",
+210,2,MBR,201,243,6,Irish Luck at Seven Grand,45,The Mistake,2025-11-06 07:31:54.000000 UTC,#f6bf37,2,"liquorice, Vanilla","Earthy, Vanilla",2,Toasted Oak,
+211,2,MBR,201,243,6,Irish Luck at Seven Grand,55,"Single Barrel, Single Malt",2025-11-06 07:31:54.000000 UTC,#f2b927,3,"Caramel, Grain","Cinnamon, Malty",2,"Malty, Toasted Oak",
+212,2,MBR,201,243,6,Irish Luck at Seven Grand,11,John's Lane,2025-11-06 07:31:54.000000 UTC,#e9a60e,3,"Apricot, Honey","Butterscotch, Oak",1,"Sweet, Warm",
+213,2,MBR,201,243,6,Irish Luck at Seven Grand,9,Blackpitts,2025-11-06 07:31:54.000000 UTC,#f6ca4c,2,"Mesquite Smoke, Peat",Smoke,3,"Charred Oak, Leather",
+214,2,MBR,202,245,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:42:21.000000 UTC,inherit,0,,,0,,
+215,2,MBR,202,245,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:42:21.000000 UTC,inherit,0,,,0,,
+216,2,MBR,202,245,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:42:21.000000 UTC,inherit,0,,,0,,
+217,2,MBR,203,247,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:48:31.000000 UTC,#e7990b,3,Orange Peel,Spice,2,,I taste grassy bites
+218,2,MBR,203,247,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:48:31.000000 UTC,#e79b0e,3,,"Black Pepper, Clove, Spice",3,"Black Pepper, Tannins",Oddly tastes like a bourbon to me
+219,2,MBR,203,247,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:48:31.000000 UTC,#e8a210,4,"Fudge, Toffee, Vanilla","Cinnamon, Orange Zest",1,"Dry, Earthy Spice",This one is my fave
+220,2,MBR,204,249,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:43:22.000000 UTC,inherit,0,,,0,,
+221,2,MBR,204,249,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:43:22.000000 UTC,inherit,0,,,0,,
+222,2,MBR,204,249,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:43:22.000000 UTC,inherit,0,,,0,,
+223,2,MBR,167,175,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:50:20.000000 UTC,#f5c748,4,"Bright Fruit, Orange Peel, Sweet","burnt toast, Butter, Cream, Spice, Vanilla",3,Caramel,Long game on the finish is surprising.
+224,2,MBR,167,175,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:50:20.000000 UTC,#f1b721,4,"Banana, Bright Fruit, Maple","Clove, Malty, Wood",1,"Black Pepper, Oak",Had before and enjoy it 
+225,2,MBR,167,175,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:50:20.000000 UTC,#e9a60d,4,"Caramel, Oak, Vanilla","Charred Oak, Clove, Cream Soda",3,"Caramel, Charred Oak, Earthy, Earthy Spice, Warm",Yum.
+226,2,MBR,205,251,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:51:41.000000 UTC,#de7a12,3,"Sweet, Toffee","Butter, Honey",2,Toffee,
+227,2,MBR,205,251,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:51:41.000000 UTC,#d0542e,4,"Banana, Bright Fruit, Chocolate","Malty, Spice, Vanilla, Wood",2,,
+228,2,MBR,205,251,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:51:41.000000 UTC,#f0b620,1,"Oak, Orange Peel",,1,"Charred Oak, Dry, Earthy",
+229,2,MBR,206,253,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:48:57.000000 UTC,inherit,4,"Orange Peel, Toffee","Butter, Spice, Vanilla",2,Caramel,
+230,2,MBR,206,253,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:48:57.000000 UTC,inherit,4,"Banana, Cherry, Cinnamon, Maple","Black Pepper, Spice, Sugary, Vanilla, Wood",1,"Banana, Black Pepper, Maple, Tannins",
+231,2,MBR,206,253,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:48:57.000000 UTC,inherit,4,"Caramel, Cherry, Sweet, Vanilla","Cinnamon, Orange Zest",2,"Caramel, Warm",
+232,2,MBR,207,255,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:49:29.000000 UTC,#e9aa0a,4,"Bright Fruit, Toffee","Butter, Honey",3,Earthy,
+233,2,MBR,207,255,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:49:29.000000 UTC,#f1b824,2,"Banana, Bright Fruit","Malty, Wood",2,,
+234,2,MBR,207,255,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:49:29.000000 UTC,#e69605,5,Oak,Charred Oak,1,"Charred Oak, Dry, Warm",
+235,2,MBR,181,203,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:50:03.000000 UTC,#e79a0d,4,"Bright Fruit, Orange Peel","Spice, Vanilla",1,"Dry, Earthy",
+236,2,MBR,181,203,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:50:03.000000 UTC,#eaac08,3,"Banana, Cherry, Chocolate, Orange","Black Pepper, Malty, Sugary, Wood",2,"Black Pepper, Maple, Oak",
+237,2,MBR,181,203,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:50:03.000000 UTC,#e79c10,4,"Caramel, Sweet, Toffee, Vanilla","Charred Oak, Cinnamon, Cream Soda",3,"Charred Oak, Earthy Spice, Warm",
+238,2,MBR,208,257,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:52:03.000000 UTC,inherit,0,,,0,,
+239,2,MBR,208,257,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:52:03.000000 UTC,inherit,0,,,0,,
+240,2,MBR,208,257,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:52:03.000000 UTC,inherit,0,,,0,,
+241,2,MBR,209,259,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:52:33.000000 UTC,#dd7615,4,Orange Peel,"Bitter, Honey",2,Toffee,
+242,2,MBR,209,259,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:52:33.000000 UTC,#e1820d,3,Banana,Spice,2,"Banana, Black Pepper",
+243,2,MBR,209,259,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:52:33.000000 UTC,#bb3c2b,4,"Caramel, Cherry, Sweet","Charred Oak, Orange Zest",1,"Caramel, Warm",
+244,2,MBR,210,261,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:42:58.000000 UTC,inherit,0,,,0,,
+245,2,MBR,210,261,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:42:58.000000 UTC,inherit,0,,,0,,
+246,2,MBR,210,261,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:42:58.000000 UTC,inherit,0,,,0,,
+247,2,MBR,172,185,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-07-19 01:29:44.000000 UTC,inherit,0,,,0,,
+248,2,MBR,172,185,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-07-19 01:29:44.000000 UTC,inherit,0,,,0,,
+249,2,MBR,172,185,7,The Gentlemen's Dram,24,Longbranch,2025-07-19 01:29:44.000000 UTC,inherit,0,,,0,,
+250,2,MBR,211,263,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:51:29.000000 UTC,inherit,4,"biscuits, Sweet, Toffee","Honey, Vanilla",2,Caramel,
+251,2,MBR,211,263,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:51:29.000000 UTC,inherit,3,Maple,Sugary,2,Banana,
+252,2,MBR,211,263,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:51:29.000000 UTC,inherit,0,,,0,,
+253,2,MBR,212,265,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:43:11.000000 UTC,inherit,0,,,0,,
+254,2,MBR,212,265,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:43:11.000000 UTC,inherit,0,,,0,,
+255,2,MBR,212,265,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:43:11.000000 UTC,inherit,0,,,0,,
+256,2,MBR,213,267,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 07:37:51.000000 UTC,#e7a013,3,Toffee,"Butter, Cream",3,"Caramel, Toffee",
+257,2,MBR,213,267,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 07:37:51.000000 UTC,#e59203,3,"Banana, Maple",Vanilla,2,Maple,
+258,2,MBR,213,267,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 07:37:51.000000 UTC,#de6e1e,4,"Caramel, Orange Peel","Cinnamon, Orange Zest",3,Caramel,
+259,2,MBR,214,269,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:42:40.000000 UTC,inherit,0,,,0,,
+260,2,MBR,214,269,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:42:40.000000 UTC,inherit,0,,,0,,
+261,2,MBR,214,269,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:42:40.000000 UTC,inherit,0,,,0,,
+262,2,MBR,215,271,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:49:33.000000 UTC,#e8a30f,4,Sweet,"Honey, Vanilla",2,Caramel,
+263,2,MBR,215,271,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:49:33.000000 UTC,#eaac08,5,Banana,Wood,2,"Banana, Nutmeg, Oak",
+264,2,MBR,215,271,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:49:33.000000 UTC,#e79b0e,5,Oak,Charred Oak,2,"Charred Oak, Earthy, Earthy Spice",
+265,2,MBR,216,273,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 06:46:26.000000 UTC,#f5c94c,3,biscuits,Bitter,1,Dry,first time trier.  I don’t taste the flavor yet. Just alcohol. I hope to figure that out.
+266,2,MBR,216,273,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 06:46:26.000000 UTC,#c1432d,0,,Black Pepper,2,,
+267,2,MBR,216,273,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 06:46:26.000000 UTC,inherit,0,,,2,,"So sorry, I can’t tell the difference."
+268,2,MBR,217,275,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:50:11.000000 UTC,#e79c10,4,Orange Peel,"Honey, Spice, Vanilla",2,Dry,
+269,2,MBR,217,275,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:50:11.000000 UTC,#f6bf37,5,"Banana, Cherry, Pineapple","Malty, Spice, Wood",2,Oak,
+270,2,MBR,217,275,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:50:11.000000 UTC,inherit,0,"Caramel, Sweet, Toffee, Vanilla","Clove, Cream Soda",2,"Caramel, Charred Oak, Earthy Spice, Warm",
+271,2,MBR,218,277,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:50:13.000000 UTC,#eaac08,2,Orange Peel,"Bitter, Spice",1,Earthy,
+272,2,MBR,218,277,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:50:13.000000 UTC,inherit,2,"Banana, Bright Fruit","Malty, Spice, Wood",2,"Maple, Oak, Tannins",
+273,2,MBR,218,277,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:50:13.000000 UTC,inherit,4,"Cherry, Oak, Orange Peel","Charred Oak, Clove, Orange Zest",2,"Charred Oak, Earthy Spice, Warm",
+274,2,MBR,219,279,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:56:01.000000 UTC,inherit,4,"Bright Fruit, Orange Peel","Baking Spices, Bitter, Spice",2,Earthy,
+275,2,MBR,219,279,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:56:01.000000 UTC,inherit,4,Cherry,"Clove, Malty, Sugary",2,Oak,
+276,2,MBR,219,279,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:56:01.000000 UTC,inherit,4,"Caramel, Toffee, Vanilla",Charred Oak,2,Earthy Spice,
+277,2,MBR,220,281,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:58:38.000000 UTC,#e79d12,3,"Orange Peel, Toffee","Baking Spices, Cream, Honey, Spice",1,"Dry, Earthy",
+278,2,MBR,220,281,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:58:38.000000 UTC,#e69403,4,"Banana, Bright Fruit, Cherry, Pineapple","Apple, Chocolate, Malty, Vanilla, Wood",2,"Black Pepper, Maple, Oak, Tannins",
+279,2,MBR,220,281,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:58:38.000000 UTC,#f1b723,4,"Caramel, Fudge, Oak, Toffee, Vanilla",Charred Oak,2,"Charred Oak, Earthy, Warm",The earthy notes come on a lot stronger than any of the spice elements 
+280,2,MBR,221,283,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:51:38.000000 UTC,#fef1a8,3,"biscuits, Bright Fruit, Orange Peel, Sweet","Baking Spices, Butter, Cream, Honey, Spice",1,"Caramel, Toffee",Great nose. A classic Irish whiskey that reminds me of sweet biscuits. 
+281,2,MBR,221,283,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:51:38.000000 UTC,#fbe66f,4,"Banana, Cinnamon, Maple","Clove, Malty, Spice, Wood",2,"Oak, Tannins",A good blended scotch. The nose and pallets are a little different. It's got a lot of punch on the finish and feels a little flat on the pallet 
+282,2,MBR,221,283,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:51:38.000000 UTC,inherit,0,,,0,,
+283,2,MBR,222,285,7,The Gentlemen's Dram,7,Tullamore D.E.W.,2025-06-25 04:42:44.000000 UTC,inherit,0,,,0,,
+284,2,MBR,222,285,7,The Gentlemen's Dram,44,Monkey Shoulder,2025-06-25 04:42:44.000000 UTC,inherit,0,,,0,,
+285,2,MBR,222,285,7,The Gentlemen's Dram,24,Longbranch,2025-06-25 04:42:44.000000 UTC,inherit,0,,,0,,
+286,2,MBR,177,195,8,Kinfolk Preview,54,12 Year Old,2025-08-16 21:10:37.000000 UTC,#fad64a,3,"Coconut Oil, Oak","Apple, Cinnamon, Ginger",1,Sherry,Finish also tasted like dog water. 
+287,2,MBR,177,195,8,Kinfolk Preview,27,Single Malt 10 Year,2025-08-16 21:10:37.000000 UTC,inherit,0,,,0,,
+288,2,MBR,177,195,8,Kinfolk Preview,40,Wee Beastie,2025-08-16 21:10:37.000000 UTC,inherit,0,,,0,,
+289,2,MBR,177,195,8,Kinfolk Preview,26,American Oak 12 Year,2025-08-16 21:10:37.000000 UTC,inherit,0,,,0,,
+290,2,MBR,177,195,8,Kinfolk Preview,29,Octomore 13.2,2025-08-16 21:10:37.000000 UTC,inherit,0,,,0,,
+291,2,MBR,167,175,8,Kinfolk Preview,54,12 Year Old,2025-07-10 04:23:47.000000 UTC,inherit,0,,,0,,
+292,2,MBR,167,175,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-10 04:23:47.000000 UTC,inherit,0,,,0,,
+293,2,MBR,167,175,8,Kinfolk Preview,40,Wee Beastie,2025-07-10 04:23:47.000000 UTC,inherit,0,,,0,,
+294,2,MBR,167,175,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-10 04:23:47.000000 UTC,inherit,0,,,0,,
+295,2,MBR,167,175,8,Kinfolk Preview,29,Octomore 13.2,2025-07-10 04:23:47.000000 UTC,inherit,0,,,0,,
+296,2,MBR,181,203,8,Kinfolk Preview,54,12 Year Old,2025-07-08 23:42:24.000000 UTC,inherit,0,,,0,,
+297,2,MBR,181,203,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-08 23:42:24.000000 UTC,inherit,0,,,0,,
+298,2,MBR,181,203,8,Kinfolk Preview,40,Wee Beastie,2025-07-08 23:42:24.000000 UTC,inherit,0,,,0,,
+299,2,MBR,181,203,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-08 23:42:24.000000 UTC,inherit,0,,,0,,
+300,2,MBR,172,185,8,Kinfolk Preview,54,12 Year Old,2025-07-10 01:26:18.000000 UTC,#f6cb4c,0,Oak,,1,,Getting some marshmallow sweetness on the nose.
+301,2,MBR,172,185,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-10 01:26:18.000000 UTC,#f9db54,3,Peat,"Oak, Pepper",2,,
+302,2,MBR,172,185,8,Kinfolk Preview,40,Wee Beastie,2025-07-10 01:26:18.000000 UTC,inherit,0,,,0,,
+303,2,MBR,172,185,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-10 01:26:18.000000 UTC,inherit,0,,,0,,
+304,2,MBR,172,185,8,Kinfolk Preview,29,Octomore 13.2,2025-07-10 01:26:18.000000 UTC,inherit,0,,,0,,
+305,2,MBR,186,213,8,Kinfolk Preview,54,12 Year Old,2025-07-10 04:24:10.000000 UTC,inherit,0,,,0,,
+306,2,MBR,186,213,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-10 04:24:10.000000 UTC,inherit,0,,,0,,
+307,2,MBR,186,213,8,Kinfolk Preview,40,Wee Beastie,2025-07-10 04:24:10.000000 UTC,inherit,0,,,0,,
+308,2,MBR,186,213,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-10 04:24:10.000000 UTC,inherit,0,,,0,,
+309,2,MBR,186,213,8,Kinfolk Preview,29,Octomore 13.2,2025-07-10 04:24:10.000000 UTC,inherit,0,,,0,,
+310,2,MBR,165,171,8,Kinfolk Preview,54,12 Year Old,2025-07-09 19:39:59.000000 UTC,inherit,0,,,0,,
+311,2,MBR,165,171,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-09 19:39:59.000000 UTC,inherit,0,,,0,,
+312,2,MBR,165,171,8,Kinfolk Preview,40,Wee Beastie,2025-07-09 19:39:59.000000 UTC,inherit,0,,,0,,
+313,2,MBR,165,171,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-09 19:39:59.000000 UTC,inherit,0,,,0,,
+314,2,MBR,165,171,8,Kinfolk Preview,29,Octomore 13.2,2025-07-09 19:39:59.000000 UTC,inherit,0,,,0,,
+315,2,MBR,223,287,8,Kinfolk Preview,54,12 Year Old,2025-07-29 21:28:55.000000 UTC,inherit,0,,,0,,
+316,2,MBR,223,287,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-29 21:28:55.000000 UTC,inherit,0,,,0,,
+317,2,MBR,223,287,8,Kinfolk Preview,40,Wee Beastie,2025-07-29 21:28:55.000000 UTC,inherit,0,,,0,,
+318,2,MBR,223,287,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-29 21:28:55.000000 UTC,inherit,0,,,0,,
+319,2,MBR,223,287,8,Kinfolk Preview,29,Octomore 13.2,2025-07-29 21:28:55.000000 UTC,inherit,0,,,0,,
+320,2,MBR,224,289,8,Kinfolk Preview,54,12 Year Old,2025-07-29 21:35:04.000000 UTC,#f1b824,0,,,2,,
+321,2,MBR,224,289,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-29 21:35:04.000000 UTC,inherit,0,,,0,,
+322,2,MBR,224,289,8,Kinfolk Preview,40,Wee Beastie,2025-07-29 21:35:04.000000 UTC,inherit,0,,,0,,
+323,2,MBR,224,289,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-29 21:35:04.000000 UTC,inherit,0,,,0,,
+324,2,MBR,224,289,8,Kinfolk Preview,29,Octomore 13.2,2025-07-29 21:35:04.000000 UTC,inherit,0,,,0,,
+325,2,MBR,190,221,8,Kinfolk Preview,54,12 Year Old,2025-07-10 04:23:53.000000 UTC,inherit,0,,,0,,
+326,2,MBR,190,221,8,Kinfolk Preview,27,Single Malt 10 Year,2025-07-10 04:23:53.000000 UTC,inherit,0,,,0,,
+327,2,MBR,190,221,8,Kinfolk Preview,40,Wee Beastie,2025-07-10 04:23:53.000000 UTC,inherit,0,,,0,,
+328,2,MBR,190,221,8,Kinfolk Preview,26,American Oak 12 Year,2025-07-10 04:23:53.000000 UTC,inherit,0,,,0,,
+329,2,MBR,190,221,8,Kinfolk Preview,29,Octomore 13.2,2025-07-10 04:23:53.000000 UTC,inherit,0,,,0,,
+330,2,MBR,181,203,9,ID4 Flight Preview,1,1870 Original Batch,2025-07-10 00:32:46.000000 UTC,inherit,0,,,0,,
+331,2,MBR,181,203,9,ID4 Flight Preview,6,Straight Bourbon Whiskey,2025-07-10 00:32:46.000000 UTC,inherit,0,,,0,,
+332,2,MBR,181,203,9,ID4 Flight Preview,20,9 Year Old Bourbon Whiskey,2025-07-10 00:32:46.000000 UTC,inherit,0,,,0,,
+333,2,MBR,181,203,9,ID4 Flight Preview,52,Double Oak,2025-07-10 00:32:46.000000 UTC,inherit,0,,,0,,
+334,2,MBR,208,257,9,ID4 Flight Preview,1,1870 Original Batch,2025-07-06 23:15:47.000000 UTC,inherit,0,,,0,,
+335,2,MBR,208,257,9,ID4 Flight Preview,6,Straight Bourbon Whiskey,2025-07-06 23:15:47.000000 UTC,inherit,0,,,0,,
+336,2,MBR,208,257,9,ID4 Flight Preview,20,9 Year Old Bourbon Whiskey,2025-07-06 23:15:47.000000 UTC,inherit,0,,,0,,
+337,2,MBR,208,257,9,ID4 Flight Preview,52,Double Oak,2025-07-06 23:15:47.000000 UTC,inherit,0,,,0,,
+338,2,MBR,172,185,9,ID4 Flight Preview,1,1870 Original Batch,2025-07-04 23:38:20.000000 UTC,#eaac08,3,Clove,Oak,1,Toasted Oak,"Sweet nose, need to come back to this one 
+Bitter & strong oak on palate "
+339,2,MBR,172,185,9,ID4 Flight Preview,6,Straight Bourbon Whiskey,2025-07-04 23:38:20.000000 UTC,#fceb83,3,"Leather, Toffee","Dry, Oak",3,"Dry, Leather, Oak","Sweet sweet, fruity nose
+
+2nd round: fruity compote on nose. Jam
+
+Upped rating from 2 to 3
+"
+340,2,MBR,172,185,9,ID4 Flight Preview,20,9 Year Old Bourbon Whiskey,2025-07-04 23:38:20.000000 UTC,#f9ce4b,3,"Grain, Toasted Nuts, Vanilla","Baking Spices, Ground Pepper, Wood",3,"Baking Spices, Oak","Add dry on palate
+SWEET nose. Marshmallow...candy store nose
+
+Oak on nose after water...lost sweetness."
+341,2,MBR,172,185,9,ID4 Flight Preview,52,Double Oak,2025-07-04 23:38:20.000000 UTC,#e07f0f,4,"Caramel, Chocolate, Dark Fruit, Honey, Vanilla",Spice,3,,Strong caramel nose
+342,2,MBR,165,171,9,ID4 Flight Preview,1,1870 Original Batch,2025-07-04 23:37:45.000000 UTC,#e79e14,3,"Cinnamon, Clove","Grapefruit, Oak",1,"Toasted Oak, White Pepper","Bitter citrus like grapefruit peel, strong root"
+343,2,MBR,165,171,9,ID4 Flight Preview,6,Straight Bourbon Whiskey,2025-07-04 23:37:45.000000 UTC,#f6c544,3,"Leather, Orange Peel","Dry, Oak",1,"Dry, Leather, Oak",Butterscotch nose
+344,2,MBR,165,171,9,ID4 Flight Preview,20,9 Year Old Bourbon Whiskey,2025-07-04 23:37:45.000000 UTC,#ecb00f,4,"Grain, Oak, Vanilla","Baking Spices, Caramel, Ground Pepper, Wood",3,"Oak, Tobacco Leaf",Warm finish
+345,2,MBR,165,171,9,ID4 Flight Preview,52,Double Oak,2025-07-04 23:37:45.000000 UTC,#e38a08,4,"Caramel, Chocolate, Honey","Apple, Caramel, Dark Fruit, Spice",4,"Apple, Honey","Dry, woody, spicy"
+346,2,MBR,214,269,9,ID4 Flight Preview,1,1870 Original Batch,2025-07-08 04:05:31.000000 UTC,inherit,0,,,0,,
+347,2,MBR,214,269,9,ID4 Flight Preview,6,Straight Bourbon Whiskey,2025-07-08 04:05:31.000000 UTC,inherit,0,,,0,,
+348,2,MBR,214,269,9,ID4 Flight Preview,20,9 Year Old Bourbon Whiskey,2025-07-08 04:05:31.000000 UTC,inherit,0,,,0,,
+349,2,MBR,214,269,9,ID4 Flight Preview,52,Double Oak,2025-07-08 04:05:31.000000 UTC,inherit,0,,,0,,
+350,2,MBR,220,281,9,ID4 Flight Preview,1,1870 Original Batch,2025-07-07 11:02:28.000000 UTC,inherit,0,,,0,,
+351,2,MBR,220,281,9,ID4 Flight Preview,6,Straight Bourbon Whiskey,2025-07-07 11:02:28.000000 UTC,inherit,0,,,0,,
+352,2,MBR,220,281,9,ID4 Flight Preview,20,9 Year Old Bourbon Whiskey,2025-07-07 11:02:28.000000 UTC,inherit,0,,,0,,
+353,2,MBR,220,281,9,ID4 Flight Preview,52,Double Oak,2025-07-07 11:02:28.000000 UTC,inherit,0,,,0,,
+354,2,MBR,172,185,10,Milam & Greene,33,Provisions Bourbon,2025-10-21 18:26:31.000000 UTC,inherit,0,,,0,,
+355,2,MBR,172,185,10,Milam & Greene,2,Single Barrel Straight Bourbon,2025-10-21 18:26:31.000000 UTC,inherit,0,,,0,,
+356,2,MBR,172,185,10,Milam & Greene,39,Triple Cask Straight Bourbon,2025-10-21 18:26:31.000000 UTC,inherit,0,,,0,,
+357,2,MBR,172,185,10,Milam & Greene,34,Guadalupe Bass Straight Bourbon,2025-10-21 18:26:31.000000 UTC,inherit,0,,,0,,
+358,2,MBR,172,185,10,Milam & Greene,21,Bottled in Bond Straight Bourbon,2025-10-21 18:26:31.000000 UTC,inherit,0,,,0,,
+359,2,MBR,172,185,10,Milam & Greene,13,Very Small Batch Straight Bourbon,2025-10-21 18:26:31.000000 UTC,inherit,0,,,0,,
+360,2,MBR,164,169,10,Milam & Greene,33,Provisions Bourbon,2025-10-23 04:22:17.000000 UTC,inherit,0,,,0,,
+361,2,MBR,164,169,10,Milam & Greene,2,Single Barrel Straight Bourbon,2025-10-23 04:22:17.000000 UTC,inherit,0,,,0,,
+362,2,MBR,164,169,10,Milam & Greene,39,Triple Cask Straight Bourbon,2025-10-23 04:22:17.000000 UTC,inherit,0,,,0,,
+363,2,MBR,164,169,10,Milam & Greene,34,Guadalupe Bass Straight Bourbon,2025-10-23 04:22:17.000000 UTC,inherit,0,,,0,,
+364,2,MBR,164,169,10,Milam & Greene,21,Bottled in Bond Straight Bourbon,2025-10-23 04:22:17.000000 UTC,inherit,0,,,0,,
+365,2,MBR,164,169,10,Milam & Greene,13,Very Small Batch Straight Bourbon,2025-10-23 04:22:17.000000 UTC,inherit,0,,,0,,
+366,2,MBR,165,171,10,Milam & Greene,33,Provisions Bourbon,2025-10-23 08:04:03.000000 UTC,inherit,0,,,0,,
+367,2,MBR,165,171,10,Milam & Greene,2,Single Barrel Straight Bourbon,2025-10-23 08:04:03.000000 UTC,inherit,0,,,0,,
+368,2,MBR,165,171,10,Milam & Greene,39,Triple Cask Straight Bourbon,2025-10-23 08:04:03.000000 UTC,inherit,0,,,0,,
+369,2,MBR,165,171,10,Milam & Greene,34,Guadalupe Bass Straight Bourbon,2025-10-23 08:04:03.000000 UTC,inherit,0,,,0,,
+370,2,MBR,165,171,10,Milam & Greene,21,Bottled in Bond Straight Bourbon,2025-10-23 08:04:03.000000 UTC,inherit,0,,,0,,
+371,2,MBR,165,171,10,Milam & Greene,13,Very Small Batch Straight Bourbon,2025-10-23 08:04:03.000000 UTC,inherit,0,,,0,,
+372,2,MBR,225,291,11,Katy Flights & Bites,22,Small Batch Straight Bourbon Whiskey,2025-06-16 22:27:43.000000 UTC,inherit,0,,,0,,
+373,2,MBR,225,291,11,Katy Flights & Bites,50,Straight Bourbon Whiskey,2025-06-16 22:27:43.000000 UTC,#e8a210,4,Wet Dog,"Brown Sugar, Honey, Vanilla",3,"Chocolate, Spicy",
+374,2,MBR,225,291,11,Katy Flights & Bites,12,Bottled in Bond,2025-06-16 22:27:43.000000 UTC,inherit,0,,,0,,
+375,2,MBR,225,291,11,Katy Flights & Bites,19,Single Barrel,2025-06-16 22:27:43.000000 UTC,inherit,0,,,0,,
+376,2,MBR,172,185,11,Katy Flights & Bites,22,Small Batch Straight Bourbon Whiskey,2025-06-13 06:58:17.000000 UTC,#e0800f,3,"Oak, Sweet","Vanilla, Warm, Wood",1,Cinnamon,"Warmth in the finish. Nothing jumped out at me.
+
+2nd time around, I found mint (and a lot of it) on the nose. More vanilla on the nose. Also got that cinnamon bite at the finish! "
+377,2,MBR,172,185,11,Katy Flights & Bites,50,Straight Bourbon Whiskey,2025-06-13 06:58:17.000000 UTC,#fff7c5,4,"Charred Oak, Oak, Raisin, Vanilla, Wet Dog","Black Pepper, Charred Oak",1,Charred Oak,"4th and Last whiskey of the flight. Sweet nose, some spice on the palate.
+
+After letting it rest, found the wet dog at the nose along with the charred oak!"
+378,2,MBR,172,185,11,Katy Flights & Bites,12,Bottled in Bond,2025-06-13 06:58:17.000000 UTC,#f7c039,3,"Carmel, Sweet","Black Pepper, Caramel",3,Wood,"3rd whiskey of the night.
+
+2nd time around (after Basil Hayden) I smell Cola."
+379,2,MBR,172,185,11,Katy Flights & Bites,19,Single Barrel,2025-06-13 06:58:17.000000 UTC,#fbe064,2,"Sweet, Vanilla",Cinnamon,2,"Herbal, Licorice, Oak","Marshmallow on the nose.
+
+2nd time around, getting stale cola on the nose as well as oak. Also getting more oak on the finish than the first time around. Also oak and spice
+
+Stronger cinnamon on the palate than first time.
+
+"
+380,2,MBR,226,293,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-16 22:27:17.000000 UTC,inherit,0,,,0,,
+381,2,MBR,226,293,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-16 22:27:17.000000 UTC,inherit,0,,,0,,
+382,2,MBR,226,293,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-16 22:27:17.000000 UTC,inherit,0,,,0,,
+383,2,MBR,226,293,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-16 22:27:17.000000 UTC,inherit,0,,,0,,
+384,2,MBR,227,295,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 05:43:45.000000 UTC,#d85c2c,3,"Butter, Grain",Oak,3,Warm,
+385,2,MBR,227,295,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 05:43:45.000000 UTC,#f6c544,0,"Vanilla, Warm",,2,,
+386,2,MBR,227,295,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 05:43:45.000000 UTC,#cb4e2f,2,"Cherry, Maple","Baking Spices, Rye Spice",2,Warm,
+387,2,MBR,227,295,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 05:43:45.000000 UTC,#d2562d,3,"Baking Spices, Cinnamon","Bitter, Herbal",3,Earthy,
+388,2,MBR,184,209,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-15 09:45:58.000000 UTC,inherit,0,,,0,,
+389,2,MBR,184,209,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-15 09:45:58.000000 UTC,inherit,0,,,0,,
+390,2,MBR,184,209,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-15 09:45:58.000000 UTC,inherit,0,,,0,,
+391,2,MBR,184,209,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-15 09:45:58.000000 UTC,inherit,0,,,0,,
+392,2,MBR,228,297,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 05:18:39.000000 UTC,#e06727,3,Sweet Corn,Oak,2,"Oak, Warm",
+393,2,MBR,228,297,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 05:18:39.000000 UTC,#dc7218,3,"Oak, Sweet","Butter, Spice",1,"Oak, Warm",
+394,2,MBR,228,297,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 05:18:39.000000 UTC,#e79b0f,3,"Fruity, Honey",Baking Spices,2,"Cinnamon, Warm",
+395,2,MBR,228,297,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 05:18:39.000000 UTC,#e06628,5,"Brown Sugar, Vanilla","Spicy, Vanilla",3,"Orange Peel, Spice, Warm",
+396,2,MBR,229,299,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 05:58:49.000000 UTC,#f6cb4c,3,"Butter, Cream, Sweet","Bitter, Oak, Wood",3,"Oak, Toasted Nuts","Strong aftertaste, I was surprised that the note did not match the taste"
+397,2,MBR,229,299,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 05:58:49.000000 UTC,#f9da52,3,"Spice, Vanilla","Butter, Caramel",3,Warm,very very creamy
+398,2,MBR,229,299,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 05:58:49.000000 UTC,#fad44a,4,Maple,Caramel,2,"Butter, Cola, Vanilla, Warm","Very smooth and creamy when drinking, slick, resembles vanilla coke"
+399,2,MBR,229,299,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 05:58:49.000000 UTC,#f6c747,5,"Baking Spices, Brown Sugar","Corn, Toffee, Vanilla",2,"Malty, Spice, Warm",
+400,2,MBR,172,185,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 05:26:19.000000 UTC,#f9da53,3,"Butter, Cream, Sweet",,2,"Oak, Warm","Vanilla & honey on nose
+"
+401,2,MBR,172,185,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 05:26:19.000000 UTC,#fdec8b,3,"Oak, Spice, Sweet, Vanilla","Oak, Spice",2,"Bitter, Oak, Spice",
+402,2,MBR,172,185,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 05:26:19.000000 UTC,#f5c749,4,"Cherry, Citrus, Fruity","Baking Spices, Caramel, Oak",2,Warm,
+403,2,MBR,172,185,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 05:26:19.000000 UTC,inherit,0,,,0,,
+404,2,MBR,230,301,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 05:56:27.000000 UTC,#e8a112,4,"Cream, Sweet","Butter, Earthy",2,Oak,Vanilla - nose. 
+405,2,MBR,230,301,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 05:56:27.000000 UTC,inherit,4,Spice,"Earthy, Spice",3,"Bitter, Salty, Spice",
+406,2,MBR,230,301,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 05:56:27.000000 UTC,inherit,4,Maple,Rye Spice,2,Cinnamon,
+407,2,MBR,230,301,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 05:56:27.000000 UTC,inherit,5,"Brown Sugar, Cinnamon","Spicy, Toffee, Vanilla",2,"Spice, Warm",
+408,2,MBR,224,289,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-16 22:45:59.000000 UTC,inherit,0,,,0,,
+409,2,MBR,224,289,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-16 22:45:59.000000 UTC,inherit,0,,,0,,
+410,2,MBR,224,289,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-16 22:45:59.000000 UTC,inherit,0,,,0,,
+411,2,MBR,224,289,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-16 22:45:59.000000 UTC,inherit,0,,,0,,
+412,2,MBR,231,303,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 06:00:10.000000 UTC,inherit,3,"Cream, Sweet, Toasted Oak","Oak, Sweet Corn, Wood",2,"Oak, Toasted Nuts, Warm",
+413,2,MBR,231,303,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 06:00:10.000000 UTC,inherit,3,"Oak, Vanilla, Warm",Sweet Corn,2,"Apricot, Spice",
+414,2,MBR,231,303,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 06:00:10.000000 UTC,inherit,3,"Honey, Vanilla","Baking Spices, Wood",2,"Cinnamon, Warm",
+415,2,MBR,231,303,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 06:00:10.000000 UTC,inherit,3,"Cinnamon, Oak",Toffee,2,"Spice, Warm",
+416,2,MBR,232,305,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 05:58:13.000000 UTC,#e79c10,3,"Sweet, Sweet Corn","Bitter, Oak, Wood",2,Toasted Nuts,
+417,2,MBR,232,305,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 05:58:13.000000 UTC,#dc7218,3,"Spice, Sweet",,4,Apricot,
+418,2,MBR,232,305,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 05:58:13.000000 UTC,#e8a40f,3,Maple,"Baking Spices, Caramel",3,"Cola, Vanilla, Warm",
+419,2,MBR,232,305,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 05:58:13.000000 UTC,#f6c038,4,"Brown Sugar, Cinnamon, Vanilla","liquorice, Spicy, Toffee",4,"Malty, Orange Peel, Spice",
+420,2,MBR,233,307,12,Bourbon Trek Woodlands,51,US Small Batch Bourbon,2025-09-17 06:00:05.000000 UTC,#f5c94c,4,"Cream, Sweet",Butter,3,Warm,Vanilla nose
+421,2,MBR,233,307,12,Bourbon Trek Woodlands,43,Rowan's Creek,2025-09-17 06:00:05.000000 UTC,#e1820d,4,"Spice, Vanilla","Caramel, Spice",3,Warm,
+422,2,MBR,233,307,12,Bourbon Trek Woodlands,48,Pot Still Reserve Bourbon,2025-09-17 06:00:05.000000 UTC,inherit,3,,Wood,1,,
+423,2,MBR,233,307,12,Bourbon Trek Woodlands,41,Single Barrel Bourbon,2025-09-17 06:00:05.000000 UTC,inherit,5,"Brown Sugar, Vanilla",Toffee,3,"Spice, Warm",
+424,2,MBR,234,309,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 06:23:46.000000 UTC,#fad54a,3,"Sweet, Vanilla","Baking Spices, Cherry, Oak, Vanilla",2,"Smooth, Vanilla",Good baseline bourbon
+425,2,MBR,234,309,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 06:23:46.000000 UTC,#f7c13b,5,"Dark Fruit, Fig, Leather, Vanilla",Oak,1,"Oak Tannins, Spice",My favorite go-to bourbon!
+426,2,MBR,234,309,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 06:23:46.000000 UTC,#ecb010,3,"Almond, Breadiness, Caramel, Vanilla","Cinnamon, Creamy, Honey, Smooth, Spice",3,"Sweet, Vanilla",Longer finish.
+427,2,MBR,234,309,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 06:23:46.000000 UTC,#f6bf37,4,"Grapefruit Zest, Tangerine","Cocoa, Spicy",2,Baking Spices,
+428,2,MBR,234,309,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 06:23:46.000000 UTC,#dc7317,4,"Cherry, Fig, Honey","Caramel, Sandalwood",2,"Cinnamon, Molasses, Orange Zest",Good spice
+429,2,MBR,235,311,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 07:12:09.000000 UTC,inherit,3,Orange Peel,Apricot,2,Warm,
+430,2,MBR,235,311,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 07:12:09.000000 UTC,inherit,2,"Dark Fruit, Fig, Plum",Dried Cherry,3,Spice,
+431,2,MBR,235,311,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 07:12:09.000000 UTC,inherit,4,Floral,"Spice, Sweet",2,Oak,
+432,2,MBR,235,311,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 07:12:09.000000 UTC,inherit,5,Peppercorn,Cured Leather,2,Baking Spices,
+433,2,MBR,235,311,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 07:12:09.000000 UTC,inherit,3,"Clove, Coffee",Ginger,2,"Molasses, Orange Zest",
+434,2,MBR,236,313,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 06:40:02.000000 UTC,#ecb110,4,"Oak, Orange Peel, Vanilla","Caramel, Oak",2,"Spice, Warm",
+435,2,MBR,236,313,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 06:40:02.000000 UTC,#f7c13a,5,"Fig, Toffee",Toffee,1,"Sweet, Warm",
+436,2,MBR,236,313,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 06:40:02.000000 UTC,#eaad07,4,"Almond, Caramel","Creamy, Spice",2,Honey,
+437,2,MBR,236,313,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 06:40:02.000000 UTC,#e38a08,5,Cinnamon,"Cardamom, Spicy",2,Baking Spices,
+438,2,MBR,236,313,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 06:40:02.000000 UTC,#dd7615,3,"Cherry, Clove",Apricot,2,Rye Spice,
+439,2,MBR,237,315,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 06:41:06.000000 UTC,#e8a40f,3,Oak,"Baking Spices, Fruity",3,"Dry, Spice, Warm",
+440,2,MBR,237,315,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 06:41:06.000000 UTC,#f2b928,4,Toffee,Pepper,1,"Spice, Sweet",
+441,2,MBR,237,315,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 06:41:06.000000 UTC,#e38a08,4,Vanilla,"Smooth, Sweet",3,"Honey, Oak, Sweet",
+442,2,MBR,237,315,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 06:41:06.000000 UTC,#e69505,5,"Cinnamon, Tangerine",Spicy,2,Baking Spices,
+443,2,MBR,237,315,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 06:41:06.000000 UTC,#e38909,4,Clove,"Ginger, Sandalwood",1,"Nutmeg, Rye Spice",
+444,2,MBR,238,317,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 06:15:43.000000 UTC,inherit,0,"Honey, Oak, Sweet, Vanilla","Caramel, Oak, Vanilla",2,,
+445,2,MBR,238,317,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 06:15:43.000000 UTC,#dd701a,0,"Leather, Oak, Toffee, Vanilla",,2,,
+446,2,MBR,238,317,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 06:15:43.000000 UTC,#f7c13c,0,"Almond, Caramel, Honeysuckle",,2,,
+447,2,MBR,238,317,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 06:15:43.000000 UTC,#f9d04b,0,"Cinnamon, Grapefruit Zest",,2,,
+448,2,MBR,238,317,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 06:15:43.000000 UTC,#f6c441,4,"Clove, Fig, Honey","Apricot, Caramel",1,"Molasses, Nutmeg, Rye Spice",
+449,2,MBR,172,185,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 06:40:04.000000 UTC,#f6cb4c,2,,Baking Spices,3,"Spice, Warm",I didn't pick up any notes that were suggested for the nose or palate.
+450,2,MBR,172,185,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 06:40:04.000000 UTC,#dc7317,3,"Leather, Oak, Vanilla","Baking Spices, Pepper",2,"Oak Tannins, Spice",Lots of vanilla in the nose. A little leather
+451,2,MBR,172,185,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 06:40:04.000000 UTC,#e69707,3,"Almond, Caramel, Vanilla","Cinnamon, Spice",2,Oak,Fruity nose on the 2nd tad5ing after whistlepig
+452,2,MBR,172,185,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 06:40:04.000000 UTC,#e9a90a,0,"Grapefruit Zest, Tangerine",Spicy,3,,"Vanilla nose.
+
+Cola nose"
+453,2,MBR,172,185,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 06:40:04.000000 UTC,#fad44a,0,Fig,Ginger,4,"Cinnamon, Rye Spice",
+454,2,MBR,239,319,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 06:12:41.000000 UTC,#f9d24b,3,"Sweet, Vanilla","Butterscotch, Caramel",2,"Caramel, Warm",
+455,2,MBR,239,319,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 06:12:41.000000 UTC,#f6c038,3,"Dark Fruit, Toffee",Caramel,2,"Oak Tannins, Warm",Would want a chip a of ice
+456,2,MBR,239,319,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 06:12:41.000000 UTC,#e8a211,2,"Floral, Honeysuckle",Spice,1,Sweet,Warm
+457,2,MBR,239,319,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 06:12:41.000000 UTC,#e79a0c,4,Cinnamon,"Cardamom, Cured Leather, Spicy",3,"Baking Spices, Vanilla",Warm
+458,2,MBR,239,319,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 06:12:41.000000 UTC,#df7d11,4,"Cherry, Clove, Fig",Ginger,2,"Cinnamon, Molasses, Rye Spice",
+459,2,MBR,165,171,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 05:07:08.000000 UTC,inherit,0,,,0,,
+460,2,MBR,165,171,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 05:07:08.000000 UTC,inherit,0,,,0,,
+461,2,MBR,165,171,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 05:07:08.000000 UTC,inherit,0,,,0,,
+462,2,MBR,165,171,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 05:07:08.000000 UTC,inherit,0,,,0,,
+463,2,MBR,165,171,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 05:07:08.000000 UTC,inherit,0,,,0,,
+464,2,MBR,232,305,13,Whiskey Flight & Dine,36,Kentucky Straight Bourbon,2025-04-30 06:10:45.000000 UTC,#e79f13,4,"Oak, Sweet, Vanilla",Oak,3,"Clean, Spice, Warm",Initially burns the back of the throat
+465,2,MBR,232,305,13,Whiskey Flight & Dine,8,10 Year Old Bourbon,2025-04-30 06:10:45.000000 UTC,#df7c11,4,Vanilla,Dried Cherry,2,"Oak Tannins, Spice, Sweet, Warm",
+466,2,MBR,232,305,13,Whiskey Flight & Dine,17,Special Reserve Wheated Bourbon,2025-04-30 06:10:45.000000 UTC,#d85d2b,3,"Floral, Honeysuckle, Vanilla","Apple, Cinnamon, Creamy, Honey, Pear, Smooth, soft fruit, Spice, Sweet",1,Oak,Maybe not a wheat fan
+467,2,MBR,232,305,13,Whiskey Flight & Dine,10,PiggyBack 100% Rye,2025-04-30 06:10:45.000000 UTC,#e9a70c,5,"Cinnamon, Grapefruit Zest, Tangerine","Cocoa, Spicy",3,"Citrus, Vanilla",Rye fan
+468,2,MBR,232,305,13,Whiskey Flight & Dine,31,"Straight Rye: ""The Artist""",2025-04-30 06:10:45.000000 UTC,#e0800f,4,"Cherry, Clove, Fig, Honey",Sandalwood,1,"Molasses, Nutmeg, Orange Zest, Rye Spice",
+469,2,MBR,165,171,14,Meet the Masters,14,Meet the Masters Sampling,2025-10-18 07:32:48.000000 UTC,inherit,0,,,0,,
+470,2,MBR,165,171,14,Meet the Masters,28,Meet the Masters Sampling,2025-10-18 07:32:48.000000 UTC,#edb214,5,"Breadiness, Floral, Malty, Mint","Clove, Pepper, Vanilla",3,"Butter, Hibiscus, Spice","“Legacy Reserve straight bourbon”
+N- Grass
+P- toffee, dark chocolate 
+F- charred oak"
+471,2,MBR,165,171,14,Meet the Masters,42,Meet the Masters Sampling,2025-10-18 07:32:48.000000 UTC,inherit,0,,,2,,
+472,2,MBR,165,171,14,Meet the Masters,47,Meet the Masters Sampling,2025-10-18 07:32:48.000000 UTC,#fad44a,3,"Cherry, Sweet, Toasted Oak","Cinnamon, Toasted Oak",3,"Dry, Floral, Ginger, Smoke","“Firehouse whiskey”
+N- grain
+P- spicy, vanilla
+F- butter, bitter"
+473,2,MBR,165,171,14,Meet the Masters,21,Bottled in Bond Straight Bourbon,2025-10-18 07:32:48.000000 UTC,inherit,0,,,0,,
+474,2,MBR,165,171,14,Meet the Masters,39,Triple Cask Straight Bourbon,2025-10-18 07:32:48.000000 UTC,inherit,0,,,0,,
+475,2,MBR,165,171,14,Meet the Masters,33,Provisions Bourbon,2025-10-18 07:32:48.000000 UTC,#f7cb4c,4,"Oak, Orange Zest, Tobacco","Cinnamon, Vanilla",2,"Burnt Sugar, Charred Oak, Cracked Pepper, Leather","N- cereal
+P- oak, tobacco
+F- dry"
+476,2,MBR,165,171,14,Meet the Masters,2,Single Barrel Straight Bourbon,2025-10-18 07:32:48.000000 UTC,inherit,0,,,0,,
+477,2,MBR,165,171,14,Meet the Masters,18,Unabridged Volume 3 Straight Bourbon Whiskey,2025-10-18 07:32:48.000000 UTC,inherit,0,,,0,,
+478,2,MBR,234,309,26,Bourbon 1st Flight,8,10 Year Old Bourbon,2025-05-09 20:53:12.000000 UTC,inherit,0,,,0,,
+479,2,MBR,234,309,26,Bourbon 1st Flight,17,Special Reserve Wheated Bourbon,2025-05-09 20:53:12.000000 UTC,inherit,0,,,0,,
+480,2,MBR,234,309,26,Bourbon 1st Flight,10,PiggyBack 100% Rye,2025-05-09 20:53:12.000000 UTC,inherit,0,,,0,,
+481,2,MBR,234,309,26,Bourbon 1st Flight,31,"Straight Rye: ""The Artist""",2025-05-09 20:53:12.000000 UTC,inherit,0,,,0,,
+482,2,MBR,172,185,26,Bourbon 1st Flight,8,10 Year Old Bourbon,2025-05-16 02:40:46.000000 UTC,#d95d2b,0,,,2,,
+483,2,MBR,172,185,26,Bourbon 1st Flight,17,Special Reserve Wheated Bourbon,2025-05-16 02:40:46.000000 UTC,inherit,0,,,0,,
+484,2,MBR,172,185,26,Bourbon 1st Flight,10,PiggyBack 100% Rye,2025-05-16 02:40:46.000000 UTC,inherit,0,,,0,,
+485,2,MBR,172,185,26,Bourbon 1st Flight,31,"Straight Rye: ""The Artist""",2025-05-16 02:40:46.000000 UTC,inherit,0,,,0,,
+486,2,MBR,239,319,26,Bourbon 1st Flight,8,10 Year Old Bourbon,2025-05-15 05:50:11.000000 UTC,inherit,0,,,0,,
+487,2,MBR,239,319,26,Bourbon 1st Flight,17,Special Reserve Wheated Bourbon,2025-05-15 05:50:11.000000 UTC,inherit,0,,,0,,
+488,2,MBR,239,319,26,Bourbon 1st Flight,10,PiggyBack 100% Rye,2025-05-15 05:50:11.000000 UTC,inherit,0,,,0,,
+489,2,MBR,239,319,26,Bourbon 1st Flight,31,"Straight Rye: ""The Artist""",2025-05-15 05:50:11.000000 UTC,inherit,0,,,0,,
+490,2,MBR,165,171,26,Bourbon 1st Flight,8,10 Year Old Bourbon,2025-05-16 02:36:50.000000 UTC,inherit,0,,,0,,
+491,2,MBR,165,171,26,Bourbon 1st Flight,17,Special Reserve Wheated Bourbon,2025-05-16 02:36:50.000000 UTC,inherit,0,,,0,,
+492,2,MBR,165,171,26,Bourbon 1st Flight,10,PiggyBack 100% Rye,2025-05-16 02:36:50.000000 UTC,inherit,0,,,0,,
+493,2,MBR,165,171,26,Bourbon 1st Flight,31,"Straight Rye: ""The Artist""",2025-05-16 02:36:50.000000 UTC,inherit,0,,,0,,
+494,2,MBR,232,305,26,Bourbon 1st Flight,8,10 Year Old Bourbon,2025-05-12 09:37:10.000000 UTC,inherit,0,,,0,,
+495,2,MBR,232,305,26,Bourbon 1st Flight,17,Special Reserve Wheated Bourbon,2025-05-12 09:37:10.000000 UTC,inherit,0,,,0,,
+496,2,MBR,232,305,26,Bourbon 1st Flight,10,PiggyBack 100% Rye,2025-05-12 09:37:10.000000 UTC,inherit,0,,,0,,
+497,2,MBR,232,305,26,Bourbon 1st Flight,31,"Straight Rye: ""The Artist""",2025-05-12 09:37:10.000000 UTC,inherit,0,,,0,,
+498,2,MBR,177,195,15,First Flight,8,10 Year Old Bourbon,2025-05-16 08:11:54.000000 UTC,#eeb317,0,,,2,,
+499,2,MBR,177,195,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 08:11:54.000000 UTC,inherit,0,,,0,,
+500,2,MBR,177,195,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 08:11:54.000000 UTC,inherit,0,,,0,,
+501,2,MBR,177,195,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 08:11:54.000000 UTC,inherit,0,,,0,,
+502,2,MBR,234,309,15,First Flight,8,10 Year Old Bourbon,2025-05-19 23:39:04.000000 UTC,inherit,0,,,0,,
+503,2,MBR,234,309,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-19 23:39:04.000000 UTC,inherit,0,,,0,,
+504,2,MBR,234,309,15,First Flight,10,PiggyBack 100% Rye,2025-05-19 23:39:04.000000 UTC,inherit,0,,,0,,
+505,2,MBR,234,309,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-19 23:39:04.000000 UTC,inherit,0,,,0,,
+506,2,MBR,240,321,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:49:42.000000 UTC,#feee95,5,"Oak, Vanilla","Baking Spices, Pepper",3,"Oak Tannins, Spice",Smells good taste great
+507,2,MBR,240,321,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:49:42.000000 UTC,#f9d24b,4,Light Oak,"Honey, Orange Zest, Vanilla",2,"Cinnamon, Toasted Oak",Light taste
+508,2,MBR,240,321,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:49:42.000000 UTC,#eeb318,3,"Cinnamon, Tangerine",Cardamom,4,"Baking Spices, Citrus",Has a strong taste
+509,2,MBR,240,321,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:49:42.000000 UTC,#fff8cb,3,"Cherry, Clove","Ginger, Sandalwood",4,"Nutmeg, Rye Spice",Very spice but smells light
+510,2,MBR,241,323,15,First Flight,8,10 Year Old Bourbon,2025-05-16 06:11:23.000000 UTC,#e59203,3,"Dark Fruit, Oak","Baking Spices, Oak, Toffee",2,Oak Tannins,Average whisky. Not a lot of backend flavor
+511,2,MBR,241,323,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 06:11:23.000000 UTC,#eeb316,4,Sweet Corn,Honey,3,Brown Sugar,Good drinker. Nice flavor sweet and easy going down
+512,2,MBR,241,323,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 06:11:23.000000 UTC,#e69707,3,"Grapefruit Zest, Tangerine",Spicy,4,Citrus,Very unique compared to the rest. Nose is different than the palate. Fun to drink and pulls a lot of different characteristics. 
+513,2,MBR,241,323,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 06:11:23.000000 UTC,#dc7416,4,Cherry,"Caramel, Chocolate",2,"Nutmeg, Rye Spice",Another
+514,2,MBR,242,325,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:47:54.000000 UTC,#e0800f,3,"Dark Fruit, Oak, Vanilla","Dried Cherry, Oak, Toffee",2,"Oak Tannins, Spice",
+515,2,MBR,242,325,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:47:54.000000 UTC,inherit,3,,,2,,"74% corn, 14% wheat"
+516,2,MBR,242,325,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:47:54.000000 UTC,inherit,3,"Cinnamon, Peppercorn","Cardamom, Spicy",2,Vanilla,
+517,2,MBR,242,325,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:47:54.000000 UTC,inherit,4,,"Apricot, Caramel, Ginger",2,"Orange Zest, Rye Spice",
+518,2,MBR,243,327,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:46:26.000000 UTC,#e6990a,4,"Cigar Box, Toffee",,2,"Spice, Warm",
+519,2,MBR,243,327,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:46:26.000000 UTC,inherit,3,Light Oak,Honey,2,Toasted Oak,
+520,2,MBR,243,327,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:46:26.000000 UTC,#e1840c,5,Cinnamon,Spicy,2,Baking Spices,
+521,2,MBR,243,327,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:46:26.000000 UTC,inherit,5,Fig,Sandalwood,2,"Molasses, Rye Spice",
+522,2,MBR,178,197,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:56:03.000000 UTC,#dc7218,4,"Oak, Vanilla","Caramel, Dried Cherry",2,"Sweet, Warm",
+523,2,MBR,178,197,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:56:03.000000 UTC,#ebae0a,1,Light Oak,,2,,Rubbing alcohol finish and smell
+524,2,MBR,178,197,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:56:03.000000 UTC,#f6be35,5,Cinnamon,Spicy,2,Vanilla,"Sweet, smooth, nice!"
+525,2,MBR,178,197,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:56:03.000000 UTC,#df7d11,4,"Cherry, Clove, Honey","Apricot, Caramel, Chocolate",2,"Nutmeg, Rye Spice","Sweet, smooth"
+526,2,MBR,244,329,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:52:02.000000 UTC,#f0b61e,4,Cigar Box,Dried Cherry,2,"Spice, Sweet, Warm",Had a strong taste.  Firm but had after taste of acigar
+527,2,MBR,244,329,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:52:02.000000 UTC,#e79c11,5,Apple,"Caramel Apple, Honey",3,Toasted Oak,
+528,2,MBR,244,329,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:52:02.000000 UTC,#fad34a,3,"Grapefruit Zest, Tangerine","Cured Leather, Spicy",3,Baking Spices,Very strong and spicy
+529,2,MBR,244,329,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:52:02.000000 UTC,#dc612a,2,"Fig, Honey","Ginger, Sandalwood",4,"Orange Zest, Rye Spice",Very strong on taste.  Long after taste.  
+530,2,MBR,245,331,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:22:10.000000 UTC,inherit,0,,,0,,
+531,2,MBR,245,331,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:22:10.000000 UTC,inherit,0,,,0,,
+532,2,MBR,245,331,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:22:10.000000 UTC,inherit,0,,,0,,
+533,2,MBR,245,331,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:22:10.000000 UTC,inherit,0,,,0,,
+534,2,MBR,246,333,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:48:59.000000 UTC,inherit,4,"Oak, Vanilla","Baking Spices, Caramel, Oak, Pepper",2,"Oak Tannins, Warm",
+535,2,MBR,246,333,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:48:59.000000 UTC,#f9ce4b,2,"Light Oak, Pear, Sweet Corn","Honey, Vanilla",1,"Cinnamon, Toasted Oak",
+536,2,MBR,246,333,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:48:59.000000 UTC,#e79b0f,5,"Cinnamon, Tangerine","Cardamom, Cured Leather, Spicy",3,"Baking Spices, Citrus, Vanilla",
+537,2,MBR,246,333,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:48:59.000000 UTC,#e59005,2,"Cherry, Honey","Apricot, Caramel, Chocolate",1,"Cinnamon, Rye Spice",
+538,2,MBR,172,185,15,First Flight,8,10 Year Old Bourbon,2025-05-16 04:13:05.000000 UTC,inherit,0,,,0,,
+539,2,MBR,172,185,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 04:13:05.000000 UTC,inherit,0,,,2,,
+540,2,MBR,172,185,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 04:13:05.000000 UTC,inherit,0,,,0,,
+541,2,MBR,172,185,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 04:13:05.000000 UTC,inherit,0,,,0,,
+542,2,MBR,247,335,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:48:35.000000 UTC,#efb41a,5,"Oak, Vanilla","Baking Spices, Caramel",3,"Oak Tannins, Spice, Sweet",This was delicious
+543,2,MBR,247,335,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:48:35.000000 UTC,#eeb215,5,"Apple, Sweet Corn","Caramel Apple, Honey",3,"Brown Sugar, Toasted Oak",Tastes very good!
+544,2,MBR,247,335,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:48:35.000000 UTC,#e69707,5,"Cinnamon, Grapefruit Zest","Cardamom, Cured Leather, Spicy",2,"Baking Spices, Citrus",Also very good!
+545,2,MBR,247,335,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:48:35.000000 UTC,#b7372a,5,"Cherry, Clove, Honey","Apricot, Caramel, Sandalwood",1,"Molasses, Orange Zest, Rye Spice",All 4 were delicious 
+546,2,MBR,248,337,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:54:20.000000 UTC,inherit,3,Leather,Pepper,3,"Spice, Warm",Spicy warm finish comes on fast. Splash of water took away the bite but still spicy. 
+547,2,MBR,248,337,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:54:20.000000 UTC,#fded90,1,"Apple, Sweet Corn",,4,Toasted Oak,Heavy spice up front with a hot bitter finish
+548,2,MBR,248,337,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:54:20.000000 UTC,#e0800f,3,"Cinnamon, Peppercorn",Spicy,3,Baking Spices,It’s a rye
+549,2,MBR,248,337,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:54:20.000000 UTC,#dd622a,3,Fig,Caramel,3,Rye Spice,Would be good in a cocktail.  Smoothed out with a bit of ice/water added
+550,2,MBR,239,319,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:49:02.000000 UTC,#e9a60d,3,"Dark Fruit, Oak, Vanilla","Caramel, Oak",2,"Dark Fruit, Spice, Warm",
+551,2,MBR,239,319,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:49:02.000000 UTC,#fad44a,4,"Light Oak, Sweet Corn",Honey,2,"Cinnamon, Toasted Oak",
+552,2,MBR,239,319,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:49:02.000000 UTC,#f5ca4c,5,"Cinnamon, Peppercorn","Cardamom, Spicy",2,"Baking Spices, Vanilla",
+553,2,MBR,239,319,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:49:02.000000 UTC,#e79b0f,4,"Cherry, Clove","Apricot, Ginger",2,"Cinnamon, Orange Zest",
+554,2,MBR,249,339,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:23:15.000000 UTC,inherit,0,,,0,,
+555,2,MBR,249,339,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:23:15.000000 UTC,inherit,0,,,0,,
+556,2,MBR,249,339,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:23:15.000000 UTC,inherit,0,,,0,,
+557,2,MBR,249,339,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:23:15.000000 UTC,inherit,0,,,0,,
+558,2,MBR,164,169,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:54:58.000000 UTC,inherit,0,,,0,,
+559,2,MBR,164,169,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:54:58.000000 UTC,inherit,0,,,0,,
+560,2,MBR,164,169,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:54:58.000000 UTC,inherit,0,,,0,,
+561,2,MBR,164,169,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:54:58.000000 UTC,inherit,0,,,0,,
+562,2,MBR,165,171,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:50:21.000000 UTC,#e9aa09,5,,,2,,
+563,2,MBR,165,171,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:50:21.000000 UTC,inherit,0,,,0,,
+564,2,MBR,165,171,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:50:21.000000 UTC,inherit,0,,,0,,
+565,2,MBR,165,171,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:50:21.000000 UTC,inherit,0,,,0,,
+566,2,MBR,250,341,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:35:37.000000 UTC,#bc3c2c,5,Vanilla,,2,,
+567,2,MBR,250,341,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:35:37.000000 UTC,#e59203,4,"Light Oak, Sweet Corn",,2,,
+568,2,MBR,250,341,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:35:37.000000 UTC,#de6d1f,3,Peppercorn,,2,,
+569,2,MBR,250,341,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:35:37.000000 UTC,#dc602a,3,"Clove, Honey",,2,,
+570,2,MBR,230,301,15,First Flight,8,10 Year Old Bourbon,2025-05-16 06:16:18.000000 UTC,inherit,3,"Dark Fruit, Oak",Dried Cherry,2,"Dark Fruit, Warm",I usually like bourbons that are “creamier” This one was fruitier
+571,2,MBR,230,301,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 06:16:18.000000 UTC,inherit,4,"Apple, Light Oak",Vanilla,2,Toasted Oak,This is the “creamier” type I like
+572,2,MBR,230,301,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 06:16:18.000000 UTC,inherit,4,Cinnamon,"Cardamom, Spicy",2,Baking Spices,
+573,2,MBR,230,301,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 06:16:18.000000 UTC,inherit,4,"Coffee, Honey",Caramel,2,"Nutmeg, Rye Spice",
+574,2,MBR,251,343,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:49:03.000000 UTC,inherit,5,"Oak, Toffee, Vanilla","Baking Spices, Pepper",3,Warm,I liked it. 
+575,2,MBR,251,343,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:49:03.000000 UTC,#f9d950,5,"Apple, Light Oak, Pear",Orange Zest,4,Brown Sugar,N/a
+576,2,MBR,251,343,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:49:03.000000 UTC,#fad54a,5,"Cinnamon, Tangerine",Spicy,2,Baking Spices,Really good. 
+577,2,MBR,251,343,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:49:03.000000 UTC,#dd701a,5,Clove,Sandalwood,3,Rye Spice,Thank you! 
+578,2,MBR,179,199,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:55:55.000000 UTC,#e2860b,3,Plum,Dried Cherry,3,Bitter,Cinnamon smell
+579,2,MBR,179,199,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:55:55.000000 UTC,inherit,4,Apple,Caramel Apple,2,Toasted Oak,Love the name!!
+580,2,MBR,179,199,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:55:55.000000 UTC,#eaae09,5,Grapefruit Zest,Spicy,2,Baking Spices,Delicious!
+581,2,MBR,179,199,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:55:55.000000 UTC,#e2880a,4,Coffee,Apricot,2,Nutmeg,More bitter
+582,2,MBR,252,345,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:52:42.000000 UTC,#fadd5a,3,Vanilla,Baking Spices,3,"Spice, Warm",A little burn for me. Not smooth enough for me. 
+583,2,MBR,252,345,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:52:42.000000 UTC,#fbe268,3,Light Oak,Vanilla,2,Toasted Oak,Cool feeling when hits the palate. It’s ok for me. Probably wouldn’t buy. 
+584,2,MBR,252,345,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:52:42.000000 UTC,#e69504,4,Cinnamon,Spicy,4,Baking Spices,I like this one. Spicy but not burning. 
+585,2,MBR,252,345,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:52:42.000000 UTC,#e06628,4,Honey,Caramel,3,Rye Spice,Like this one. A little burn. 
+586,2,MBR,253,347,15,First Flight,8,10 Year Old Bourbon,2025-05-16 06:29:52.000000 UTC,inherit,5,"Dark Fruit, Vanilla",Caramel,3,Warm,Long lasting smooth taste. 
+587,2,MBR,253,347,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 06:29:52.000000 UTC,#f8cd4b,1,Light Oak,Honey,4,Cinnamon,Strong first touch. 
+588,2,MBR,253,347,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 06:29:52.000000 UTC,#f6c442,2,Cinnamon,Spicy,2,Baking Spices,Strong to the taste. 
+589,2,MBR,253,347,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 06:29:52.000000 UTC,#dd701b,5,Honey,Caramel,2,Rye Spice,Good strong really enjoyable. 
+590,2,MBR,254,349,15,First Flight,8,10 Year Old Bourbon,2025-05-16 06:47:23.000000 UTC,#eaab09,2,"Cigar Box, Oak",Oak,1,"Oak Tannins, Warm","Russell’s Reserve 10 Year Bourbon delivers a solid pour with classic depth. On the nose, I picked up oak, dark fruit, cigar box, and a touch of leather giving it an old-school, robust vibe. 
+
+The palate follows with oak, caramel, toffee, and dried cherry, layered nicely with baking spice and a hint of pepper. 
+
+The finish leans warm and tannic, with a short fade and lingering notes of spice and dark fruit. 
+
+at 45% ABV, it didn’t quite blow me away perhaps a bit too oak-heavy for my taste. Solid, but not unforgettable.
+
+ I’d rate it 2.5 stars."
+591,2,MBR,254,349,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 06:47:23.000000 UTC,#e8a50e,3,Light Oak,Vanilla,4,Toasted Oak,"Penelope Wheated Straight Bourbon surprised me in the best way. It’s soft, sweet, and full of charm like a warm slice of apple pie with a vanilla drizzle. 
+
+The nose pulled me in with notes of light oak, corn, and fresh orchard fruit. The palate followed through beautifully: caramel apple, honey, and just enough orange zest to keep things interesting. 
+
+But the finish that’s where it really stuck with me. Long and lingering, with toasted oak, cinnamon, and brown sugar that made me go back for another sip. 
+
+Not the boldest pour out there, but one I’d happily share with friends. Solid 3 stars."
+592,2,MBR,254,349,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 06:47:23.000000 UTC,#d2562d,3,"Cinnamon, Tangerine",Spicy,3,Citrus,"WhistlePig had me intrigued from the first whiff cinnamon, peppercorn, and citrus zest came in hot like a late-night kitchen spice raid. 
+
+The palate? Spicy, a little grassy, and full of character with cardamom and cured leather. It’s bold and not trying to please everyone like that one friend who always orders the weirdest thing on the menu and somehow pulls it off. The 48.28% ABV packs a confident punch, but the long, citrusy finish smooths it out beautifully. 
+
+This pour isn’t about being easy it’s about being memorable. I respect it. 
+
+Not my everyday sipper, but definitely worth the ride. Solid 3 stars."
+593,2,MBR,254,349,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 06:47:23.000000 UTC,#de622a,4,"Cherry, Honey",Chocolate,2,,
+594,2,MBR,180,201,15,First Flight,8,10 Year Old Bourbon,2025-05-16 05:51:48.000000 UTC,inherit,5,Vanilla,Caramel,3,"Spice, Sweet, Warm",This has to be my favorite
+595,2,MBR,180,201,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 05:51:48.000000 UTC,inherit,2,Light Oak,Orange Zest,1,Toasted Oak,Don’t taste honey
+596,2,MBR,180,201,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 05:51:48.000000 UTC,inherit,3,Tangerine,Spicy,3,Citrus,Strong taste
+597,2,MBR,180,201,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 05:51:48.000000 UTC,#f6c544,2,Clove,"Ginger, Sandalwood",4,Rye Spice,The smell doesnt like it tastes
+598,2,MBR,255,351,15,First Flight,8,10 Year Old Bourbon,2025-05-16 06:39:18.000000 UTC,#de7a12,2,"Oak, Toffee, Vanilla",Pepper,2,"Dark Fruit, Spice, Warm",It’s whiskey 
+599,2,MBR,255,351,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 06:39:18.000000 UTC,#e69302,3,Apple,"Orange Zest, Vanilla",2,Toasted Oak,"Straight bourbon 
+Good with rotisserie chicken "
+600,2,MBR,255,351,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 06:39:18.000000 UTC,#e69707,3,"Grapefruit Zest, Tangerine",Spicy,2,"Citrus, Vanilla","100% Rye
+Goes well with mixed greens salad "
+601,2,MBR,255,351,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 06:39:18.000000 UTC,#dc7218,3,"Cherry, Honey","Apricot, Caramel",2,"Orange Zest, Rye Spice","100% Rye
+Good with roasted carrots "
+602,2,MBR,256,353,15,First Flight,8,10 Year Old Bourbon,2025-05-16 07:13:30.000000 UTC,#f5bd32,3,,Pepper,3,,
+603,2,MBR,256,353,15,First Flight,37,Wheated Four Grain Bourbon Whiskey,2025-05-16 07:13:30.000000 UTC,#fad54a,4,Pear,,2,Cinnamon,
+604,2,MBR,256,353,15,First Flight,10,PiggyBack 100% Rye,2025-05-16 07:13:30.000000 UTC,#f6bf36,5,Peppercorn,Spicy,2,Baking Spices,
+605,2,MBR,256,353,15,First Flight,31,"Straight Rye: ""The Artist""",2025-05-16 07:13:30.000000 UTC,#e06529,3,Honey,Apricot,3,,
+606,2,MBR,172,185,16,Fall Gathering,25,Generic Scotch ,2025-10-19 01:13:17.000000 UTC,inherit,0,,,0,,
+607,2,MBR,172,185,16,Fall Gathering,25,Generic Scotch ,2025-10-19 01:13:17.000000 UTC,inherit,0,,,0,,
+608,2,MBR,172,185,16,Fall Gathering,25,Generic Scotch ,2025-10-19 01:13:17.000000 UTC,inherit,0,,,0,,
+609,2,MBR,172,185,16,Fall Gathering,25,Generic Scotch ,2025-10-19 01:13:17.000000 UTC,inherit,0,,,0,,
+610,2,MBR,172,185,16,Fall Gathering,25,Generic Scotch ,2025-10-19 01:13:17.000000 UTC,inherit,0,,,0,,
+611,2,MBR,172,185,16,Fall Gathering,25,Generic Scotch ,2025-10-19 01:13:17.000000 UTC,inherit,0,,,0,,
+612,2,MBR,172,185,16,Fall Gathering,25,Generic Scotch ,2025-10-19 01:13:17.000000 UTC,inherit,0,,,0,,
+613,2,MBR,164,169,16,Fall Gathering,25,Generic Scotch ,2025-10-20 06:06:46.000000 UTC,inherit,0,,,0,,
+614,2,MBR,164,169,16,Fall Gathering,25,Generic Scotch ,2025-10-20 06:06:46.000000 UTC,inherit,0,,,0,,
+615,2,MBR,164,169,16,Fall Gathering,25,Generic Scotch ,2025-10-20 06:06:46.000000 UTC,inherit,0,,,0,,
+616,2,MBR,164,169,16,Fall Gathering,25,Generic Scotch ,2025-10-20 06:06:46.000000 UTC,inherit,0,,,0,,
+617,2,MBR,164,169,16,Fall Gathering,25,Generic Scotch ,2025-10-20 06:06:46.000000 UTC,inherit,0,,,0,,
+618,2,MBR,164,169,16,Fall Gathering,25,Generic Scotch ,2025-10-20 06:06:46.000000 UTC,inherit,0,,,0,,
+619,2,MBR,164,169,16,Fall Gathering,25,Generic Scotch ,2025-10-20 06:06:46.000000 UTC,inherit,0,,,0,,
+620,2,MBR,179,199,16,Fall Gathering,25,Generic Scotch ,2025-10-19 07:04:46.000000 UTC,#e9a60d,5,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+621,2,MBR,179,199,16,Fall Gathering,25,Generic Scotch ,2025-10-19 07:04:46.000000 UTC,#e9a60d,5,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+622,2,MBR,179,199,16,Fall Gathering,25,Generic Scotch ,2025-10-19 07:04:46.000000 UTC,#e9a60d,5,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+623,2,MBR,179,199,16,Fall Gathering,25,Generic Scotch ,2025-10-19 07:04:46.000000 UTC,#e9a60d,5,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+624,2,MBR,179,199,16,Fall Gathering,25,Generic Scotch ,2025-10-19 07:04:46.000000 UTC,#e9a60d,5,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+625,2,MBR,179,199,16,Fall Gathering,25,Generic Scotch ,2025-10-19 07:04:46.000000 UTC,#e9a60d,5,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+626,2,MBR,179,199,16,Fall Gathering,25,Generic Scotch ,2025-10-19 07:04:46.000000 UTC,#e9a60d,5,"Peat, tar","Brine, Smoke",2,"Astringent, Dry, Peat",Todds.
+627,2,MBR,172,185,17,Meet the Barrel Master,4,8-Year Sauternes Finished High-Rye Bourbon Single Barrel Selection DC-814,2025-11-05 11:16:34.000000 UTC,#e69708,4,"Raisin, Unctuous","Fruit Tea, Honey",3,"Gingerbread, Molasses, Pipe Tobacco",
+628,2,MBR,172,185,17,Meet the Barrel Master,35,"Small Batch Series #011, 6-Year Wheated Bourbon",2025-11-05 11:16:34.000000 UTC,inherit,0,,,0,,
+629,2,MBR,172,185,17,Meet the Barrel Master,30,"Small Batch Series #012, 7-Year Rye Whiskey",2025-11-05 11:16:34.000000 UTC,inherit,0,,,0,,
+630,2,MBR,172,185,17,Meet the Barrel Master,46,"Small Batch Series #013, 8-Year Cigar Blend Whiskey",2025-11-05 11:16:34.000000 UTC,#9d241d,4,Raspberry Jam,"Dark Fruits, Fig, Red Fruits",0,"Chocolate, Toffee",Marshmallow on the nose.
+631,2,MBR,172,185,17,Meet the Barrel Master,5,"Small Batch Series #014, 8-Year Double Oak Bourbon Whiskey",2025-11-05 11:16:34.000000 UTC,#f7c23d,4,"Charred Oak, Fudge","Dry Spice, Toasted Oak, Vanilla",3,"Sweet Spice, Warm",
+632,2,MBR,165,171,17,Meet the Barrel Master,4,8-Year Sauternes Finished High-Rye Bourbon Single Barrel Selection DC-814,2025-11-05 08:55:12.000000 UTC,#f4bb2d,4,"Plum, Raisin","Fig, Fruit Tea, Honey",2,"Gingerbread, Pipe Tobacco","MK- 1022
+7 yr bourbon moonshine single barrel
+N- pepper, ginger
+P- oak, sarsaparilla, wheat
+F- smoke, charred oak, spice"
+633,2,MBR,165,171,17,Meet the Barrel Master,35,"Small Batch Series #011, 6-Year Wheated Bourbon",2025-11-05 08:55:12.000000 UTC,#de7814,5,"candied fruits, Grapefruit Zest","Fruity, Orange Zest",4,"Clove, Leather","MI-391
+8 yr high-barley rye moonshine single be
+N- wheat, oak
+P- peat, smoke, mint
+F- peat, smoke, spice, paprika"
+634,2,MBR,165,171,17,Meet the Barrel Master,30,"Small Batch Series #012, 7-Year Rye Whiskey",2025-11-05 08:55:12.000000 UTC,#e06529,3,"Brown Sugar, Dried Fruit","Chai Spice, Molasses",2,"Clove, Oak Spice","N- zest, floral
+P- bitter, herbal
+F- charred oak, cinnamon"
+635,2,MBR,165,171,17,Meet the Barrel Master,46,"Small Batch Series #013, 8-Year Cigar Blend Whiskey",2025-11-05 08:55:12.000000 UTC,#dd6f1c,3,Orange Zest,"Dark Fruits, Fig",3,"Orange Peel, Toffee","N- raisin, cereal
+P- spice, pepper, butter
+F- tobacco, smoke, pepper"
+636,2,MBR,165,171,17,Meet the Barrel Master,5,"Small Batch Series #014, 8-Year Double Oak Bourbon Whiskey",2025-11-05 08:55:12.000000 UTC,#e1820d,3,"candied fruits, Charred Oak, Cinnamon, Orange Peel","Clove, Dry Spice, Toasted Oak, Vanilla",2,"Charred Oak, Sweet Spice, Warm","N- salt
+P- pepper, cinnamon 
+F- paprika"
+637,3,MBR,257,355,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:56:19.695000 UTC,#d95d2b,0,"Caramel, Leather, Tobacco","Butterscotch, Caramel",1,"Charred Oak, Oak, Warmth",
+638,3,MBR,257,355,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:56:19.695000 UTC,#f9ce4b,0,"Baked Apples, Floral, Spice",Orange Peel,4,"burnt toast, Orange Peel, Sweet Spice",
+639,3,MBR,257,355,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:56:19.695000 UTC,#95261d,0,"Blackberry, Cinnamon, Dark Fruit, Earthy","Dark Fruit, Spicy, Peppery",3,"Brown Sugar, Spicy, Warm",
+640,3,MBR,258,357,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:05:09.589000 UTC,#dd7615,2,"Brown Sugar, Caramel, Sandalwood","Dried Fruit, Oak, Cinnamon Spice",2,"Clove, Sandalwood",
+641,3,MBR,258,357,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:05:09.589000 UTC,#b4342a,1,"Brown Sugar, Butter, Cooked sweet corn, Mesquite Smoke","Charred Oak, Sweet, Tobacco",3,"Earthy, Smokey",
+642,3,MBR,258,357,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:05:09.589000 UTC,#c0422c,2,"Brown Sugar, Orange Peel","Corn, Earthy, Molasses",1,Tannins,
+643,3,MBR,259,359,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:18:58.606000 UTC,#db602a,2,"Caramel, Grape","Cinnamon Spice, Barrel Char",2,Caramel,
+644,3,MBR,259,359,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:18:58.606000 UTC,#ad2d27,3,Mesquite Smoke,"Charred Oak, Tobacco, Chili Pepper",3,Smokey,
+645,3,MBR,259,359,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:18:58.606000 UTC,#d2562d,3,"Caramel, Pipe Tobacco","Hazelnut, Molasses",2,Vanilla Essence,
+646,3,MBR,260,361,27,Davis Birthday Party,66,Assemblage,2025-11-22 04:01:02.259000 UTC,inherit,0,,,0,,
+647,3,MBR,260,361,27,Davis Birthday Party,59,Brimstone,2025-11-22 04:01:02.259000 UTC,inherit,0,,,0,,
+648,3,MBR,260,361,27,Davis Birthday Party,71,Double Oaked,2025-11-22 04:01:02.259000 UTC,inherit,0,,,0,,
+649,3,MBR,261,363,22,Pre-Thanksgiving Tasting,78,Family Rye,2025-11-27 03:19:53.126000 UTC,#fad84e,4,Vanilla,Anise,1,Cardamom,I will buy it 
+650,3,MBR,261,363,22,Pre-Thanksgiving Tasting,83,Hebridean Single Malt,2025-11-27 03:19:53.126000 UTC,#fffce2,4,"Charred Oak, Earthy","Medicinal, Sweet, Smokey",1,"Charred Oak, Dry",
+651,3,MBR,261,363,22,Pre-Thanksgiving Tasting,76,Straight Bourbon Whiskey,2025-11-27 03:19:53.126000 UTC,#e8a310,5,Caramel,"Toffee, Brown Butter",2,"Caramel, Warmth",
+652,3,MBR,261,363,22,Pre-Thanksgiving Tasting,62,Straight Rye Whiskey,2025-11-27 03:19:53.126000 UTC,#f7c23d,5,,Rye,1,Dry,My favorite 
+653,3,MBR,261,363,22,Pre-Thanksgiving Tasting,56,Unabridged,2025-11-27 03:19:53.126000 UTC,#de6b21,5,"Cigar Box, Honeysuckle","Clove, Toffee",2,"Caramel, Warmth",
+654,3,MBR,262,365,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:06:13.904000 UTC,#e38909,3,"Brown Sugar, Caramel, Orange Peel, Vanilla","Molasses, Oak, Vanilla",2,"Caramel, Vanilla Essence",
+655,3,MBR,262,365,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:06:13.904000 UTC,#af2e28,3,"Brown Sugar, Mesquite Smoke","Black Pepper, Charred Oak, Marmalade, Tobacco",2,"Earthy, Oak, Smokey",
+656,3,MBR,262,365,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:06:13.904000 UTC,#e1820d,5,"Caramel, Orange Peel, Vanilla","Caramel, Molasses, Vanilla, Barrel Char",2,"Caramel, Honey, Oak, Heat",
+657,3,MBR,263,367,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:55:44.380000 UTC,#e8a50e,3,"Brown Sugar, Tobacco, Warm, Cinnamon Roll Dough","Cinnamon, Cornbread, Dark Cherry, Licorice",2,"Licorice, Spicy, Tobacco, Warmth",
+658,3,MBR,263,367,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:55:44.380000 UTC,#f5c849,4,"Brown Sugar, Caramel, Dark Fruit, Toasted Oak, Vanilla","Butterscotch, Caramel, Honey, Oak, Rich, Soft",2,"Oak, Sweet Spice, Vanilla, Warmth",
+659,3,MBR,263,367,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:55:44.380000 UTC,#d85c2c,2,"Black Pepper, Cinnamon, Earthy","Cherry, Dark Fruit, Oak Spice, Rye, Spicy, Peppery",3,"Dry, Ground Pepper, Plum, Spicy",
+660,3,MBR,264,369,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:54:30.563000 UTC,#df7e10,4,Oak,Cinnamon,2,Spicy,
+661,3,MBR,264,369,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:54:30.563000 UTC,,4,Vanilla,Rich,2,Spicy,
+662,3,MBR,264,369,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:54:30.563000 UTC,,3,Earthy,Peppery,2,Dry,
+663,3,MBR,265,371,22,Pre-Thanksgiving Tasting,78,Family Rye,2025-11-27 03:18:23.673000 UTC,#f0b61f,3,"Vanilla, Creme Brulee",Spicy,2,Rye Spice,
+664,3,MBR,265,371,22,Pre-Thanksgiving Tasting,83,Hebridean Single Malt,2025-11-27 03:18:23.673000 UTC,#feee96,5,"Earthy, Peat, Chalk","Oak, Peat, Sweet",1,"Charred Oak, Peaty",
+665,3,MBR,265,371,22,Pre-Thanksgiving Tasting,76,Straight Bourbon Whiskey,2025-11-27 03:18:23.673000 UTC,#eaab09,3,"Brown Sugar, Pineapple",Cinnamon,3,Spicy,
+666,3,MBR,265,371,22,Pre-Thanksgiving Tasting,62,Straight Rye Whiskey,2025-11-27 03:18:23.673000 UTC,#f7c13a,4,"Dried Fruit, Sweet Peppers","Rye, Peppery",1,"Dry, Spice",
+667,3,MBR,265,371,22,Pre-Thanksgiving Tasting,56,Unabridged,2025-11-27 03:18:23.673000 UTC,#e79b0e,5,"Brown Sugar, Cigar Box, Honeysuckle, Vanilla","Baking Spices, Peanut Brittle",1,"Oak, Simple Syrup, Spicy",
+668,3,MBR,266,373,21,Ryan's Birthday,66,Assemblage,2025-11-23 17:36:10.825000 UTC,#f5bd32,2,"Caramel, Charred Oak, Dried Figs, Tea",,2,"Oak, Heat",Hot without some dilution
+669,3,MBR,266,373,21,Ryan's Birthday,59,Brimstone,2025-11-23 17:36:10.825000 UTC,#da5e2b,1,"Corn grits, Mesquite Smoke, Oak","Charred Oak, Tobacco",1,Dry,
+670,3,MBR,266,373,21,Ryan's Birthday,71,Double Oaked,2025-11-23 17:36:10.825000 UTC,#c0412c,3,"Brown Sugar, Caramel, Toasted Oak","Corn, Molasses, Vanilla",3,"Heat, Vanilla Essence",
+671,3,MBR,267,375,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:55:24.243000 UTC,#eaab09,3,"Caramel, Honey, Leather, Tobacco","Baking Spices, Caramel, Oak",2,"Caramel, Charred Oak, Oak, Spicy, Warmth",
+672,3,MBR,267,375,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:55:24.243000 UTC,#e9a90a,4,"Caramel, Chocolate, Dark Fruit, Floral, Toasted Oak, Vanilla","Honey, Oak, Rich",3,"Caramel, Oak, Spicy, Tannins, Warmth",
+673,3,MBR,267,375,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:55:24.243000 UTC,#df6726,4,"Black Pepper, Cinnamon, Dark Fruit, Earthy","Anise, Oak Spice, Rich, Rye, Spicy, Peppery",1,"Dry, Spicy, Warm",
+674,3,MBR,268,377,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:57:36.042000 UTC,#e6980a,4,"Brown Sugar, Vanilla, Cinnamon Roll Dough","Sugary, Vanilla Bean",2,Spicy,
+675,3,MBR,268,377,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:57:36.042000 UTC,#dc612a,4,"Brown Sugar, Spice",Oak,2,"Oak, Spicy, Warmth",
+676,3,MBR,268,377,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:57:36.042000 UTC,#be3f2c,4,"Chocolate, Cinnamon","Rye, Spicy",2,"Spicy, Warm",
+677,3,MBR,269,379,21,Ryan's Birthday,66,Assemblage,2025-11-23 01:43:08.948000 UTC,#e79e14,3,Brown Sugar,Barrel Char,2,Heat,
+678,3,MBR,269,379,21,Ryan's Birthday,59,Brimstone,2025-11-23 01:43:08.948000 UTC,#9b251d,3,"Brown Sugar, Sweetness",Charred Oak,2,"Dry, Smokey",
+679,3,MBR,269,379,21,Ryan's Birthday,71,Double Oaked,2025-11-23 01:43:08.948000 UTC,,0,,,2,,
+680,3,MBR,260,361,21,Ryan's Birthday,66,Assemblage,2025-11-22 04:06:39.486000 UTC,#ffffff,0,,,2,,
+681,3,MBR,260,361,21,Ryan's Birthday,59,Brimstone,2025-11-22 04:06:39.486000 UTC,#f9da53,0,,,2,,
+682,3,MBR,260,361,21,Ryan's Birthday,71,Double Oaked,2025-11-22 04:06:39.486000 UTC,#f9ce4b,0,,,4,,
+683,3,MBR,270,381,27,Davis Birthday Party,66,Assemblage,2025-11-22 04:01:02.259000 UTC,inherit,0,,,0,,
+684,3,MBR,270,381,27,Davis Birthday Party,59,Brimstone,2025-11-22 04:01:02.259000 UTC,inherit,0,,,0,,
+685,3,MBR,270,381,27,Davis Birthday Party,71,Double Oaked,2025-11-22 04:01:02.259000 UTC,inherit,0,,,0,,
+686,3,MBR,271,383,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:55:42.376000 UTC,#e58f05,2,"Baking Spices, Oak, Vanilla, Warm","Baking Spices, Oak",2,Spicy,
+687,3,MBR,271,383,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:55:42.376000 UTC,#e2860b,4,"Caramel, Toasted Oak, Vanilla","Baking Spices, Caramel, Dark Chocolate",2,"Oak, Sweet Spice, Warmth",
+688,3,MBR,271,383,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:55:42.376000 UTC,#de6a22,2,"Black Currant, Black Pepper","Anise, Clove, Oak Spice, Spicy",2,"Ground Pepper, Spicy, Warm",
+689,3,MBR,272,385,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:59:17.462000 UTC,#ecb00f,3,"Brown Sugar, Honey, Maple, Warm, Cinnamon Roll Dough","Baking Spices, Caramel, Cinnamon, Licorice",3,"Leather, Oak, Spicy, Warmth","Great taste, medium flavor, spicy, "
+690,3,MBR,272,385,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:59:17.462000 UTC,#f4bc2f,4,"Baked Apples, Blackberry, Brown Sugar, Caramel, Chocolate, Cinnamon, Toasted Oak","Baking Spices, Clove, Oak, Rich",4,"Oak, Spicy, Sweet Spice, Warmth","Initially smooth, with a slow burning punch, and long finish. Second drink follows up strong punch with long finish. Initial drink feels it will be smooth, but follow-ups beg to differ dramatically. Rating based on initial drink. 2 starts on followups."
+691,3,MBR,272,385,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:59:17.462000 UTC,#e2850b,4,"Blackberry, Chocolate, Cinnamon","Oak Spice, Rich, Rye, Spicy",2,"Smooth, Spicy, Warm","Good and smooth! Peppery and spiced finish but not over bearing. Would love more sweetness, more boldness which is great! I want more flavors! It teases with hints of everything I like, that falls off quickly."
+692,3,MBR,273,387,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:54:48.615000 UTC,#e8a111,3,"Brown Sugar, Vanilla","Vanilla Cream, Vanilla Bean",3,Warmth,
+693,3,MBR,273,387,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:54:48.615000 UTC,#e1850c,4,"Brown Sugar, Caramel, Cinnamon, Spice, Vanilla","Butterscotch, Caramel, Honey",2,"Caramel, Oak",smooth
+694,3,MBR,273,387,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:54:48.615000 UTC,#dc612a,3,"Chocolate, Cinnamon","Cherry, Oak Spice, Spicy",2,"Brown Sugar, Spicy, Warm","smells like butter, powerful first taste "
+695,3,MBR,274,389,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:55:34.844000 UTC,#e79d12,4,"Citrus, Maple, Oak, Orange Zest, Vanilla","Caramel, Cinnamon, Dark Cherry, Sugary, Toffee, Vanilla Cream, Vanilla Bean",3,"Burnt Sugar, Cracked Pepper, Oak, Spicy",
+696,3,MBR,274,389,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:55:34.844000 UTC,#f9ce4b,4,"Brown Sugar, Caramel, Chocolate, Cinnamon, Dark Fruit, Spice, Vanilla","Butterscotch, Caramel, Clove, Honey, Toffee",2,"Caramel, Oak, Spicy, Sweet Spice, Vanilla, Warmth","Spicy, smoky, with a smooth finish."
+697,3,MBR,274,389,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:55:34.844000 UTC,#df6a23,4,"Blackberry, Chocolate, Cinnamon, Earthy","Brown Sugar, Cherry, Oak Spice, Rye, Spicy, Peppery, Chewy",1,"Cardamom, Dry, Ground Pepper, Smooth, Spicy, Warm","Spicy, peppery, with a smooth, quick finish."
+698,3,MBR,270,381,20,Houston Whiskey Social,67,1 of 4,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+699,3,MBR,270,381,20,Houston Whiskey Social,82,2 of 4,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+700,3,MBR,270,381,20,Houston Whiskey Social,65,3 of 4,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+701,3,MBR,270,381,20,Houston Whiskey Social,77,4 of 4,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+702,3,MBR,270,381,20,Houston Whiskey Social,57,1 of 3,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+703,3,MBR,270,381,20,Houston Whiskey Social,79,2 of 3,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+704,3,MBR,270,381,20,Houston Whiskey Social,70,3 of 3,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+705,3,MBR,270,381,20,Houston Whiskey Social,73,1 of 3,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+706,3,MBR,270,381,20,Houston Whiskey Social,58,2 of 3,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+707,3,MBR,270,381,20,Houston Whiskey Social,84,3 of 3,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+708,3,MBR,270,381,20,Houston Whiskey Social,81,1 of 2,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+709,3,MBR,270,381,20,Houston Whiskey Social,80,2 of 2,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+710,3,MBR,270,381,20,Houston Whiskey Social,61,1 of 2,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+711,3,MBR,270,381,20,Houston Whiskey Social,69,2 of 2,2025-11-15 20:35:00.780000 UTC,inherit,0,,,0,,
+712,3,MBR,275,391,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:04:50.944000 UTC,#dd711a,3,"Brown Sugar, Caramel, Charred Oak, Orange Peel, Vanilla","Oak, Vanilla, Barrel Char",2,"Caramel, Oak, Heat","Light, drinkable on its own!"
+713,3,MBR,275,391,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:04:50.944000 UTC,#ab2b25,3,"Butter, Caramel, Sweetness","Charred Oak, Tea",2,Smokey,
+714,3,MBR,275,391,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:04:50.944000 UTC,,0,,,2,,
+715,3,MBR,260,361,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-07 05:31:45.468000 UTC,#fad34a,4,"Baking Spices, Orange Zest",,2,,
+716,3,MBR,260,361,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-07 05:31:45.468000 UTC,,0,,,2,,
+717,3,MBR,260,361,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-07 05:31:45.468000 UTC,,0,,,2,,
+718,3,MBR,276,393,20,Houston Whiskey Social,67,1 of 4,2025-11-16 02:43:18.223000 UTC,#e06627,4,"Oak, Vanilla",Spice,2,Warmth,six street soirit Burbon 10 year 
+719,3,MBR,276,393,20,Houston Whiskey Social,82,2 of 4,2025-11-16 02:43:18.223000 UTC,#de7814,3,Toasted Oak,Spice,1,Charred Oak,Brimstone whisky 53% roasted blue corn smoke 
+720,3,MBR,276,393,20,Houston Whiskey Social,65,3 of 4,2025-11-16 02:43:18.223000 UTC,#f0b51d,4,Butterscotch,Smooth,2,Light Oak,Blade and Bow  
+721,3,MBR,276,393,20,Houston Whiskey Social,77,4 of 4,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+722,3,MBR,276,393,20,Houston Whiskey Social,57,1 of 3,2025-11-16 02:43:18.223000 UTC,#dd6f1c,4,Plum,"Clove, Fig",2,Orange Peel,Andalucias whiskey  
+723,3,MBR,276,393,20,Houston Whiskey Social,79,2 of 3,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+724,3,MBR,276,393,20,Houston Whiskey Social,70,3 of 3,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+725,3,MBR,276,393,20,Houston Whiskey Social,73,1 of 3,2025-11-16 02:43:18.223000 UTC,#e9a70c,4,"Fruity, Rye Spice",Cardamom,1,Sweet,Hard truth 
+726,3,MBR,276,393,20,Houston Whiskey Social,58,2 of 3,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+727,3,MBR,276,393,20,Houston Whiskey Social,84,3 of 3,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+728,3,MBR,276,393,20,Houston Whiskey Social,81,1 of 2,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+729,3,MBR,276,393,20,Houston Whiskey Social,80,2 of 2,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+730,3,MBR,276,393,20,Houston Whiskey Social,61,1 of 2,2025-11-16 02:43:18.223000 UTC,#a52822,2,Sandalwood,Light Oak,2,"Smoke, Oaky",Hakata whisky  
+731,3,MBR,276,393,20,Houston Whiskey Social,69,2 of 2,2025-11-16 02:43:18.223000 UTC,,0,,,2,,
+732,3,MBR,260,361,22,Pre-Thanksgiving Tasting,78,Family Rye,2025-12-13 22:17:14.573000 UTC,#f9d24b,4,"Vanilla, Creme Brulee","Spicy, Peppery",3,"Ground Pepper, Rye Spice",
+733,3,MBR,260,361,22,Pre-Thanksgiving Tasting,83,Hebridean Single Malt,2025-12-13 22:17:14.573000 UTC,#fff9d3,4,"Peat, Smoke","Honey, Oak, Smokey",3,"Chocolate, Spicy",
+734,3,MBR,260,361,22,Pre-Thanksgiving Tasting,76,Straight Bourbon Whiskey,2025-12-13 22:17:14.573000 UTC,#f6c647,5,"Brown Sugar, Caramel, Vanilla","Baking Spices, Butterscotch",3,"burnt toast, Warmth",Licorice on palate 
+735,3,MBR,260,361,22,Pre-Thanksgiving Tasting,62,Straight Rye Whiskey,2025-12-13 22:17:14.573000 UTC,#fef2ac,3,,"Rye, Spicy, Peppery",2,"Dry, Ground Pepper",
+736,3,MBR,260,361,22,Pre-Thanksgiving Tasting,56,Unabridged,2025-12-13 22:17:14.573000 UTC,,4,Almond,,2,"burnt toast, Simple Syrup, Smooth",
+737,3,MBR,277,395,18,Session No. 7 - Japanese Whisky,64,The Pioneer Duet,2025-11-19 03:29:15.929000 UTC,#f9cf4b,4,"Malty, Orange, Piney","Apple, Toasted Cereal, Toffee",3,"Ginger, Spice, Warmth",
+738,3,MBR,277,395,18,Session No. 7 - Japanese Whisky,68,The Architect Elegance,2025-11-19 03:29:15.929000 UTC,#fbe062,4,"Citrus, Dried Fruit, Light Oak","Oak, Spice, Sweet",2,"Clean, Sugary",Amazing nose.  Reminds me of being in a blood orange orchard in Sicily.  Can’t get enough of that scent.
+739,3,MBR,277,395,18,Session No. 7 - Japanese Whisky,86,The Master Blender Harmony,2025-11-19 03:29:15.929000 UTC,#feed93,3,"Pear, Sweet","Honey, Spice",2,"Sugary, Warmth",
+740,3,MBR,277,395,18,Session No. 7 - Japanese Whisky,75,Coastal Maritime Spirit,2025-11-19 03:29:15.929000 UTC,#fffffc,3,"Apple, Citrus, Fruity","Nuts, Spice, Sweetness",2,"Light Oak, Warmth",
+741,3,MBR,277,395,18,Session No. 7 - Japanese Whisky,60,Tottori Water Malt,2025-11-19 03:29:15.929000 UTC,#fef1a9,4,"Cream, Dried Fruit, Vanilla","Honey, Smooth",1,"Dry, Sweet",Really interesting nose. Hard to describe…
+742,3,MBR,278,397,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:24:16.688000 UTC,#e69302,2,"Orange Peel, Vanilla",Molasses,1,Heat,
+743,3,MBR,278,397,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:24:16.688000 UTC,#92261d,4,"Caramel, Mesquite Smoke, Oak","Black Pepper, Charred Oak",2,"Dry, Herbal, Smokey",
+744,3,MBR,278,397,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:24:16.688000 UTC,#e79b0f,4,"Orange Peel, Toasted Oak","Caramel, Dried Fruit, Vanilla",2,"Honey, Tannins",
+745,3,MBR,279,399,21,Ryan's Birthday,66,Assemblage,2025-11-23 01:53:12.640000 UTC,#e79f13,2,"Brown Sugar, Orange Peel, Sandalwood, Vanilla, Tea",Cinnamon Spice,2,"Caramel, Clove, Menthol, Heat",
+746,3,MBR,279,399,21,Ryan's Birthday,59,Brimstone,2025-11-23 01:53:12.640000 UTC,#7a2a1d,3,"Mesquite Smoke, Sweetness","Orange, Tobacco, Buttery, Chili Pepper",2,"Oak, Smokey, Buttery",Pairs well with chocolate pretzels
+747,3,MBR,279,399,21,Ryan's Birthday,71,Double Oaked,2025-11-23 01:53:12.640000 UTC,,0,,,2,,
+748,3,MBR,280,401,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:08:39.220000 UTC,#e1840c,4,"Caramel, Vanilla","Molasses, Vanilla",1,Caramel,Very smooth and good starter 
+749,3,MBR,280,401,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:08:39.220000 UTC,#99251d,4,"Brown Sugar, Oak, Sweetness",Charred Oak,2,"Oak, Smokey",
+750,3,MBR,280,401,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:08:39.220000 UTC,#c0412c,4,"Caramel, Vanilla, Maraschino Cherry","Chocolate, Molasses, Vanilla",2,"Caramel, Oak, Vanilla Essence",
+751,3,MBR,281,403,21,Ryan's Birthday,66,Assemblage,2025-11-23 01:22:18.864000 UTC,#e7a012,0,Caramel,"Oak, Barrel Char",2,Menthol,
+752,3,MBR,281,403,21,Ryan's Birthday,59,Brimstone,2025-11-23 01:22:18.864000 UTC,,0,,,2,,
+753,3,MBR,281,403,21,Ryan's Birthday,71,Double Oaked,2025-11-23 01:22:18.864000 UTC,,0,,,2,,
+754,3,MBR,282,405,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:23:39.980000 UTC,#a92b24,1,Orange Peel,Molasses,4,"Burnt Sugar, Clove, Heat",
+755,3,MBR,282,405,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:23:39.980000 UTC,#92261d,2,Mesquite Smoke,"Charred Oak, Tobacco",2,"Caramel, Smokey",Good pairing with chocolate pretzels
+756,3,MBR,282,405,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:23:39.980000 UTC,#dd701b,1,Toasted Oak,"Bitter, Molasses",3,Tannins,
+757,3,MBR,283,407,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:55:52.570000 UTC,#f5be34,5,"Caramel, Leather, Vanilla","Butterscotch, Caramel",1,"Caramel, Light, Buttered Rum, Warmth",
+758,3,MBR,283,407,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:55:52.570000 UTC,#e8a40f,3,"Charred Oak, Floral, Spice, Vanilla","Butterscotch, Caramel, Rich",2,"Caramel, Oak, Spicy, Warmth",
+759,3,MBR,283,407,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:55:52.570000 UTC,#e6990a,4,"Cinnamon, Dark Fruit, Earthy",Rich,3,"Brown Sugar, Dry, Smooth, Warm",
+760,3,MBR,284,409,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:54:18.994000 UTC,,0,,,2,,
+761,3,MBR,284,409,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:54:18.994000 UTC,inherit,0,Spice,Rich,2,Oak,
+762,3,MBR,284,409,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:54:18.994000 UTC,,0,Cinnamon,"Rich, Spicy",2,Spicy,
+763,3,MBR,260,361,18,Session No. 7 - Japanese Whisky,64,The Pioneer Duet,2025-11-19 03:34:34.601000 UTC,#fef2ad,4,"Malty, Orange, Peat","Toasted Cereal, Toffee",3,"Ginger, Pepper, Spice, Warmth",
+764,3,MBR,260,361,18,Session No. 7 - Japanese Whisky,68,The Architect Elegance,2025-11-19 03:34:34.601000 UTC,#fffbe0,4,"Citrus, Dried Fruit, Floral, Honey, incense","Spice, Sweet, Vanilla",3,"Spice, Sugary, Warm",
+765,3,MBR,260,361,18,Session No. 7 - Japanese Whisky,86,The Master Blender Harmony,2025-11-19 03:34:34.601000 UTC,#fff8cb,4,"Pear, Sweet",Spice,1,"Sweet, Warmth",
+766,3,MBR,260,361,18,Session No. 7 - Japanese Whisky,75,Coastal Maritime Spirit,2025-11-19 03:34:34.601000 UTC,#ffffff,3,Fruity,"Malty, Spice",2,"Light Oak, Warmth",
+767,3,MBR,260,361,18,Session No. 7 - Japanese Whisky,60,Tottori Water Malt,2025-11-19 03:34:34.601000 UTC,#fffbde,4,"Dried Fruit, Piney",Spicy,1,"Sweet, Warmth",Spice on the nose 
+768,3,MBR,285,411,22,Pre-Thanksgiving Tasting,78,Family Rye,2025-11-27 03:18:11.707000 UTC,#f5bd33,3,Vanilla,"Rye, Spicy",1,Rye Spice,
+769,3,MBR,285,411,22,Pre-Thanksgiving Tasting,83,Hebridean Single Malt,2025-11-27 03:18:11.707000 UTC,#fbe874,3,"Charred Oak, Smoke","Butterscotch, Oak, Smokey",3,"Charred Oak, Smoky",
+770,3,MBR,285,411,22,Pre-Thanksgiving Tasting,76,Straight Bourbon Whiskey,2025-11-27 03:18:11.707000 UTC,#e06628,4,"Caramel, Coconut","Butterscotch, Toffee",2,"Toffee, Warmth",
+771,3,MBR,285,411,22,Pre-Thanksgiving Tasting,62,Straight Rye Whiskey,2025-11-27 03:18:11.707000 UTC,#e8a112,4,"Black Pepper, Earthy","Clean, Rye",1,Spice,
+772,3,MBR,285,411,22,Pre-Thanksgiving Tasting,56,Unabridged,2025-11-27 03:18:11.707000 UTC,#c5472d,4,"Brown Sugar, Charred Oak, Leather","Clove, Toffee",2,"Baking Spices, Warmth",
+773,3,MBR,286,413,21,Ryan's Birthday,66,Assemblage,2025-11-23 01:53:06.466000 UTC,#edb112,5,"Brown Sugar, Caramel, Orange Peel",Vanilla,2,"Caramel, Vanilla Essence",I like it. Slightly sweet
+774,3,MBR,286,413,21,Ryan's Birthday,59,Brimstone,2025-11-23 01:53:06.466000 UTC,,4,"Brown Sugar, Butter, Mesquite Smoke, Sweetness","Charred Oak, Orange, Buttery",2,Buttery,Pairs well with chocolate pretzels 
+775,3,MBR,286,413,21,Ryan's Birthday,71,Double Oaked,2025-11-23 01:53:06.466000 UTC,,0,,,2,,
+776,3,MBR,287,415,19,Brown & Gold Flight,63,Provisions Bourbon,2025-12-06 23:55:13.911000 UTC,#e79b0f,4,"Brown Sugar, Vanilla",Licorice,3,"Spicy, Warmth",
+777,3,MBR,287,415,19,Brown & Gold Flight,85,Triple Cask Straight Bourbon Whiskey,2025-12-06 23:55:13.911000 UTC,#e1840c,4,Spice,"Clove, Oak",2,"Spicy, Tannins",
+778,3,MBR,287,415,19,Brown & Gold Flight,72,Port Cask Finished Rye,2025-12-06 23:55:13.911000 UTC,#b7372a,3,Earthy,"Brown Sugar, Oak Spice, Tannins",2,"Smooth, Spicy, Warm",
+779,3,MBR,270,381,21,Ryan's Birthday,66,Assemblage,2025-11-22 04:06:19.889000 UTC,#f6bf37,2,"Caramel, Orange Peel, Vanilla",Cinnamon Spice,2,"Caramel, Vanilla Essence",
+780,3,MBR,270,381,21,Ryan's Birthday,59,Brimstone,2025-11-22 04:06:19.889000 UTC,#f6c544,1,"Corn grits, Mesquite Smoke, Oak","Marmalade, Sweet, Tea",2,Buttery,
+781,3,MBR,270,381,21,Ryan's Birthday,71,Double Oaked,2025-11-22 04:06:19.889000 UTC,#e9aa0a,5,"Dark Fruit, Pipe Tobacco, Vanilla","Bitter, Black Pepper, Caramel",2,Clove,
+782,3,MBR,288,417,21,Ryan's Birthday,66,Assemblage,2025-11-23 02:07:01.163000 UTC,#df6924,4,Caramel,"Almond, Barrel Char",2,"Menthol, Oak, Heat",
+783,3,MBR,288,417,21,Ryan's Birthday,59,Brimstone,2025-11-23 02:07:01.163000 UTC,#ad2d27,2,"Brown Sugar, Mesquite Smoke","Black Pepper, Charred Oak, Tobacco",1,"Earthy, Oak, Smokey",
+784,3,MBR,288,417,21,Ryan's Birthday,71,Double Oaked,2025-11-23 02:07:01.163000 UTC,#d75b2c,3,Toasted Oak,Barrel Char,3,Heat,
+785,3,MBR,265,371,20,Houston Whiskey Social,67,1 of 4,2025-11-16 02:42:58.972000 UTC,#edb112,5,"Caramel, Vanilla","Maple, Spice",2,"Smooth, Spice, Warmth",SBW10 David Ops Director
+786,3,MBR,265,371,20,Houston Whiskey Social,82,2 of 4,2025-11-16 02:42:58.972000 UTC,#f5c94c,4,Corn,"Maple, Toffee",1,Sweet,Balcones. TX finish in wine cask blue corn
+787,3,MBR,265,371,20,Houston Whiskey Social,65,3 of 4,2025-11-16 02:42:58.972000 UTC,#e79d13,5,Butterscotch,"Oak, Smooth",2,"Dry, Light Oak",22yr and 6yr. Blade & Bow. 
+788,3,MBR,265,371,20,Houston Whiskey Social,77,4 of 4,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+789,3,MBR,265,371,20,Houston Whiskey Social,57,1 of 3,2025-11-16 02:42:58.972000 UTC,#f9cf4b,5,"Nutmeg, Smoke","Chocolate, Fruit Cake",2,Orange Peel,Andulusia. Trippledistilled. 
+790,3,MBR,265,371,20,Houston Whiskey Social,79,2 of 3,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+791,3,MBR,265,371,20,Houston Whiskey Social,70,3 of 3,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+792,3,MBR,265,371,20,Houston Whiskey Social,73,1 of 3,2025-11-16 02:42:58.972000 UTC,#e79b0e,5,"Fruity, Rye Spice, Vanilla",,1,"Oaky, Warmth",Hard Truth. Sweet mash bourbon. 
+793,3,MBR,265,371,20,Houston Whiskey Social,58,2 of 3,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+794,3,MBR,265,371,20,Houston Whiskey Social,84,3 of 3,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+795,3,MBR,265,371,20,Houston Whiskey Social,81,1 of 2,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+796,3,MBR,265,371,20,Houston Whiskey Social,80,2 of 2,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+797,3,MBR,265,371,20,Houston Whiskey Social,61,1 of 2,2025-11-16 02:42:58.972000 UTC,#e79b0e,5,"Citrus Zest, Floral","Honey, Light Oak, Smooth, Sweetness",1,"Dry, Smoke",Indri. 
+798,3,MBR,265,371,20,Houston Whiskey Social,69,2 of 2,2025-11-16 02:42:58.972000 UTC,,0,,,2,,
+799,3,MBR,289,419,22,Pre-Thanksgiving Tasting,78,Family Rye,2025-11-27 03:22:05.550000 UTC,#e79c11,4,"Vanilla, Creme Brulee","Rye, Peppery",1,Rye Spice,
+800,3,MBR,289,419,22,Pre-Thanksgiving Tasting,83,Hebridean Single Malt,2025-11-27 03:22:05.550000 UTC,#fbe975,2,"Peat, Smoke","Peat, Smokey",2,Smoky,
+801,3,MBR,289,419,22,Pre-Thanksgiving Tasting,76,Straight Bourbon Whiskey,2025-11-27 03:22:05.550000 UTC,#e79d12,4,"Brown Sugar, Caramel","Baking Spices, Butterscotch, Clove",2,"Spicy, Tropical Fruit",
+802,3,MBR,289,419,22,Pre-Thanksgiving Tasting,62,Straight Rye Whiskey,2025-11-27 03:22:05.550000 UTC,#e69707,4,Dried Fruit,Anise,1,"Cardamom, Spice",
+803,3,MBR,289,419,22,Pre-Thanksgiving Tasting,56,Unabridged,2025-11-27 03:22:05.550000 UTC,#dc7416,0,Cigar Box,Clove,2,"burnt toast, Smooth",
+804,3,MBR,260,361,20,Houston Whiskey Social,67,1 of 4,2025-11-16 00:35:05.765000 UTC,inherit,0,,,2,,
+805,3,MBR,260,361,20,Houston Whiskey Social,82,2 of 4,2025-11-16 00:35:05.765000 UTC,#c6492e,3,"Caramel, Toasted Oak",,3,,Kylie Boaz - Spec's 
+806,3,MBR,260,361,20,Houston Whiskey Social,65,3 of 4,2025-11-16 00:35:05.765000 UTC,,3,Toasted Oak,,2,,"Andalusia 
+
+Campfire on the nose! Spices all over the place
+Mario (have is business card)"
+807,3,MBR,260,361,20,Houston Whiskey Social,77,4 of 4,2025-11-16 00:35:05.765000 UTC,,0,,,2,,
+808,3,MBR,260,361,20,Houston Whiskey Social,57,1 of 3,2025-11-16 00:35:05.765000 UTC,#f7cc4b,3,"Iodine, Peat, Smoke","Chocolate, Peat Reek",3,"Dry, Oak Tannins",Ardbeg Islay Ten
+809,3,MBR,260,361,20,Houston Whiskey Social,79,2 of 3,2025-11-16 00:35:05.765000 UTC,,0,,,2,,
+810,3,MBR,260,361,20,Houston Whiskey Social,70,3 of 3,2025-11-16 00:35:05.765000 UTC,,4,"Caramel, Fruity, Plum, Raisin, Vanilla",Peat Reek,2,Oak Tannins,INDRI Dru
+811,3,MBR,260,361,20,Houston Whiskey Social,73,1 of 3,2025-11-16 00:35:05.765000 UTC,,4,"Black Pepper, Sweet, Vanilla","Clove, Ginger, Smooth, Warm",2,"Dry, Oaky, Warmth",Kooper family Rye
+812,3,MBR,260,361,20,Houston Whiskey Social,58,2 of 3,2025-11-16 00:35:05.765000 UTC,,3,"Mint, Oak, Vanilla","Smooth, Warm",2,,"10 year aged barrel proof rye
+Redemption - spoke with James Joseph. They are focused in n Texas in 2026"
+813,3,MBR,260,361,20,Houston Whiskey Social,84,3 of 3,2025-11-16 00:35:05.765000 UTC,,0,,,2,,
+814,3,MBR,260,361,20,Houston Whiskey Social,81,1 of 2,2025-11-16 00:35:05.765000 UTC,,0,,,2,,
+815,3,MBR,260,361,20,Houston Whiskey Social,80,2 of 2,2025-11-16 00:35:05.765000 UTC,,0,,,2,,
+816,3,MBR,260,361,20,Houston Whiskey Social,61,1 of 2,2025-11-16 00:35:05.765000 UTC,,0,,,2,,
+817,3,MBR,260,361,20,Houston Whiskey Social,69,2 of 2,2025-11-16 00:35:05.765000 UTC,,0,,,2,,
+818,3,MBR,290,421,21,Ryan's Birthday,66,Assemblage,2025-11-23 01:09:26.215000 UTC,inherit,0,,,0,,
+819,3,MBR,290,421,21,Ryan's Birthday,59,Brimstone,2025-11-23 01:09:26.215000 UTC,inherit,0,,,0,,
+820,3,MBR,290,421,21,Ryan's Birthday,71,Double Oaked,2025-11-23 01:09:26.215000 UTC,inherit,0,,,0,,
+821,3,MBR,291,423,18,Session No. 7 - Japanese Whisky,64,The Pioneer Duet,2025-11-18 18:10:52.271000 UTC,inherit,0,,,0,,
+822,3,MBR,291,423,18,Session No. 7 - Japanese Whisky,68,The Architect Elegance,2025-11-18 18:10:52.271000 UTC,inherit,0,,,0,,
+823,3,MBR,291,423,18,Session No. 7 - Japanese Whisky,86,The Master Blender Harmony,2025-11-18 18:10:52.271000 UTC,inherit,0,,,0,,
+824,3,MBR,291,423,18,Session No. 7 - Japanese Whisky,75,Coastal Maritime Spirit,2025-11-18 18:10:52.271000 UTC,inherit,0,,,0,,
+825,3,MBR,291,423,18,Session No. 7 - Japanese Whisky,60,Tottori Water Malt,2025-11-18 18:10:52.271000 UTC,inherit,0,,,0,,
