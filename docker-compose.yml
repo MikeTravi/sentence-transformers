@@ -36,6 +36,7 @@ services:
     environment:
       - ENV=development
       - FLAVOR_SCORING_URL=http://flavor_scoring:8001
+      - DATABASE_URL=${DATABASE_URL}
     networks:
       - firetail
     depends_on:
