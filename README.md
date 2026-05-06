@@ -130,6 +130,3 @@ kubectl apply -f k8s/nova/
 
 Push to the connected repository branch to trigger the pipeline defined in `cloudbuild.yaml`. It runs tests in parallel, then builds and pushes images to Artifact Registry, then deploys to GKE.
 
-## License
-
-[Add license here]
