@@ -1,4 +1,5 @@
 import os
+from contextlib import asynccontextmanager
 
 import pandas as pd
 from fastapi import FastAPI, HTTPException
@@ -11,10 +12,29 @@ from firetail_common.models import FlavorProfile, TastingNote
 DATA_DIR = os.path.dirname(os.path.abspath(__file__))
 logger = get_logger(__name__)
 
-app = FastAPI(title="Flavor Scoring Service", version="1.0.0")
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
-scorer = FlavorScorer()
+def load_flavor_data():
+    """Load and cache flavor data from CSV."""
+    flavor_df = pd.read_csv(os.path.join(DATA_DIR, "flavor.csv"))
+    return flavor_df.iloc[:, 1:8]
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    """Initialize app state with cached data and scorer instance."""
+    try:
+        app.state.flavor_df = load_flavor_data()
+        app.state.scorer = FlavorScorer()
+        logger.info("Flavor data loaded and scorer initialized")
+    except Exception as e:
+        logger.error("Failed to initialize flavor data: %s", e)
+        raise
+    yield
+    logger.info("Flavor scoring service shutdown")
+
+
+app = FastAPI(title="Flavor Scoring Service", version="1.0.0", lifespan=lifespan)
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
 
 @app.get("/health")
@@ -24,11 +44,13 @@ def health():
 
 @app.post("/score", response_model=FlavorProfile)
 def score(tasting_note: TastingNote) -> FlavorProfile:
+    """Score tasting note and return flavor profile."""
     try:
-        flavor_df = pd.read_csv(os.path.join(DATA_DIR, "flavor.csv"))
-        flavor = flavor_df.iloc[:, 1:8]
-        note = pd.Series(tasting_note.model_dump())
-        result = scorer.calculate_tasting_score(note, flavor)
+        flavor_df = app.state.flavor_df
+        scorer = app.state.scorer
+        note = tasting_note.model_dump()
+
+        result = scorer.calculate_tasting_score_from_dict(note, flavor_df)
         profile = FlavorProfile(
             sweet=round(float(result[0]), 3),
             sour=round(float(result[1]), 3),
