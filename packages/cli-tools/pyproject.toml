@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firetail-cli-tools"
+version = "0.1.0"
+requires-python = ">=3.8"
+dependencies = [
+    "firetail-ml-models",
+    "click>=8.0.0",
+]
+
+[project.scripts]
+firetail-cli = "cli_tools.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
