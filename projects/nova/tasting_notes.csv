@@ -1,0 +1,121 @@
+user,whisky,rating
+User_1,Lagavulin 16,4
+User_1,Laphroaig 10,4
+User_1,Glenlivet 18,1
+User_1,Highland Park 18,4
+User_2,Lagavulin 16,2
+User_2,Balvenie DoubleWood,2
+User_2,Bowmore 15,2
+User_2,Talisker 10,5
+User_2,Glenmorangie 10,3
+User_2,Caol Ila 12,3
+User_3,Ardbeg Uigeadail,3
+User_3,Yamazaki 12,3
+User_3,Highland Park 18,4
+User_3,Bowmore 15,5
+User_3,Talisker 10,1
+User_4,Glenfiddich 12,3
+User_4,Laphroaig 10,1
+User_4,Glenlivet 18,4
+User_4,Aberlour A'bunadh,4
+User_4,Talisker 10,4
+User_5,Macallan 12,4
+User_5,Balvenie DoubleWood,4
+User_5,Laphroaig 10,3
+User_5,Highland Park 18,4
+User_5,Aberlour A'bunadh,3
+User_6,Lagavulin 16,3
+User_6,Ardbeg Uigeadail,2
+User_6,Balvenie DoubleWood,2
+User_6,Bowmore 15,4
+User_6,Aberlour A'bunadh,5
+User_6,Talisker 10,2
+User_6,Glenmorangie 10,3
+User_6,Bruichladdich Classic,5
+User_7,Ardbeg Uigeadail,5
+User_7,Aberlour A'bunadh,3
+User_7,Glenmorangie 10,3
+User_7,Bruichladdich Classic,5
+User_8,Yamazaki 12,3
+User_8,Glenlivet 18,2
+User_8,Aberlour A'bunadh,2
+User_8,Talisker 10,4
+User_8,Bruichladdich Classic,3
+User_8,Caol Ila 12,4
+User_9,Glenfiddich 12,3
+User_9,Laphroaig 10,1
+User_9,Bowmore 15,2
+User_9,Aberlour A'bunadh,3
+User_9,Talisker 10,2
+User_9,Caol Ila 12,5
+User_10,Lagavulin 16,4
+User_10,Laphroaig 10,5
+User_10,Glenlivet 18,3
+User_10,Bowmore 15,5
+User_10,Aberlour A'bunadh,4
+User_10,Talisker 10,1
+User_10,Bruichladdich Classic,4
+User_11,Lagavulin 16,1
+User_11,Yamazaki 12,4
+User_11,Laphroaig 10,2
+User_11,Highland Park 18,4
+User_11,Bowmore 15,4
+User_12,Macallan 12,3
+User_12,Lagavulin 16,4
+User_12,Glenfiddich 12,3
+User_12,Laphroaig 10,3
+User_12,Highland Park 18,2
+User_12,Bowmore 15,5
+User_12,Aberlour A'bunadh,3
+User_12,Glenmorangie 10,3
+User_12,Bruichladdich Classic,5
+User_12,Caol Ila 12,3
+User_13,Lagavulin 16,3
+User_13,Yamazaki 12,4
+User_13,Glenlivet 18,5
+User_13,Aberlour A'bunadh,4
+User_13,Talisker 10,4
+User_13,Caol Ila 12,4
+User_14,Macallan 12,5
+User_14,Ardbeg Uigeadail,4
+User_14,Yamazaki 12,4
+User_14,Balvenie DoubleWood,3
+User_15,Lagavulin 16,3
+User_15,Yamazaki 12,2
+User_15,Balvenie DoubleWood,1
+User_15,Bowmore 15,4
+User_15,Aberlour A'bunadh,3
+User_15,Glenmorangie 10,3
+User_16,Lagavulin 16,4
+User_16,Glenfiddich 12,3
+User_16,Glenlivet 18,4
+User_16,Bowmore 15,4
+User_16,Talisker 10,3
+User_16,Caol Ila 12,1
+User_17,Ardbeg Uigeadail,4
+User_17,Talisker 10,4
+User_17,Caol Ila 12,3
+User_18,Macallan 12,4
+User_18,Ardbeg Uigeadail,1
+User_18,Balvenie DoubleWood,4
+User_18,Glenlivet 18,3
+User_18,Bowmore 15,3
+User_18,Aberlour A'bunadh,5
+User_19,Lagavulin 16,1
+User_19,Ardbeg Uigeadail,1
+User_19,Yamazaki 12,3
+User_19,Laphroaig 10,4
+User_19,Glenlivet 18,4
+User_19,Highland Park 18,3
+User_19,Aberlour A'bunadh,4
+User_19,Talisker 10,3
+User_19,Bruichladdich Classic,3
+User_19,Caol Ila 12,5
+User_20,Lagavulin 16,4
+User_20,Ardbeg Uigeadail,3
+User_20,Yamazaki 12,3
+User_20,Balvenie DoubleWood,3
+User_20,Glenlivet 18,1
+User_20,Bowmore 15,5
+User_20,Talisker 10,3
+User_20,Caol Ila 12,4

@@ -5,6 +5,9 @@ PIP    := pip3
 
 install:
 	$(PIP) install -e packages/common
+	$(PIP) install -e packages/ml-models
+	$(PIP) install -e packages/cli-tools
+	$(PIP) install -e packages/data-pipelines
 	$(PIP) install -r requirements-dev.txt
 	$(PIP) install -r projects/nova/requirements.txt
 	$(PIP) install -r projects/flavor_scoring/requirements.txt
@@ -38,5 +41,9 @@ clean:
 
 setup: install
 	@echo "Firetail dev environment ready."
-	@echo "  make run   — start all services"
-	@echo "  make test  — run all tests"
+	@echo "  make run                  — start all services"
+	@echo "  make test                 — run all tests"
+	@echo "  make train-models         — train ML models"
+
+train-models:
+	firetail-cli train --whiskies whiskies.csv --ratings projects/nova/tasting_notes.csv --output projects/nova/models
