@@ -142,12 +142,12 @@ def recommend_content_based(
 
 
 @app.get("/recommend/collab")
-def recommend_collab(
+async def recommend_collab(
     request: Request,
     user: str,
     n: int = Query(5, ge=1, le=50),
 ):
-    """Collaborative filtering recommendations for a known user."""
+    """Collaborative filtering recommendations. Falls back to a general list for unknown users."""
     collab_model = request.app.state.collab_model
     if not collab_model:
         raise HTTPException(status_code=503, detail="ML models not loaded")
@@ -155,18 +155,25 @@ def recommend_collab(
     try:
         recs = collab_model.recommend_for_user(user, n_recommendations=n)
         logger.info("GET /recommend/collab user=%s n=%d", user, n)
-        return {"user": user, "recommendations": recs.to_dict("records")}
+        return {"user": user, "cold_start": False, "recommendations": recs.to_dict("records")}
     except KeyError:
-        raise HTTPException(status_code=404, detail=f"User '{user}' not found in training data")
+        service: WhiskyService = request.app.state.whisky_service
+        fallback = await service.list_all_whiskies(limit=n)
+        logger.info("GET /recommend/collab user=%s cold_start=True n=%d", user, n)
+        return {
+            "user": user,
+            "cold_start": True,
+            "recommendations": [{"whisky": r.whisky, "predicted_rating": 0.0} for r in fallback],
+        }
 
 
 @app.get("/recommend/hybrid")
-def recommend_hybrid(
+async def recommend_hybrid(
     request: Request,
     user: str,
     n: int = Query(5, ge=1, le=50),
 ):
-    """Hybrid recommendations combining collaborative and content-based signals."""
+    """Hybrid recommendations. Falls back to a general list for unknown users."""
     hybrid_model = request.app.state.hybrid_model
     if not hybrid_model:
         raise HTTPException(status_code=503, detail="ML models not loaded")
@@ -174,9 +181,16 @@ def recommend_hybrid(
     try:
         recs = hybrid_model.recommend_for_user(user, n_recommendations=n)
         logger.info("GET /recommend/hybrid user=%s n=%d", user, n)
-        return {"user": user, "recommendations": recs.to_dict("records")}
+        return {"user": user, "cold_start": False, "recommendations": recs.to_dict("records")}
     except KeyError:
-        raise HTTPException(status_code=404, detail=f"User '{user}' not found in training data")
+        service: WhiskyService = request.app.state.whisky_service
+        fallback = await service.list_all_whiskies(limit=n)
+        logger.info("GET /recommend/hybrid user=%s cold_start=True n=%d", user, n)
+        return {
+            "user": user,
+            "cold_start": True,
+            "recommendations": [{"whisky": r.whisky, "hybrid_score": 0.0} for r in fallback],
+        }
 
 
 @app.post("/ratings", status_code=201)
