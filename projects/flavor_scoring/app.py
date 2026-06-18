@@ -10,6 +10,7 @@ from firetail_common.logging import get_logger
 from firetail_common.models import FlavorProfile, TastingNote
 
 DATA_DIR = os.path.dirname(os.path.abspath(__file__))
+ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "*").split(",")
 logger = get_logger(__name__)
 
 
@@ -34,7 +35,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="Flavor Scoring Service", version="1.0.0", lifespan=lifespan)
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(CORSMiddleware, allow_origins=ALLOWED_ORIGINS, allow_methods=["*"], allow_headers=["*"])
 
 
 @app.get("/health")

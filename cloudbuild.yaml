@@ -1,6 +1,5 @@
 substitutions:
   _REGION: us-central1
-  _CLUSTER: firetail-cluster
   _REPO: firetail
 
 steps:
@@ -12,6 +11,7 @@ steps:
     args:
       - -c
       - |
+        pip install -q -e packages/common -e packages/ml-models
         cd projects/nova
         pip install -q -r requirements.txt
         python -m pytest test_recommender.py -v
@@ -22,6 +22,7 @@ steps:
     args:
       - -c
       - |
+        pip install -q -e packages/common
         cd projects/flavor_scoring
         pip install -q -r requirements.txt
         python -m pytest test_flavor_scorer.py -v
@@ -36,7 +37,9 @@ steps:
       - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:$SHORT_SHA
       - -t
       - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:latest
-      - projects/nova
+      - -f
+      - projects/nova/Dockerfile
+      - .
     waitFor: [test-nova]
 
   - name: gcr.io/cloud-builders/docker
@@ -47,7 +50,9 @@ steps:
       - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:$SHORT_SHA
       - -t
       - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:latest
-      - projects/flavor_scoring
+      - -f
+      - projects/flavor_scoring/Dockerfile
+      - .
     waitFor: [test-flavor-scoring]
 
   # ── Push images ───────────────────────────────────────────────────────────────
@@ -61,52 +66,6 @@ steps:
     id: push-flavor-scoring
     args: [push, --all-tags, ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring]
     waitFor: [build-flavor-scoring]
-
-  # ── Deploy to GKE ─────────────────────────────────────────────────────────────
-
-  - name: gcr.io/cloud-builders/kubectl
-    id: deploy-namespace
-    args: [apply, -f, k8s/namespace.yaml]
-    env:
-      - CLOUDSDK_COMPUTE_REGION=${_REGION}
-      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
-    waitFor: [push-nova, push-flavor-scoring]
-
-  - name: gcr.io/cloud-builders/kubectl
-    id: deploy-serviceaccount
-    args: [apply, -f, k8s/serviceaccount.yaml]
-    env:
-      - CLOUDSDK_COMPUTE_REGION=${_REGION}
-      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
-    waitFor: [deploy-namespace]
-
-  - name: gcr.io/cloud-builders/kubectl
-    id: deploy-nova
-    args:
-      - set
-      - image
-      - deployment/nova
-      - nova=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:$SHORT_SHA
-      - -n
-      - firetail
-    env:
-      - CLOUDSDK_COMPUTE_REGION=${_REGION}
-      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
-    waitFor: [deploy-serviceaccount]
-
-  - name: gcr.io/cloud-builders/kubectl
-    id: deploy-flavor-scoring
-    args:
-      - set
-      - image
-      - deployment/flavor-scoring
-      - flavor-scoring=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/flavor_scoring:$SHORT_SHA
-      - -n
-      - firetail
-    env:
-      - CLOUDSDK_COMPUTE_REGION=${_REGION}
-      - CLOUDSDK_CONTAINER_CLUSTER=${_CLUSTER}
-    waitFor: [deploy-serviceaccount]
 
 images:
   - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/nova:$SHORT_SHA

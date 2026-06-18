@@ -32,7 +32,6 @@ firetail/
 │       ├── test_flavor_scorer.py
 │       ├── flavor.csv
 │       └── Dockerfile
-├── k8s/                      # Kubernetes manifests
 ├── cloudbuild.yaml           # GCP Cloud Build CI/CD pipeline
 ├── docker-compose.yml        # Local orchestration
 ├── pyproject.toml            # Ruff / mypy / pytest config
@@ -115,18 +114,7 @@ POST /recommend
 
 ## Deployment
 
-### Kubernetes (GKE)
-
-Copy `.env.example` to `.env` and fill in GCP values, then:
-
-```bash
-kubectl apply -f k8s/namespace.yaml
-kubectl apply -f k8s/serviceaccount.yaml
-kubectl apply -f k8s/flavor_scoring/
-kubectl apply -f k8s/nova/
-```
-
 ### Cloud Build
 
-Push to the connected repository branch to trigger the pipeline defined in `cloudbuild.yaml`. It runs tests in parallel, then builds and pushes images to Artifact Registry, then deploys to GKE.
+Push to the connected repository branch to trigger the pipeline defined in `cloudbuild.yaml`. It runs tests in parallel, then builds and pushes images to GCP Artifact Registry.
 

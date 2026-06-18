@@ -1,5 +1,6 @@
 from firetail_common.models import (
     FlavorProfile,
+    RatingRequest,
     RecommendRequest,
     RecommendResponse,
     TastingNote,
@@ -8,6 +9,7 @@ from firetail_common.models import (
 
 __all__ = [
     "FlavorProfile",
+    "RatingRequest",
     "RecommendRequest",
     "RecommendResponse",
     "TastingNote",
