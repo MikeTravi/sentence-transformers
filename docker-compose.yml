@@ -50,6 +50,22 @@ services:
       start_period: 10s
     restart: unless-stopped
 
+  migrate:
+    build:
+      context: .
+      dockerfile: projects/nova/Dockerfile
+    image: firetail/nova:latest
+    container_name: nova_migrate
+    command: python migrate.py
+    environment:
+      - DATABASE_URL=postgresql://firetail:firetail@db:5432/firetail
+    networks:
+      - firetail
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
   nova:
     build:
       context: .
@@ -70,6 +86,8 @@ services:
         condition: service_healthy
       flavor_scoring:
         condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
     healthcheck:
       test: ["CMD-SHELL", "curl -sf http://localhost:8000/health || exit 1"]
       interval: 10s

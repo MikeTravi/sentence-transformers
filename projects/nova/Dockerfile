@@ -8,7 +8,8 @@ RUN pip install --no-cache-dir /packages/common /packages/ml-models
 COPY projects/nova/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY projects/nova/app.py projects/nova/whisky_service.py projects/nova/utils.py ./
+COPY projects/nova/app.py projects/nova/whisky_service.py projects/nova/utils.py projects/nova/migrate.py ./
+COPY projects/nova/migrations ./migrations/
 COPY projects/nova/models ./models/
 
 EXPOSE 8000

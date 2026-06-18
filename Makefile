@@ -1,7 +1,7 @@
 PYTHON := python3
 PIP    := pip3
 
-.PHONY: install test lint format build run clean setup
+.PHONY: install test lint format build run migrate clean setup
 
 install:
 	$(PIP) install -e packages/common
@@ -32,6 +32,9 @@ build:
 
 run:
 	docker-compose up
+
+migrate:
+	docker-compose run --rm migrate
 
 clean:
 	find . -type d -name __pycache__ -exec rm -rf {} +
