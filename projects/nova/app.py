@@ -5,8 +5,9 @@ from pathlib import Path
 import asyncpg
 import httpx
 import pgvector.asyncpg
-from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi import APIRouter, Depends, FastAPI, HTTPException, Query, Request, Security
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.security import APIKeyHeader
 
 from firetail_common.logging import get_logger
 from firetail_common.models import (
@@ -22,8 +23,17 @@ from ml_models.train import load_models
 FLAVOR_SCORING_URL = os.getenv("FLAVOR_SCORING_URL", "http://localhost:8001")
 MODELS_DIR = os.getenv("MODELS_DIR", "models")
 ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "*").split(",")
+API_KEY = os.getenv("API_KEY")
 
 logger = get_logger(__name__)
+
+_api_key_header = APIKeyHeader(name="X-API-Key", auto_error=False)
+
+
+def verify_api_key(key: str | None = Security(_api_key_header)) -> None:
+    """Reject requests with a wrong or missing key. No-op when API_KEY is not configured."""
+    if API_KEY and key != API_KEY:
+        raise HTTPException(status_code=401, detail="Invalid or missing API key")
 
 
 @asynccontextmanager
@@ -69,13 +79,16 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# All routes except /health require a valid API key.
+router = APIRouter(dependencies=[Depends(verify_api_key)])
+
 
 @app.get("/health")
 def health():
     return {"status": "ok"}
 
 
-@app.get("/recommend")
+@router.get("/recommend")
 async def recommend(
     request: Request,
     whisky: str | None = None,
@@ -95,7 +108,7 @@ async def recommend(
     return {"whisky": whisky, "n": n, "recommendations": [r.model_dump() for r in recs]}
 
 
-@app.post("/recommend", response_model=RecommendResponse)
+@router.post("/recommend", response_model=RecommendResponse)
 async def recommend_by_profile(request: Request, req: RecommendRequest) -> RecommendResponse:
     service: WhiskyService = request.app.state.whisky_service
 
@@ -122,13 +135,12 @@ async def recommend_by_profile(request: Request, req: RecommendRequest) -> Recom
     return RecommendResponse(whisky=None, recommendations=recs)
 
 
-@app.get("/recommend/content-based")
+@router.get("/recommend/content-based")
 def recommend_content_based(
     request: Request,
     whisky: str,
     n: int = Query(5, ge=1, le=50),
 ):
-    """Content-based recommendations using TF-IDF tasting note similarity."""
     content_model = request.app.state.content_model
     if not content_model:
         raise HTTPException(status_code=503, detail="ML models not loaded")
@@ -141,13 +153,12 @@ def recommend_content_based(
         raise HTTPException(status_code=404, detail=f"Whisky '{whisky}' not found")
 
 
-@app.get("/recommend/collab")
+@router.get("/recommend/collab")
 async def recommend_collab(
     request: Request,
     user: str,
     n: int = Query(5, ge=1, le=50),
 ):
-    """Collaborative filtering recommendations. Falls back to a general list for unknown users."""
     collab_model = request.app.state.collab_model
     if not collab_model:
         raise HTTPException(status_code=503, detail="ML models not loaded")
@@ -167,13 +178,12 @@ async def recommend_collab(
         }
 
 
-@app.get("/recommend/hybrid")
+@router.get("/recommend/hybrid")
 async def recommend_hybrid(
     request: Request,
     user: str,
     n: int = Query(5, ge=1, le=50),
 ):
-    """Hybrid recommendations. Falls back to a general list for unknown users."""
     hybrid_model = request.app.state.hybrid_model
     if not hybrid_model:
         raise HTTPException(status_code=503, detail="ML models not loaded")
@@ -193,10 +203,12 @@ async def recommend_hybrid(
         }
 
 
-@app.post("/ratings", status_code=201)
+@router.post("/ratings", status_code=201)
 async def submit_rating(request: Request, req: RatingRequest):
-    """Store a user rating. Ratings are used to retrain collaborative models offline."""
     service: WhiskyService = request.app.state.whisky_service
     await service.add_rating(req.user, req.whisky, req.rating)
     logger.info("POST /ratings user=%s whisky=%s rating=%d", req.user, req.whisky, req.rating)
     return {"status": "ok"}
+
+
+app.include_router(router)
