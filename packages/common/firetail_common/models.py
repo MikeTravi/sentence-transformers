@@ -24,6 +24,12 @@ class WhiskyRecommendation(BaseModel):
     flavor_profile: FlavorProfile | None = None
 
 
+class RatingRequest(BaseModel):
+    user: str
+    whisky: str
+    rating: int = Field(ge=1, le=5)
+
+
 class RecommendRequest(BaseModel):
     tasting_note: TastingNote | None = None
     flavor_scores: FlavorProfile | None = None

@@ -17,11 +17,6 @@ class WhiskyService:
         self.pool = pool
 
     @staticmethod
-    def _profile_to_vec(fp: FlavorProfile) -> np.ndarray:
-        """Convert flavor profile to vector."""
-        return np.array([fp.sweet, fp.sour, fp.salt, fp.bitter, fp.umami, fp.oleo])
-
-    @staticmethod
     def _row_to_recommendation(row: asyncpg.Record) -> WhiskyRecommendation:
         """Convert database row to recommendation object."""
         return WhiskyRecommendation(
@@ -82,6 +77,25 @@ class WhiskyService:
             limit,
         )
         return [self._row_to_recommendation(r) for r in rows]
+
+    async def add_rating(self, user: str, whisky: str, rating: int) -> None:
+        """Insert or update a user rating for a whisky.
+
+        Args:
+            user: User identifier
+            whisky: Whisky name
+            rating: Rating value 1-5
+        """
+        await self.pool.execute(
+            """
+            INSERT INTO ratings ("user", whisky, rating)
+            VALUES ($1, $2, $3)
+            ON CONFLICT ("user", whisky) DO UPDATE SET rating = EXCLUDED.rating, updated_at = NOW()
+            """,
+            user,
+            whisky,
+            rating,
+        )
 
     async def list_all_whiskies(self, limit: int = 5) -> list[WhiskyRecommendation]:
         """Get all whiskies with default score.
