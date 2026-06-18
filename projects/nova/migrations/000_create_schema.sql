@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS whiskies (
+    id      SERIAL PRIMARY KEY,
+    name    TEXT   NOT NULL UNIQUE,
+    sweet   FLOAT  NOT NULL DEFAULT 0,
+    sour    FLOAT  NOT NULL DEFAULT 0,
+    salt    FLOAT  NOT NULL DEFAULT 0,
+    bitter  FLOAT  NOT NULL DEFAULT 0,
+    umami   FLOAT  NOT NULL DEFAULT 0,
+    oleo    FLOAT  NOT NULL DEFAULT 0
+);
