@@ -1,7 +1,10 @@
 python_library(
     name = "lib",
     srcs = ["app.py"],
-    deps = ["//packages/common:lib"],
+    deps = [
+        "//packages/common:lib",
+        "//packages/ml-models:lib",
+    ],
     visibility = ["PUBLIC"],
 )
 

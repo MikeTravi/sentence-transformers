@@ -5,16 +5,23 @@ from pathlib import Path
 import asyncpg
 import httpx
 import pgvector.asyncpg
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 
 from firetail_common.logging import get_logger
-from firetail_common.models import FlavorProfile, RecommendRequest, RecommendResponse
+from firetail_common.models import (
+    FlavorProfile,
+    RatingRequest,
+    RecommendRequest,
+    RecommendResponse,
+)
+from utils import profile_to_vec
 from whisky_service import WhiskyService
 from ml_models.train import load_models
 
 FLAVOR_SCORING_URL = os.getenv("FLAVOR_SCORING_URL", "http://localhost:8001")
 MODELS_DIR = os.getenv("MODELS_DIR", "models")
+ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "*").split(",")
 
 logger = get_logger(__name__)
 
@@ -29,8 +36,7 @@ async def lifespan(app: FastAPI):
     app.state.pool = pool
     app.state.whisky_service = WhiskyService(pool)
     logger.info("DB pool ready")
-    
-    # Load ML models if available
+
     models_path = Path(MODELS_DIR)
     if models_path.exists():
         try:
@@ -49,14 +55,19 @@ async def lifespan(app: FastAPI):
         app.state.content_model = None
         app.state.collab_model = None
         app.state.hybrid_model = None
-    
+
     yield
     await pool.close()
     logger.info("DB pool closed")
 
 
 app = FastAPI(title="Nova Whisky Recommender", version="1.0.0", lifespan=lifespan)
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=ALLOWED_ORIGINS,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 @app.get("/health")
@@ -65,7 +76,11 @@ def health():
 
 
 @app.get("/recommend")
-async def recommend(request: Request, whisky: str | None = None, n: int = 5):
+async def recommend(
+    request: Request,
+    whisky: str | None = None,
+    n: int = Query(5, ge=1, le=50),
+):
     service: WhiskyService = request.app.state.whisky_service
 
     if whisky:
@@ -96,9 +111,9 @@ async def recommend_by_profile(request: Request, req: RecommendRequest) -> Recom
             except httpx.HTTPError as exc:
                 logger.error("flavor_scoring call failed: %s", exc)
                 raise HTTPException(status_code=502, detail="flavor_scoring service unavailable")
-        query_vec = service.profile_to_vec(FlavorProfile(**resp.json()))
+        query_vec = profile_to_vec(FlavorProfile(**resp.json()))
     elif req.flavor_scores:
-        query_vec = service.profile_to_vec(req.flavor_scores)
+        query_vec = profile_to_vec(req.flavor_scores)
     else:
         raise HTTPException(status_code=422, detail="Provide tasting_note or flavor_scores")
 
@@ -108,15 +123,66 @@ async def recommend_by_profile(request: Request, req: RecommendRequest) -> Recom
 
 
 @app.get("/recommend/content-based")
-def recommend_content_based(request: Request, whisky: str, n: int = 5):
-    """Content-based recommendations using ML model (tasting notes similarity)"""
+def recommend_content_based(
+    request: Request,
+    whisky: str,
+    n: int = Query(5, ge=1, le=50),
+):
+    """Content-based recommendations using TF-IDF tasting note similarity."""
     content_model = request.app.state.content_model
     if not content_model:
         raise HTTPException(status_code=503, detail="ML models not loaded")
-    
+
     try:
         recommendations = content_model.recommend(whisky, n_recommendations=n)
         logger.info("GET /recommend/content-based whisky=%s n=%d", whisky, n)
-        return {"whisky": whisky, "recommendations": recommendations.to_dict('records')}
+        return {"whisky": whisky, "recommendations": recommendations.to_dict("records")}
     except IndexError:
         raise HTTPException(status_code=404, detail=f"Whisky '{whisky}' not found")
+
+
+@app.get("/recommend/collab")
+def recommend_collab(
+    request: Request,
+    user: str,
+    n: int = Query(5, ge=1, le=50),
+):
+    """Collaborative filtering recommendations for a known user."""
+    collab_model = request.app.state.collab_model
+    if not collab_model:
+        raise HTTPException(status_code=503, detail="ML models not loaded")
+
+    try:
+        recs = collab_model.recommend_for_user(user, n_recommendations=n)
+        logger.info("GET /recommend/collab user=%s n=%d", user, n)
+        return {"user": user, "recommendations": recs.to_dict("records")}
+    except KeyError:
+        raise HTTPException(status_code=404, detail=f"User '{user}' not found in training data")
+
+
+@app.get("/recommend/hybrid")
+def recommend_hybrid(
+    request: Request,
+    user: str,
+    n: int = Query(5, ge=1, le=50),
+):
+    """Hybrid recommendations combining collaborative and content-based signals."""
+    hybrid_model = request.app.state.hybrid_model
+    if not hybrid_model:
+        raise HTTPException(status_code=503, detail="ML models not loaded")
+
+    try:
+        recs = hybrid_model.recommend_for_user(user, n_recommendations=n)
+        logger.info("GET /recommend/hybrid user=%s n=%d", user, n)
+        return {"user": user, "recommendations": recs.to_dict("records")}
+    except KeyError:
+        raise HTTPException(status_code=404, detail=f"User '{user}' not found in training data")
+
+
+@app.post("/ratings", status_code=201)
+async def submit_rating(request: Request, req: RatingRequest):
+    """Store a user rating. Ratings are used to retrain collaborative models offline."""
+    service: WhiskyService = request.app.state.whisky_service
+    await service.add_rating(req.user, req.whisky, req.rating)
+    logger.info("POST /ratings user=%s whisky=%s rating=%d", req.user, req.whisky, req.rating)
+    return {"status": "ok"}
