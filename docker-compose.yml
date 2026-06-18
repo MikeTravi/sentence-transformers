@@ -4,7 +4,31 @@ networks:
   firetail:
     driver: bridge
 
+volumes:
+  postgres_data:
+
 services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: firetail_db
+    environment:
+      POSTGRES_USER: firetail
+      POSTGRES_PASSWORD: firetail
+      POSTGRES_DB: firetail
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - firetail
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U firetail -d firetail"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    restart: unless-stopped
+
   flavor_scoring:
     build:
       context: .
@@ -15,6 +39,7 @@ services:
       - "8001:8001"
     environment:
       - ENV=development
+      - ALLOWED_ORIGINS=*
     networks:
       - firetail
     healthcheck:
@@ -36,10 +61,13 @@ services:
     environment:
       - ENV=development
       - FLAVOR_SCORING_URL=http://flavor_scoring:8001
-      - DATABASE_URL=${DATABASE_URL}
+      - DATABASE_URL=postgresql://firetail:firetail@db:5432/firetail
+      - ALLOWED_ORIGINS=*
     networks:
       - firetail
     depends_on:
+      db:
+        condition: service_healthy
       flavor_scoring:
         condition: service_healthy
     healthcheck:
@@ -47,5 +75,5 @@ services:
       interval: 10s
       timeout: 5s
       retries: 3
-      start_period: 10s
+      start_period: 15s
     restart: unless-stopped
